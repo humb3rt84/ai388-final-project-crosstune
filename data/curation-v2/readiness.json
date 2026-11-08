@@ -1,0 +1,42 @@
+{
+  "ai_title_language_counts_all_rows": {
+    "en": 412,
+    "es": 290,
+    "mixed": 15,
+    "other": 9,
+    "unknown": 74
+  },
+  "balanced_pair_upper_bound_before_human_review": 278,
+  "candidate_language_counts_ai_not_gold": {
+    "en": 139,
+    "es": 189
+  },
+  "candidate_song_family_counts_suggested": {
+    "en": 121,
+    "es": 185
+  },
+  "human_reviews_created": 0,
+  "human_test_queries_collected": 0,
+  "independent_association_counts": {
+    "corroborated_exact": 376,
+    "not_checked_non_song_candidate": 24,
+    "not_corroborated": 400
+  },
+  "limitations": [
+    "Apple listings corroborate metadata; they are not audio listening or infallible ground truth.",
+    "Unmatched rows are unresolved, not proven false.",
+    "Language proposals are AI judgments, not independent human gold.",
+    "Version grouping is a conservative suggestion, not verified musical-work identity."
+  ],
+  "n_independently_corroborated_en_es_candidates": 328,
+  "original_rows_accounted_for": 800,
+  "remaining_gates": [
+    "Human adjudication of title language, exact edition/credit ambiguity and non-song eligibility.",
+    "Review related-song family suggestions before song-disjoint splitting.",
+    "Predefine source/target budgets and freeze catalog/splits.",
+    "Independently author and review challenge queries; never tune on final test.",
+    "Review source licenses before publishing evidence or annotations."
+  ],
+  "status": "NOT_RESEARCH_READY",
+  "vocal_language_assessed": false
+}

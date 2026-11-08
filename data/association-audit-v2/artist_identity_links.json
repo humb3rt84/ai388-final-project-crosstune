@@ -1,0 +1,162 @@
+[
+  {
+    "apple_artist_id": 262836961,
+    "apple_profile_name_checked": true,
+    "artist_name": "Adele",
+    "cross_identifier_source": "https://musicbrainz.org/artist/cc2c9c3c-b7bc-4b8b-84d8-4fbd8779e493",
+    "errors": [],
+    "musicbrainz_artist_mbid": "cc2c9c3c-b7bc-4b8b-84d8-4fbd8779e493"
+  },
+  {
+    "apple_artist_id": 412778295,
+    "apple_profile_name_checked": true,
+    "artist_name": "Ariana Grande",
+    "cross_identifier_source": "https://musicbrainz.org/artist/f4fdbb4c-e4b7-47a0-b83b-d91bbfcfa387",
+    "errors": [],
+    "musicbrainz_artist_mbid": "f4fdbb4c-e4b7-47a0-b83b-d91bbfcfa387"
+  },
+  {
+    "apple_artist_id": 1126808565,
+    "apple_profile_name_checked": true,
+    "artist_name": "Bad Bunny",
+    "cross_identifier_source": "https://musicbrainz.org/artist/89aa5ecb-59ad-46f5-b3eb-2d424e941f19",
+    "errors": [],
+    "musicbrainz_artist_mbid": "89aa5ecb-59ad-46f5-b3eb-2d424e941f19"
+  },
+  {
+    "apple_artist_id": 1065981054,
+    "apple_profile_name_checked": true,
+    "artist_name": "Billie Eilish",
+    "cross_identifier_source": "https://musicbrainz.org/artist/f4abc0b5-3f7a-4eff-8f78-ac078dbce533",
+    "errors": [],
+    "musicbrainz_artist_mbid": "f4abc0b5-3f7a-4eff-8f78-ac078dbce533"
+  },
+  {
+    "apple_artist_id": 278873078,
+    "apple_profile_name_checked": true,
+    "artist_name": "Bruno Mars",
+    "cross_identifier_source": "https://musicbrainz.org/artist/afb680f2-b6eb-4cd7-a70b-a63b25c763d5",
+    "errors": [],
+    "musicbrainz_artist_mbid": "afb680f2-b6eb-4cd7-a70b-a63b25c763d5"
+  },
+  {
+    "apple_artist_id": 1457386767,
+    "apple_profile_name_checked": true,
+    "artist_name": "Camilo",
+    "cross_identifier_source": "https://musicbrainz.org/artist/ed90e3b4-8eb8-4f9d-a24e-533c0c60c720",
+    "errors": [],
+    "musicbrainz_artist_mbid": "ed90e3b4-8eb8-4f9d-a24e-533c0c60c720"
+  },
+  {
+    "apple_artist_id": 554369,
+    "apple_profile_name_checked": true,
+    "artist_name": "Carlos Vives",
+    "cross_identifier_source": "https://musicbrainz.org/artist/ac367c2e-7783-41e5-a184-131da6b0c166",
+    "errors": [],
+    "musicbrainz_artist_mbid": "ac367c2e-7783-41e5-a184-131da6b0c166"
+  },
+  {
+    "apple_artist_id": 471744,
+    "apple_profile_name_checked": true,
+    "artist_name": "Coldplay",
+    "cross_identifier_source": "https://musicbrainz.org/artist/cc197bad-dc9c-440d-a5b5-d52ba2e14234",
+    "errors": [],
+    "musicbrainz_artist_mbid": "cc197bad-dc9c-440d-a5b5-d52ba2e14234"
+  },
+  {
+    "apple_artist_id": 1031397873,
+    "apple_profile_name_checked": true,
+    "artist_name": "Dua Lipa",
+    "cross_identifier_source": "https://musicbrainz.org/artist/6f1a58bf-9b1b-49cf-a44a-6cefad7ae04f",
+    "errors": [],
+    "musicbrainz_artist_mbid": "6f1a58bf-9b1b-49cf-a44a-6cefad7ae04f"
+  },
+  {
+    "apple_artist_id": 183313439,
+    "apple_profile_name_checked": true,
+    "artist_name": "Ed Sheeran",
+    "cross_identifier_source": "https://musicbrainz.org/artist/b8a7c51f-362c-4dcb-a259-bc6e0095f0a6",
+    "errors": [],
+    "musicbrainz_artist_mbid": "b8a7c51f-362c-4dcb-a259-bc6e0095f0a6"
+  },
+  {
+    "apple_artist_id": 358714030,
+    "apple_profile_name_checked": true,
+    "artist_name": "Imagine Dragons",
+    "cross_identifier_source": "https://musicbrainz.org/artist/012151a8-0f9a-44c9-997f-ebd68b5389f9",
+    "errors": [],
+    "musicbrainz_artist_mbid": "012151a8-0f9a-44c9-997f-ebd68b5389f9"
+  },
+  {
+    "apple_artist_id": 103856,
+    "apple_profile_name_checked": true,
+    "artist_name": "Juanes",
+    "cross_identifier_source": "https://musicbrainz.org/artist/8b0f05ce-354e-4121-9e0b-8b4732ea844f",
+    "errors": [],
+    "musicbrainz_artist_mbid": "8b0f05ce-354e-4121-9e0b-8b4732ea844f"
+  },
+  {
+    "apple_artist_id": 290814601,
+    "apple_profile_name_checked": true,
+    "artist_name": "KAROL G",
+    "cross_identifier_source": "https://musicbrainz.org/artist/de22adae-f8ac-414f-b653-b0162611bd60",
+    "errors": [],
+    "musicbrainz_artist_mbid": "de22adae-f8ac-414f-b653-b0162611bd60"
+  },
+  {
+    "apple_artist_id": 102834,
+    "apple_profile_name_checked": true,
+    "artist_name": "Luis Fonsi",
+    "cross_identifier_source": "https://musicbrainz.org/artist/d68fda90-ab8d-4799-be56-317ba4ae700f",
+    "errors": [],
+    "musicbrainz_artist_mbid": "d68fda90-ab8d-4799-be56-317ba4ae700f"
+  },
+  {
+    "apple_artist_id": 14937569,
+    "apple_profile_name_checked": true,
+    "artist_name": "Natalia Lafourcade",
+    "cross_identifier_source": "https://musicbrainz.org/artist/2ceb4e66-4eaa-4dba-ad3a-30df3b742557",
+    "errors": [],
+    "musicbrainz_artist_mbid": "2ceb4e66-4eaa-4dba-ad3a-30df3b742557"
+  },
+  {
+    "apple_artist_id": 313845115,
+    "apple_profile_name_checked": true,
+    "artist_name": "ROSALÍA",
+    "cross_identifier_source": "https://musicbrainz.org/artist/25f3abd9-63b5-471a-bd25-feb9672dfa11",
+    "errors": [],
+    "musicbrainz_artist_mbid": "25f3abd9-63b5-471a-bd25-feb9672dfa11"
+  },
+  {
+    "apple_artist_id": 722264654,
+    "apple_profile_name_checked": true,
+    "artist_name": "Sebastián Yatra",
+    "cross_identifier_source": "https://musicbrainz.org/artist/151d9c35-43b8-49b9-a69a-5db6525dbcd2",
+    "errors": [],
+    "musicbrainz_artist_mbid": "151d9c35-43b8-49b9-a69a-5db6525dbcd2"
+  },
+  {
+    "apple_artist_id": 889327,
+    "apple_profile_name_checked": true,
+    "artist_name": "Shakira",
+    "cross_identifier_source": "https://musicbrainz.org/artist/bf24ca37-25f4-4e34-9aec-460b94364cfc",
+    "errors": [],
+    "musicbrainz_artist_mbid": "bf24ca37-25f4-4e34-9aec-460b94364cfc"
+  },
+  {
+    "apple_artist_id": 159260351,
+    "apple_profile_name_checked": true,
+    "artist_name": "Taylor Swift",
+    "cross_identifier_source": "https://musicbrainz.org/artist/20244d07-534f-4eff-b4d4-930878889970",
+    "errors": [],
+    "musicbrainz_artist_mbid": "20244d07-534f-4eff-b4d4-930878889970"
+  },
+  {
+    "apple_artist_id": 479756766,
+    "apple_profile_name_checked": true,
+    "artist_name": "The Weeknd",
+    "cross_identifier_source": "https://musicbrainz.org/artist/c8b03190-306c-4120-bb0b-6f2ebfc06ea9",
+    "errors": [],
+    "musicbrainz_artist_mbid": "c8b03190-306c-4120-bb0b-6f2ebfc06ea9"
+  }
+]

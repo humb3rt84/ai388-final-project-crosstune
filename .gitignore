@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+.env
+.env.*
+*.pem
+*.key
+
+# Only the explicitly selected research snapshots are versioned.
+data/*
+!data/collection-v1/
+!data/association-audit-v2/
+!data/curation-v2/
+!data/title-language-proposals-v1.json

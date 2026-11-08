@@ -1,0 +1,2751 @@
+{
+  "apple_requests": [
+    {
+      "response_sha256": "ad8fc0400626ed113e2b566048a6cfd0bbbe7d17a164f7a8f9ecd63e12ed3e0c",
+      "retrieved_at_utc": "2026-11-08T04:28:44.305618+00:00",
+      "url": "https://itunes.apple.com/lookup?country=US&entity=song&id=262836961&limit=200"
+    },
+    {
+      "response_sha256": "432fe55cde2532ae61cc104b2b99c4cb2e25c06826deed5751536edbf5fedf47",
+      "retrieved_at_utc": "2026-11-08T04:28:49.257197+00:00",
+      "url": "https://itunes.apple.com/lookup?country=ES&entity=song&id=262836961&limit=200"
+    },
+    {
+      "response_sha256": "dd14f0ddba33e9a77417e63bfbac3fcb4d6b39fe3ced107e72b4290fd7626c06",
+      "retrieved_at_utc": "2026-11-08T04:33:26.726759+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Adele+Black+%26+Gold"
+    },
+    {
+      "response_sha256": "c00be0056ab657de8157b7ffa20fc5e3d274fa355f0b59cf5015e7a8f9e62bc6",
+      "retrieved_at_utc": "2026-11-08T04:33:28.848813+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Adele+Chasing+Pavements+%28Various+Production+remix%29"
+    },
+    {
+      "response_sha256": "08c19d77e29fbe714536bcd92de75e9870d92e79e758dc7dcf9c8fbf9071dfe2",
+      "retrieved_at_utc": "2026-11-08T04:33:30.964278+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Adele+Cold+Shoulder+%28Basement+Jaxx+Classic+edit%29"
+    },
+    {
+      "response_sha256": "33215e892c85bd227faba174f2330e863860b409a93838ff5e9ecd3c66620983",
+      "retrieved_at_utc": "2026-11-08T04:33:34.231837+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Adele+Cold+Shoulder+%28Mick+Boogie%2FGarbs+remix%29"
+    },
+    {
+      "response_sha256": "33215e892c85bd227faba174f2330e863860b409a93838ff5e9ecd3c66620983",
+      "retrieved_at_utc": "2026-11-08T04:33:37.347816+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Adele+Dear+Summer+%28Make+You+Feel+My+Love%29+%5BUrban+Noize+Remix%5D"
+    },
+    {
+      "response_sha256": "d88f466245f72acda95c6eaab5e58d4fe50ad394f2af870ef9c29981e472b6cd",
+      "retrieved_at_utc": "2026-11-08T04:33:40.880448+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Adele+Fool+That+I+Am+%28live%29"
+    },
+    {
+      "response_sha256": "33215e892c85bd227faba174f2330e863860b409a93838ff5e9ecd3c66620983",
+      "retrieved_at_utc": "2026-11-08T04:33:43.674455+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Adele+Hello+%28Barry+Harris+Tribal+Mix%29"
+    },
+    {
+      "response_sha256": "4285301673b49c33b2a87a4898a2a1fce12f9e0405c6c57f0d257c27c1c24840",
+      "retrieved_at_utc": "2026-11-08T04:33:47.037153+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Adele+Hello+%28Dave+Aude+Edit%29"
+    },
+    {
+      "response_sha256": "ac8d02f753255d288a8d7af69ea8063d1dd1dae168d5fe49f5144607c44d81ce",
+      "retrieved_at_utc": "2026-11-08T04:33:50.301609+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Adele+Hello+%28Paul+Damixie+remix%29"
+    },
+    {
+      "response_sha256": "c62c1cc3d6669614731700c55d33dc48952b45f46cfc16b1d09472bb76efe7a8",
+      "retrieved_at_utc": "2026-11-08T04:33:53.450567+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Adele+Hello+%28radio+edit%29"
+    },
+    {
+      "response_sha256": "6d4f2fdae682fdad777b74d589614fdfd69af09c847b0df8903440e50145148f",
+      "retrieved_at_utc": "2026-11-08T04:33:56.594817+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Adele+Hello+%28single+edit%29"
+    },
+    {
+      "response_sha256": "33215e892c85bd227faba174f2330e863860b409a93838ff5e9ecd3c66620983",
+      "retrieved_at_utc": "2026-11-08T04:33:59.738921+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Adele+Hometown+Glory+%28Axwell+Remodel%29"
+    },
+    {
+      "response_sha256": "33215e892c85bd227faba174f2330e863860b409a93838ff5e9ecd3c66620983",
+      "retrieved_at_utc": "2026-11-08T04:34:02.915739+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Adele+Hometown+Glory+%28RA%27s+Vox+Scat+remix%29"
+    },
+    {
+      "response_sha256": "c55e8f0f19bf3381358c141e6a13670709d616371971d35acea80d5401f2a0a5",
+      "retrieved_at_utc": "2026-11-08T04:34:07.424094+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Adele+Intro"
+    },
+    {
+      "response_sha256": "16d01b9c05e9f1c60e576e8194a7448a419315bf5f262fd39525f298070910bd",
+      "retrieved_at_utc": "2026-11-08T04:34:09.761940+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Adele+Last+Nite"
+    },
+    {
+      "response_sha256": "c2bb14a1232b84db9bd7b81da99daf7dde8aa958ff4c23aede2fc897b2a288f8",
+      "retrieved_at_utc": "2026-11-08T04:34:14.035459+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Adele+Lay+Me+Down"
+    },
+    {
+      "response_sha256": "d21e5208b8ebd2be0603dcb0b4ea4c812d3a49b9c61f5db36e89bd293bf26a32",
+      "retrieved_at_utc": "2026-11-08T04:34:17.751215+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Adele+Love+Song+%28live%29"
+    },
+    {
+      "response_sha256": "33215e892c85bd227faba174f2330e863860b409a93838ff5e9ecd3c66620983",
+      "retrieved_at_utc": "2026-11-08T04:34:19.304870+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Adele+Make+You+Feel+My+Love+%28Mar+21%2C+2008%2C+KCRW+Radio+Santa+Monica%2C+CA%29"
+    },
+    {
+      "response_sha256": "58186da5d4722ce018a1eb60adf1b0844aa92d04c48f8bdea4b662f594b92810",
+      "retrieved_at_utc": "2026-11-08T04:34:22.848645+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Adele+Set+Fire+To+The+Rain+%28Thomas+Gold+Dub+Mix%29"
+    },
+    {
+      "response_sha256": "52b78463a744bc50d4474054e1e5e57485e11359072fa961c7542cc67551ab51",
+      "retrieved_at_utc": "2026-11-08T04:34:25.980137+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Adele+Set+Fire+to+the+Rain+%28Thomas+Gold+mix%29"
+    },
+    {
+      "response_sha256": "0f99532196f7d0e9de22cd2e2e955edc784b165ae6e019fbd08139c4b9f0b21f",
+      "retrieved_at_utc": "2026-11-08T04:34:29.229703+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Adele+Set+Fire+To+The+Rain+%28Thomas+Gold+Vocal+Remix%29"
+    },
+    {
+      "response_sha256": "33215e892c85bd227faba174f2330e863860b409a93838ff5e9ecd3c66620983",
+      "retrieved_at_utc": "2026-11-08T04:34:31.889344+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Adele+Skyfall+%28acapella%29"
+    },
+    {
+      "response_sha256": "89ff886a6e36028f3d34cc8e258978f9f5ab41b292a80463bdfa6e2a97e6022b",
+      "retrieved_at_utc": "2026-11-08T04:34:35.068891+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Adele+Skyfall+%28Clark+Kent+%26+Oscar+Daniel+remix%29"
+    },
+    {
+      "response_sha256": "33215e892c85bd227faba174f2330e863860b409a93838ff5e9ecd3c66620983",
+      "retrieved_at_utc": "2026-11-08T04:34:38.172199+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Adele+Skyfall+%28Peter+Rauhofer+Big+Room+Anthem%29"
+    },
+    {
+      "response_sha256": "33215e892c85bd227faba174f2330e863860b409a93838ff5e9ecd3c66620983",
+      "retrieved_at_utc": "2026-11-08T04:34:41.418243+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Adele+Skyfall+%28Quincy+Kwalae+remix%29"
+    },
+    {
+      "response_sha256": "f80f48dac844c7c80e4b5652e759aa5f776a51fb90102beefd2e23eb547dd165",
+      "retrieved_at_utc": "2026-11-08T04:34:44.972109+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Adele+Video+Interlude"
+    },
+    {
+      "response_sha256": "2c171103a8a7db87a1cfac81a5699227daa76e7bd816632a23621c7719f92a3b",
+      "retrieved_at_utc": "2026-11-08T04:34:47.857383+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Adele+When+We+Were+Young+%28club+vocal+remix%29"
+    },
+    {
+      "response_sha256": "33215e892c85bd227faba174f2330e863860b409a93838ff5e9ecd3c66620983",
+      "retrieved_at_utc": "2026-11-08T04:34:51.120664+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Adele+Won%27t+Go+%28Wishing%29+%5BUrban+Noize+Remix%5D"
+    },
+    {
+      "response_sha256": "497bfd3aae088f9ad8a11ec3499dc7f7947d6decd07a849e95e4562b0f7517a8",
+      "retrieved_at_utc": "2026-11-08T04:28:53.146001+00:00",
+      "url": "https://itunes.apple.com/lookup?country=US&entity=song&id=412778295&limit=200"
+    },
+    {
+      "response_sha256": "d8a7ffeebf6736c8c3b75198e1ba67a477e4a5d34956ec4499b955141444d0ca",
+      "retrieved_at_utc": "2026-11-08T04:28:56.440738+00:00",
+      "url": "https://itunes.apple.com/lookup?country=ES&entity=song&id=412778295&limit=200"
+    },
+    {
+      "response_sha256": "f1a40aab3749bd61b97b94de18704de0ceb482b4f087c8bc6714b051d86d3a58",
+      "retrieved_at_utc": "2026-11-08T04:34:55.112177+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Ariana+Grande+break+up+with+your+girlfriend%2C+i%E2%80%99m+bored+%28live%29"
+    },
+    {
+      "response_sha256": "33215e892c85bd227faba174f2330e863860b409a93838ff5e9ecd3c66620983",
+      "retrieved_at_utc": "2026-11-08T04:34:57.425806+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Ariana+Grande+Breathin+%28Dark+Intensity+remix%29"
+    },
+    {
+      "response_sha256": "33215e892c85bd227faba174f2330e863860b409a93838ff5e9ecd3c66620983",
+      "retrieved_at_utc": "2026-11-08T04:35:00.762809+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Ariana+Grande+Breathin+%28Eric+Kupper+dub%29"
+    },
+    {
+      "response_sha256": "33215e892c85bd227faba174f2330e863860b409a93838ff5e9ecd3c66620983",
+      "retrieved_at_utc": "2026-11-08T04:35:03.905386+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Ariana+Grande+BREATHIN+%28JEFTUZ+UKG+REMIX%29"
+    },
+    {
+      "response_sha256": "28becd881890b82f4c16155f6defe16b34fedb98e65b0f390ed0813659e61795",
+      "retrieved_at_utc": "2026-11-08T04:35:07.049304+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Ariana+Grande+Clarity"
+    },
+    {
+      "response_sha256": "6ea26a59a542c04f688ff34585a7cb97f9f0d78eacb015ff5e54d6e523c8f9d1",
+      "retrieved_at_utc": "2026-11-08T04:35:12.263341+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Ariana+Grande+Cocoon"
+    },
+    {
+      "response_sha256": "b4535a7190dcc4161541ce8182e30f6f04ace1f6364008a458bd429c7fd64792",
+      "retrieved_at_utc": "2026-11-08T04:35:14.613725+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Ariana+Grande+Dangerous+Imagine"
+    },
+    {
+      "response_sha256": "56a03b2bb64639a8366712fddc5b78daf9c09cb9bba93303db19ba5d5412aa7a",
+      "retrieved_at_utc": "2026-11-08T04:35:17.052672+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Ariana+Grande+Focus+%287th+Heaven+club+mix%29"
+    },
+    {
+      "response_sha256": "ee7a36986f8c27f7eeb41f192b9081c3a8799bdd2abf6b518edd64dfc04fa27c",
+      "retrieved_at_utc": "2026-11-08T04:35:20.279594+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Ariana+Grande+Focus+%28Max+Sanna+%26+Steve+Pitron+club+mix%29"
+    },
+    {
+      "response_sha256": "615c485400d00f1bf40d4dcb62a409cb2747ef8b754ecb7e6484a69a86a9b176",
+      "retrieved_at_utc": "2026-11-08T04:35:23.360934+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Ariana+Grande+Focus+%28Max+Sanna+%26+Steve+Pitron+radio+edit%29"
+    },
+    {
+      "response_sha256": "f061fc51eb90cd330cb878e3aef51a5d613184bb3f603fb9fe20599c550ca527",
+      "retrieved_at_utc": "2026-11-08T04:35:26.408216+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Ariana+Grande+freak+%28a+cappella%29"
+    },
+    {
+      "response_sha256": "fdbb15b875a8f9bdf1be7fc1b9a8a93783484da3eef9744ca4a519e49579b3c2",
+      "retrieved_at_utc": "2026-11-08T04:35:30.033828+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Ariana+Grande+fuckin%27+with+you"
+    },
+    {
+      "response_sha256": "510c30d9f822ae454d9a5b95ce4ac3c98f307d93cfa790514d07bc1e4ae28767",
+      "retrieved_at_utc": "2026-11-08T04:35:34.163724+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Ariana+Grande+goodnight+n%E2%80%99+go"
+    },
+    {
+      "response_sha256": "add84dd083f8ee6b8a06fce1f69546d8f3f1651bb03b3ff72689708df37153cc",
+      "retrieved_at_utc": "2026-11-08T04:35:35.868127+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Ariana+Grande+Greedy+for+Treasure"
+    },
+    {
+      "response_sha256": "1f998c531996219c3ac948618e6242df6e90e324aeebd66975a124e930161585",
+      "retrieved_at_utc": "2026-11-08T04:35:39.195963+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Ariana+Grande+Hampstead+%28instrumental%29"
+    },
+    {
+      "response_sha256": "33215e892c85bd227faba174f2330e863860b409a93838ff5e9ecd3c66620983",
+      "retrieved_at_utc": "2026-11-08T04:35:42.283720+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Ariana+Grande+Into+You+%28Baby+Zionov+Remix%29"
+    },
+    {
+      "response_sha256": "33215e892c85bd227faba174f2330e863860b409a93838ff5e9ecd3c66620983",
+      "retrieved_at_utc": "2026-11-08T04:35:45.468377+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Ariana+Grande+Into+You+%28Steven+Redant+club+mix%29"
+    },
+    {
+      "response_sha256": "4cfac78e915c2f4f5e6064cbfe6a7169c77b83b51622210761ebab922803b672",
+      "retrieved_at_utc": "2026-11-08T04:35:50.033515+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Ariana+Grande+Intro"
+    },
+    {
+      "response_sha256": "56d0a87302d4327531e8840de9570ec9139636a07359e8e2c539968648514ca1",
+      "retrieved_at_utc": "2026-11-08T04:35:52.499572+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Ariana+Grande+intro+%28end+of+the+world%29+%28a+cappella%29"
+    },
+    {
+      "response_sha256": "b01eb7ebac6df474dcc36d3434eb7e59dab8140946e38a1e3195cf2023da814c",
+      "retrieved_at_utc": "2026-11-08T04:35:55.945502+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Ariana+Grande+intro+%28end+of+the+world%29+%28extended%29+%28instrumental%29"
+    },
+    {
+      "response_sha256": "8fa66399b48b6bafe047427f3c2b7794020f0a761a356aa93d6a1b6e02349d9c",
+      "retrieved_at_utc": "2026-11-08T04:36:00.195413+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Ariana+Grande+Knew+U%2C+Next"
+    },
+    {
+      "response_sha256": "1b690f4b7d7f74570ef32161e303b226729e49d8854d68dbc7e5c4284a0cf54a",
+      "retrieved_at_utc": "2026-11-08T04:36:04.236448+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Ariana+Grande+Leave+Me+Lonely"
+    },
+    {
+      "response_sha256": "0f650435d5ae60224e2ad942730bf8c6f39c04a3571a3c1eb389e6c317c72ecd",
+      "retrieved_at_utc": "2026-11-08T04:36:04.753666+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Ariana+Grande+ordinary+things+intro"
+    },
+    {
+      "response_sha256": "33215e892c85bd227faba174f2330e863860b409a93838ff5e9ecd3c66620983",
+      "retrieved_at_utc": "2026-11-08T04:36:07.894468+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Ariana+Grande+Outro+Ariana+Grande+and+Zach+Sang"
+    },
+    {
+      "response_sha256": "6cf1394bad8ed8b6ab0ed0bb047dacda3080cb5a2478d287e68f5f575b90afc1",
+      "retrieved_at_utc": "2026-11-08T04:36:13.302644+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Ariana+Grande+Positions+%28clean+single+edit%29"
+    },
+    {
+      "response_sha256": "913c7bec2c4090f6bffb174bc4b8ccdf0ed1f0e08b48902ae2ec823179764fd5",
+      "retrieved_at_utc": "2026-11-08T04:36:15.823876+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Ariana+Grande+supernatural+and+true+story"
+    },
+    {
+      "response_sha256": "5efbc88ee175220f1c3f811948f15de077fa9ac3fca757f60142634a7f111415",
+      "retrieved_at_utc": "2026-11-08T04:36:19.504983+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Ariana+Grande+Tears+%2F+I+Just+Might+%2F+bye"
+    },
+    {
+      "response_sha256": "33215e892c85bd227faba174f2330e863860b409a93838ff5e9ecd3c66620983",
+      "retrieved_at_utc": "2026-11-08T04:36:20.772895+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Ariana+Grande+Test+Drive+-+Tall+Boys+100-115+Transition"
+    },
+    {
+      "response_sha256": "ee055393faa62795753bf93e11cc7445f54920672c4a21eb71bec03a59360f62",
+      "retrieved_at_utc": "2026-11-08T04:36:25.756630+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Ariana+Grande+the+light+is+coming+%28live%29"
+    },
+    {
+      "response_sha256": "932cf168285b3cfa39d9a7498912cb65714ca9404bb6cdcda85cfbfaf6bb2c36",
+      "retrieved_at_utc": "2026-11-08T04:36:28.326802+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Ariana+Grande+the+light+is+coming+%28solo+edit%29"
+    },
+    {
+      "response_sha256": "b1f0edd7cfdd60fff31cb8f1d9cf290e71bf2b72be6183634698873205e6359f",
+      "retrieved_at_utc": "2026-11-08T04:36:32.358241+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Ariana+Grande+The+Story"
+    },
+    {
+      "response_sha256": "d29374ebdb51d3fb16455ea83dce0cb319783da1495054b564751e50c12261d5",
+      "retrieved_at_utc": "2026-11-08T04:28:59.905646+00:00",
+      "url": "https://itunes.apple.com/lookup?country=US&entity=song&id=1126808565&limit=200"
+    },
+    {
+      "response_sha256": "6cce2506b24313ce44f8c714ffd73acd887c1db38e167866c2d3811a4d8119ce",
+      "retrieved_at_utc": "2026-11-08T04:29:03.197073+00:00",
+      "url": "https://itunes.apple.com/lookup?country=ES&entity=song&id=1126808565&limit=200"
+    },
+    {
+      "response_sha256": "82a83104e91bc2813291e85c8f7b6d83542bd883425c2a399bc5b999ee74f50a",
+      "retrieved_at_utc": "2026-11-08T04:36:33.618524+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Bad+Bunny+ALAMBRE+P%C3%BAA"
+    },
+    {
+      "response_sha256": "944c38efb4273ba275a25fac48e563870d700a064376256914d5ffc34dc6445d",
+      "retrieved_at_utc": "2026-11-08T04:36:38.754302+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Bad+Bunny+COMPOSITOR+DEL+A%C3%91O"
+    },
+    {
+      "response_sha256": "0057523e5ef6fb6d4f42162c019fde3a7bffed0ccebbf1c6232ea7ba30d83c0a",
+      "retrieved_at_utc": "2026-11-08T04:36:40.231861+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Bad+Bunny+Dakiti+%28Mixed%29"
+    },
+    {
+      "response_sha256": "33215e892c85bd227faba174f2330e863860b409a93838ff5e9ecd3c66620983",
+      "retrieved_at_utc": "2026-11-08T04:36:43.130750+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Bad+Bunny+Dakiti+%28Pitbull+Hype%29+%28club+Killers+OG+to+Afro+110-125+Trans%29+Dirty"
+    },
+    {
+      "response_sha256": "a11cf7fee81c4cba27d31a0b9376b5ce4b65e95bfd6017b9a1cb73ef9001b7e8",
+      "retrieved_at_utc": "2026-11-08T04:36:47.237343+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Bad+Bunny+Desde+el+coraz%C3%B3n"
+    },
+    {
+      "response_sha256": "33215e892c85bd227faba174f2330e863860b409a93838ff5e9ecd3c66620983",
+      "retrieved_at_utc": "2026-11-08T04:36:49.610553+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Bad+Bunny+El+Apag%C3%B3n+%28Maesic+Remix%29"
+    },
+    {
+      "response_sha256": "71e76ced9a85a6c49c29bf5aca3740d894fac80daf810e598ff20ea0e922b41b",
+      "retrieved_at_utc": "2026-11-08T04:36:52.779869+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Bad+Bunny+EUROPA+%3A%28"
+    },
+    {
+      "response_sha256": "83582d092f420d91fcafa2281aca4c23719ba5a4a04caa8bd604b088893be10f",
+      "retrieved_at_utc": "2026-11-08T04:36:56.249669+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Bad+Bunny+Gucci+Gang+%28remix%29"
+    },
+    {
+      "response_sha256": "33215e892c85bd227faba174f2330e863860b409a93838ff5e9ecd3c66620983",
+      "retrieved_at_utc": "2026-11-08T04:36:59.217835+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Bad+Bunny+KLOuFRENS+%28Tiny+Desk+Concert%29"
+    },
+    {
+      "response_sha256": "33215e892c85bd227faba174f2330e863860b409a93838ff5e9ecd3c66620983",
+      "retrieved_at_utc": "2026-11-08T04:37:02.383341+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Bad+Bunny+LA+NOCHE+DE+ANOCHE+%28Bpmlatino+Transition+100-82%29+%28clean+short+edit%29"
+    },
+    {
+      "response_sha256": "935d749876190ac6bb4deaad9297446a0dc05912aa71b780a5f3de982340bad7",
+      "retrieved_at_utc": "2026-11-08T04:37:05.933895+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Bad+Bunny+La+Romana"
+    },
+    {
+      "response_sha256": "33215e892c85bd227faba174f2330e863860b409a93838ff5e9ecd3c66620983",
+      "retrieved_at_utc": "2026-11-08T04:37:08.799109+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Bad+Bunny+La+Romana+%28long+edit+House+to+Trap+Segway+Tool%29"
+    },
+    {
+      "response_sha256": "f44bdfa4786059bb226136f89829698d1c17d5ffe40b0b591164691a12ae5cf7",
+      "retrieved_at_utc": "2026-11-08T04:37:12.058825+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Bad+Bunny+LO+QUE+LE+PAS%C3%93+A+HAWAii+%28Tiny+Desk+Concert%29"
+    },
+    {
+      "response_sha256": "8b81eacb98fdcd9784e7e4c36eefc19c882c15c8e7111efe4c495590d8f2d0d4",
+      "retrieved_at_utc": "2026-11-08T04:37:17.209011+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Bad+Bunny+MIA"
+    },
+    {
+      "response_sha256": "66ec2f1ee4a0b1d1edf7b9f87350947540965956d891648d76408374517543e5",
+      "retrieved_at_utc": "2026-11-08T04:37:18.448105+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Bad+Bunny+Moscow+Mule+%28Guaracha+Remix%29"
+    },
+    {
+      "response_sha256": "6f1ea166ede4f2d548c3c5d0d8836a381e585ac0b9f6d0efd43bde72370844f5",
+      "retrieved_at_utc": "2026-11-08T04:37:22.697111+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Bad+Bunny+NI+BIEN+NI+MAL+%28live%29"
+    },
+    {
+      "response_sha256": "2e468f38778d32478ed4de9ba4498bd530daea56faf4b451a1d4b34bbc5a5a5d",
+      "retrieved_at_utc": "2026-11-08T04:37:24.801843+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Bad+Bunny+PIToRRO+DE+COCO+%28Tiny+Desk+Concert%29"
+    },
+    {
+      "response_sha256": "33215e892c85bd227faba174f2330e863860b409a93838ff5e9ecd3c66620983",
+      "retrieved_at_utc": "2026-11-08T04:37:28.064371+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Bad+Bunny+Puesto+pa%E2%80%99+guerrial"
+    },
+    {
+      "response_sha256": "518326806776960def9793af1c4897e408e7f1a46a06d5b1b90f16ea59925668",
+      "retrieved_at_utc": "2026-11-08T04:37:31.564461+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Bad+Bunny+Pure"
+    },
+    {
+      "response_sha256": "27c3d00c162f01af670eb1834a34806d7d67233e4127042618d2fabcfa7a5213",
+      "retrieved_at_utc": "2026-11-08T04:37:34.388550+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Bad+Bunny+Si+Veo+a+Tu+Mama+%28short+edit+DJ+Morphius+vs+Muzik+Junkies+Guaracha+mix%29"
+    },
+    {
+      "response_sha256": "d023eb77f3f6a62efb542ac01f48cdb6f1fcbb928ba6ee6a876ef1e637b45668",
+      "retrieved_at_utc": "2026-11-08T04:37:38.237782+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Bad+Bunny+Yo+Perreo+Sola+%28long+edit+in+n+Out%29"
+    },
+    {
+      "response_sha256": "b7e4e57b23948d2a3b2eacefa10f08e944f55b1861ad0585f6f088655706a4d3",
+      "retrieved_at_utc": "2026-11-08T04:29:07.938842+00:00",
+      "url": "https://itunes.apple.com/lookup?country=US&entity=song&id=1065981054&limit=200"
+    },
+    {
+      "response_sha256": "57af73381b89088ae2febcd409ae050e18943865a323cb0f66e414e25412c10f",
+      "retrieved_at_utc": "2026-11-08T04:29:13.013303+00:00",
+      "url": "https://itunes.apple.com/lookup?country=ES&entity=song&id=1065981054&limit=200"
+    },
+    {
+      "response_sha256": "8e93fd229ab2f07cc7ce0858a7f3052e445f55b66d1a7f445c35d5b44bae9973",
+      "retrieved_at_utc": "2026-11-08T04:37:41.411014+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Billie+Eilish+all+the+good+girls+go+to+hell+%28sans+intro%29"
+    },
+    {
+      "response_sha256": "33215e892c85bd227faba174f2330e863860b409a93838ff5e9ecd3c66620983",
+      "retrieved_at_utc": "2026-11-08T04:37:44.011845+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Billie+Eilish+bad+guy+%28amice+remix%29"
+    },
+    {
+      "response_sha256": "33215e892c85bd227faba174f2330e863860b409a93838ff5e9ecd3c66620983",
+      "retrieved_at_utc": "2026-11-08T04:37:47.281516+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Billie+Eilish+Bad+Guy+%28Deborah+De+Luca+Edit%29"
+    },
+    {
+      "response_sha256": "33215e892c85bd227faba174f2330e863860b409a93838ff5e9ecd3c66620983",
+      "retrieved_at_utc": "2026-11-08T04:37:50.539671+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Billie+Eilish+bad+guy+%28niki+%26+jaun+paula+remix%29"
+    },
+    {
+      "response_sha256": "afeeaacaf2ff5006872f7cf37deab5030f0b9f6d2ba15ac0f89d53a1b44238af",
+      "retrieved_at_utc": "2026-11-08T04:37:53.639328+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Billie+Eilish+Billie+Eilish+-+LUNCH+%28David+Di+Sabato+Progressive+Edit%29+%5BHit+Me+Hard+and+Soft%5D"
+    },
+    {
+      "response_sha256": "ee0044db2589feb4c06d866787c009e54d550bc528f080ae7ee1738501f83d90",
+      "retrieved_at_utc": "2026-11-08T04:37:57.001577+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Billie+Eilish+ex+files"
+    },
+    {
+      "response_sha256": "d1afd44ea9bbdc3f6a31c68f3b154a3c0be5021c5eeab92af530343cf0475a99",
+      "retrieved_at_utc": "2026-11-08T04:38:00.196229+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Billie+Eilish+Fingers+Crossed"
+    },
+    {
+      "response_sha256": "3b08a6749127aae2f2db1c01dee0ddceb932d5eaf1657989ec7ca3a953227de3",
+      "retrieved_at_utc": "2026-11-08T04:38:04.641085+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Billie+Eilish+KEN"
+    },
+    {
+      "response_sha256": "5354cce4f8fc87a9a4bb347ef681e78296403176181e876aa0d7ffdddb25e523",
+      "retrieved_at_utc": "2026-11-08T04:38:06.587710+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Billie+Eilish+LUNCH+%28Phrva+flip%29"
+    },
+    {
+      "response_sha256": "7abd4904aa33ee1cb5ce68e2cd1c56f2c38bef8210d88da2d4a36a5bcb995d3d",
+      "retrieved_at_utc": "2026-11-08T04:38:10.654045+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Billie+Eilish+NDA+%E2%80%93+Japan+Special+Performance"
+    },
+    {
+      "response_sha256": "9ed6a53e16a87e3d9a2fb401fa8d1304b915e6dc9f24663d702d3739213b72af",
+      "retrieved_at_utc": "2026-11-08T04:38:12.973242+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Billie+Eilish+Ocean+Eyes+%28Jenkil+remix%29"
+    },
+    {
+      "response_sha256": "33215e892c85bd227faba174f2330e863860b409a93838ff5e9ecd3c66620983",
+      "retrieved_at_utc": "2026-11-08T04:38:16.008417+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Billie+Eilish+Ocean+Eyes+%28King+Jase+remix%29"
+    },
+    {
+      "response_sha256": "baca8a1b2143bf6b46b508ca8dbfa63ea0ea24485af803d58b8d7b3ca330f236",
+      "retrieved_at_utc": "2026-11-08T04:38:21.418096+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Billie+Eilish+Ride"
+    },
+    {
+      "response_sha256": "2c80f84aa888a8b7652eba11ce8e26fa85675ec96828e4184b3d1bf3110819fb",
+      "retrieved_at_utc": "2026-11-08T04:38:24.194652+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Billie+Eilish+SKINNY+%28slowed+%26+reverb%29"
+    },
+    {
+      "response_sha256": "33215e892c85bd227faba174f2330e863860b409a93838ff5e9ecd3c66620983",
+      "retrieved_at_utc": "2026-11-08T04:38:25.777971+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Billie+Eilish+Telegraph+Ave."
+    },
+    {
+      "response_sha256": "473017457e5c8a2c2f62d3e65916f534c76df9561c7b6b5cb356e5a84066e370",
+      "retrieved_at_utc": "2026-11-08T04:38:29.886768+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Billie+Eilish+THE+GREATEST+%28isolated+vocals%29"
+    },
+    {
+      "response_sha256": "b4cabf7379dca8477fee4ba111db9804d674216de04a840711aa62e86c67ebd7",
+      "retrieved_at_utc": "2026-11-08T04:38:33.801926+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Billie+Eilish+THE+GREATEST+%28slowed+%26+reverb%29"
+    },
+    {
+      "response_sha256": "f27a3ec2e1b30473d26fb380acac1eaddf5fe1f3f0cb72801700e1b91443c722",
+      "retrieved_at_utc": "2026-11-08T04:38:36.940886+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Billie+Eilish+The+Winner+Takes+it+All"
+    },
+    {
+      "response_sha256": "a5194708ae5fa66d859f9b24c5d676742a114eb47ca681d016aba677eea37a0f",
+      "retrieved_at_utc": "2026-11-08T04:38:40.804839+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Billie+Eilish+Theme+Song"
+    },
+    {
+      "response_sha256": "3fa50454f11c8ecd5d3d339d7e681f9130421679fb6fd700940d80b80fb36962",
+      "retrieved_at_utc": "2026-11-08T04:38:43.723105+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Billie+Eilish+thinkin+bout+you"
+    },
+    {
+      "response_sha256": "701580b45ac020e19d2be87154473011bf0346b175d13553906a45a06698604d",
+      "retrieved_at_utc": "2026-11-08T04:38:46.579728+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Billie+Eilish+wish+you+were+gay+%28instrumental%29"
+    },
+    {
+      "response_sha256": "ede709d932b35e92622ef7f664a62dc3d5a5daeb88364b77a783cadead22e716",
+      "retrieved_at_utc": "2026-11-08T04:38:48.214292+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Billie+Eilish+Yesterday+%28Almost+Studio+Version%29"
+    },
+    {
+      "response_sha256": "33215e892c85bd227faba174f2330e863860b409a93838ff5e9ecd3c66620983",
+      "retrieved_at_utc": "2026-11-08T04:38:51.345691+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Billie+Eilish+Your+Power+%28Vevo+live+performance%29"
+    },
+    {
+      "response_sha256": "491dc3163673ffbabe17f86cc8fb2be1890e229589074b04ada3ba451fbf6bc8",
+      "retrieved_at_utc": "2026-11-08T04:29:17.034886+00:00",
+      "url": "https://itunes.apple.com/lookup?country=US&entity=song&id=278873078&limit=200"
+    },
+    {
+      "response_sha256": "bac612aed1d02f1af66ba0e092f7c82bc5d1b0412259c193a2bedb29599bbff3",
+      "retrieved_at_utc": "2026-11-08T04:29:21.224353+00:00",
+      "url": "https://itunes.apple.com/lookup?country=ES&entity=song&id=278873078&limit=200"
+    },
+    {
+      "response_sha256": "1f42361ebc04eade9b31ff5c66d8324699fcaa6497e793a06f1ee078be944d70",
+      "retrieved_at_utc": "2026-11-08T04:38:56.569130+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Bruno+Mars+24K+%28remix%29"
+    },
+    {
+      "response_sha256": "8d06e88e3ab7a0c4efd774e9c962772d9167c16f6d443ac9196d72b8d20f7d2e",
+      "retrieved_at_utc": "2026-11-08T04:38:57.829854+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Bruno+Mars+24K+Magic+%28All+Gold+Everything+Hype+intro+%2F+dirty%29"
+    },
+    {
+      "response_sha256": "78b193a3d13f51f582e4accf927057b8838ab9d2b02a9e5cc7b3a389b5f18390",
+      "retrieved_at_utc": "2026-11-08T04:39:00.951884+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Bruno+Mars+24K+Magic+%28CK+intro+%2F+clean%29"
+    },
+    {
+      "response_sha256": "33215e892c85bd227faba174f2330e863860b409a93838ff5e9ecd3c66620983",
+      "retrieved_at_utc": "2026-11-08T04:39:04.089352+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Bruno+Mars+24K+Magic+%5BAPT+Floorbanger+Hyped+short+Edits+%2F+clean%29"
+    },
+    {
+      "response_sha256": "33215e892c85bd227faba174f2330e863860b409a93838ff5e9ecd3c66620983",
+      "retrieved_at_utc": "2026-11-08T04:39:07.321670+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Bruno+Mars+24k+Magic%2FSe%C3%B1orita+%28Paul+Mond+baile+flip%29"
+    },
+    {
+      "response_sha256": "907265bd3a2cf57df6c81ce024ec33a5b896aac27a197766717fec4c3c6dfffb",
+      "retrieved_at_utc": "2026-11-08T04:39:12.379621+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Bruno+Mars+After+Last+Night"
+    },
+    {
+      "response_sha256": "88eeaefb2e1af64cc3a9ff5b9db91653f8a3081e7b302664f8627cc8169772b4",
+      "retrieved_at_utc": "2026-11-08T04:39:15.623832+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Bruno+Mars+All+She+Knows"
+    },
+    {
+      "response_sha256": "d0d36e6cc7d3ba4edae7d12c12047efa3feebb850243f4d606a02f6f25b80091",
+      "retrieved_at_utc": "2026-11-08T04:39:18.349322+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Bruno+Mars+Billionaire"
+    },
+    {
+      "response_sha256": "11f6fc7fcd035a709cfc5046948bfdc8c91bf34cda6bc6e81d293ed9d1790afa",
+      "retrieved_at_utc": "2026-11-08T04:39:20.284307+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Bruno+Mars+Gorilla+%28intro+clean%29"
+    },
+    {
+      "response_sha256": "e3baa0f22070d5b05b073b5ba4c92dba9dfd0d6b41c61c395bdf2e6f81582da9",
+      "retrieved_at_utc": "2026-11-08T04:39:23.638687+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Bruno+Mars+Gorilla+%28Workout+mix+by+G.G.%29"
+    },
+    {
+      "response_sha256": "584bb5c188d7d9a15b7d5130f239656170a76dcea64d098cb638b049388d6f6e",
+      "retrieved_at_utc": "2026-11-08T04:39:26.591374+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Bruno+Mars+Grenade+%28Michael+Meds+mix%29"
+    },
+    {
+      "response_sha256": "632899d8f33ba9e014c7cb515dfb3cbcb926d761311ad297ca4ba02eccb67710",
+      "retrieved_at_utc": "2026-11-08T04:39:29.902074+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Bruno+Mars+Grenade+%28The+Hooligans+remix%29"
+    },
+    {
+      "response_sha256": "33215e892c85bd227faba174f2330e863860b409a93838ff5e9ecd3c66620983",
+      "retrieved_at_utc": "2026-11-08T04:39:32.969378+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Bruno+Mars+Grenade+%28Walmart+Soundcheck+version%29+%28live%29"
+    },
+    {
+      "response_sha256": "b3c7b6e0442ef9de6e037291eb5ed071e9898116774287e62dbebecf1ff81133",
+      "retrieved_at_utc": "2026-11-08T04:39:36.468102+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Bruno+Mars+I%27m+Bruno%2C+That%27s+Me+%28Trouble%29"
+    },
+    {
+      "response_sha256": "33215e892c85bd227faba174f2330e863860b409a93838ff5e9ecd3c66620983",
+      "retrieved_at_utc": "2026-11-08T04:39:39.345619+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Bruno+Mars+Just+the+Doomsday+Machine+Years+%28DJs+From+Mars+Radiocut+Bootleg%29"
+    },
+    {
+      "response_sha256": "ea4edfc06750205941240369d0d8f927b94319d8f1da1ee37006988fad5dd618",
+      "retrieved_at_utc": "2026-11-08T04:39:44.280622+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Bruno+Mars+Just+the+Way+You+Are+%282010+remix%29"
+    },
+    {
+      "response_sha256": "c9c78e2019ee6ac8b885400164aa4102828bbf29fd00ec00a9d55e46e24eefa2",
+      "retrieved_at_utc": "2026-11-08T04:39:47.404680+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Bruno+Mars+Just+the+Way+You+Are+%28remix%29"
+    },
+    {
+      "response_sha256": "33215e892c85bd227faba174f2330e863860b409a93838ff5e9ecd3c66620983",
+      "retrieved_at_utc": "2026-11-08T04:39:49.016178+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Bruno+Mars+Just+the+Way+You+Are+%28Rutger+Van+Gelder+Bootleg%29"
+    },
+    {
+      "response_sha256": "33215e892c85bd227faba174f2330e863860b409a93838ff5e9ecd3c66620983",
+      "retrieved_at_utc": "2026-11-08T04:39:52.252917+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Bruno+Mars+Lock+Out+of+Heaven+%28MWAK+remix%29"
+    },
+    {
+      "response_sha256": "9b6e44f83741e135926f35c4958c7ef16de84557ecfc4bf9424e5cd87287c2ad",
+      "retrieved_at_utc": "2026-11-08T04:39:55.421462+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Bruno+Mars+Locked+Out+of+Heaven+%28Cazzette%27s+Answering+Machine+radio+edit%29"
+    },
+    {
+      "response_sha256": "36caf6ed15d11b8653db6f8b603cf4e22f3a53dfeb459ccf35a47046756f0523",
+      "retrieved_at_utc": "2026-11-08T04:39:58.698566+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Bruno+Mars+Locked+Out+of+Heaven+%28Major+Lazer+remix%29"
+    },
+    {
+      "response_sha256": "eef85f097c58194c92038776a1de9d60443d443a6a5d6fc9630c4f6d43c188d6",
+      "retrieved_at_utc": "2026-11-08T04:40:02.856202+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Bruno+Mars+Locked+Out+of+Heaven+%28Sultan+and+Ned+Shepard+remix%2C+radio+edit%29"
+    },
+    {
+      "response_sha256": "33215e892c85bd227faba174f2330e863860b409a93838ff5e9ecd3c66620983",
+      "retrieved_at_utc": "2026-11-08T04:40:04.958969+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Bruno+Mars+Sylvia%27s+Soul+Food"
+    },
+    {
+      "response_sha256": "b2df8cfb71367b7cd21c9f2cae2244c218f64881032b2e1d0db4388dab177a6d",
+      "retrieved_at_utc": "2026-11-08T04:40:08.202502+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Bruno+Mars+That+Spidey+Life"
+    },
+    {
+      "response_sha256": "0b3b44b070191187eb38b954c758db32c4d3814e193e357bfb4753f11dbf9f17",
+      "retrieved_at_utc": "2026-11-08T04:40:13.289820+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Bruno+Mars+That%27s+What+I+Like+Vs.+Happy%3A+That%27s+What+I+Like+%2F+Happy"
+    },
+    {
+      "response_sha256": "bd606ab9efaeb71c48dcc7719010959f7737f6cd38bc9d41c38a6422baecf33e",
+      "retrieved_at_utc": "2026-11-08T04:40:16.540764+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Bruno+Mars+That%27t+What+I+Like+%2F+Please+Me"
+    },
+    {
+      "response_sha256": "b62a66fd46cc34841413cbea48c65e7e58a36507982f5ec4fa1eb50f4468d5d8",
+      "retrieved_at_utc": "2026-11-08T04:40:20.022810+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Bruno+Mars+The+Lazy+Song+%28new+version%29"
+    },
+    {
+      "response_sha256": "e958c046a4dc8a15c90e76ef23b832f8c6787e28c16db5f64b83336e4a536704",
+      "retrieved_at_utc": "2026-11-08T04:40:21.431671+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Bruno+Mars+The+Lazy+Song+Vs.+Hey+Soul+Sister%3A+Lazy+Song+%2F+Hey+Soul+Sister"
+    },
+    {
+      "response_sha256": "261fc2ff4e8b6a948b69cfac820deaedd868227232c4ba4edb5cd91ff0aa1d60",
+      "retrieved_at_utc": "2026-11-08T04:29:24.552397+00:00",
+      "url": "https://itunes.apple.com/lookup?country=US&entity=song&id=1457386767&limit=200"
+    },
+    {
+      "response_sha256": "b5aa580b4b8d41e4f9bb7a704d74892f888778f505b0206e4eb52ea66e6a871a",
+      "retrieved_at_utc": "2026-11-08T04:29:27.985257+00:00",
+      "url": "https://itunes.apple.com/lookup?country=ES&entity=song&id=1457386767&limit=200"
+    },
+    {
+      "response_sha256": "ce58eb64bbb933401b3861805fea01d7b4701bf45cefb826ba34f654c14fd64f",
+      "retrieved_at_utc": "2026-11-08T04:40:25.412836+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Camilo+BEB%C3%8A"
+    },
+    {
+      "response_sha256": "f837513c57233fc19ebb2d6d887f269ee4ea0f48969ffbe935db1c68aa19baf3",
+      "retrieved_at_utc": "2026-11-08T04:40:27.946209+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Camilo+Culpable"
+    },
+    {
+      "response_sha256": "9250419068c2a07801a822244334bacf6466aec480e2937f8904fc9fad7404b4",
+      "retrieved_at_utc": "2026-11-08T04:40:30.944904+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Camilo+C%C3%B3mo+le+digo"
+    },
+    {
+      "response_sha256": "38c75b0d5f9d515661e024e2d795888f2768f08dbc15e7ba1c9c5f57b1708d8b",
+      "retrieved_at_utc": "2026-11-08T04:40:33.906070+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Camilo+Doble+filo"
+    },
+    {
+      "response_sha256": "ac0e0da29679748a2bffbfd470c51c54521d7a4b6626df45a9f464cc4ffc56f2",
+      "retrieved_at_utc": "2026-11-08T04:40:37.012784+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Camilo+D%C3%A9jame+quererte+hoy"
+    },
+    {
+      "response_sha256": "2e123be16813633440116f62f30358541c1ec7c2d3c76d57165b5cdd85186ca4",
+      "retrieved_at_utc": "2026-11-08T04:40:40.479873+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Camilo+El+Mismo+Aire+%28Bachata+Remix+by+DJ+John+Moon%29"
+    },
+    {
+      "response_sha256": "facd87d0213104f0bfca19379c3e0bb14afd72c2be017270960cc4518b6174ca",
+      "retrieved_at_utc": "2026-11-08T04:40:43.522420+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Camilo+Quiero+explicarte"
+    },
+    {
+      "response_sha256": "83d73e9afb8c01fc5a91d117c9c8087ea8fc9ae4aabf419929f7d64d9eb75479",
+      "retrieved_at_utc": "2026-11-08T04:40:47.529048+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Camilo+Te+quiero+tanto"
+    },
+    {
+      "response_sha256": "0038e9a81dfa015934d327b0fd0b9dda6b15b510b0a902c916de22a3878bc342",
+      "retrieved_at_utc": "2026-11-08T04:40:50.413806+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Camilo+Te+vi+un+momento"
+    },
+    {
+      "response_sha256": "81bb270ba36c8b691e4b348c969040f15eadcd1f5432578f4fec6b9b2ca909aa",
+      "retrieved_at_utc": "2026-11-08T04:29:30.843650+00:00",
+      "url": "https://itunes.apple.com/lookup?country=US&entity=song&id=554369&limit=200"
+    },
+    {
+      "response_sha256": "49489862dd47563035d92db1eb7ac87386915f2ca3691cefc07a4ddce3842ba1",
+      "retrieved_at_utc": "2026-11-08T04:29:33.994314+00:00",
+      "url": "https://itunes.apple.com/lookup?country=ES&entity=song&id=554369&limit=200"
+    },
+    {
+      "response_sha256": "e0c2a6cb13dac472467d6fd44e27f14d0fda3d6af602fdb9edd2ce7d201f9d61",
+      "retrieved_at_utc": "2026-11-08T04:40:53.054035+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Carlos+Vives+Contestaci%C3%B3n+A+La+Brasilera+%28Fragmento%29"
+    },
+    {
+      "response_sha256": "f9767bb3d200b6dacea2c4a1236394912c5047ae62e1ae2138480a7ee15d01ac",
+      "retrieved_at_utc": "2026-11-08T04:40:56.306169+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Carlos+Vives+D%C3%A9jala+correr+%28Agua%29"
+    },
+    {
+      "response_sha256": "0bf1dfcd33e454d15450f989515d5adc23637eef8948e0cca133e74a8bf9648e",
+      "retrieved_at_utc": "2026-11-08T04:40:59.698582+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Carlos+Vives+D%C3%A9jame+quererte"
+    },
+    {
+      "response_sha256": "5bec3f9bc85833fb7976b52c486a554f90d89a34cd156d0bcda40c056b6783fd",
+      "retrieved_at_utc": "2026-11-08T04:41:02.949931+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Carlos+Vives+El+Contrabandista"
+    },
+    {
+      "response_sha256": "f70f2c98447bd1c1637748287644f0c17224f1d8e8c82f656ca9fe22f1c9d371",
+      "retrieved_at_utc": "2026-11-08T04:41:05.990761+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Carlos+Vives+El+destierro+de+Sim%C3%B3n"
+    },
+    {
+      "response_sha256": "73b287c34b7582435ce6a9fee8f281670bfbccd98707bc507b0ad694e94c0230",
+      "retrieved_at_utc": "2026-11-08T04:41:09.138958+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Carlos+Vives+El+hilo+%28La+Base+remix%29"
+    },
+    {
+      "response_sha256": "d34a3951831fc3f9eeaaaf26f2c27f0120c6329e1cda077b79386f31dcf7723c",
+      "retrieved_at_utc": "2026-11-08T04:41:12.288823+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Carlos+Vives+El+latido"
+    },
+    {
+      "response_sha256": "8c4afcdda29dadbc0a14782725a210f1c406676e5bb54a56be25914ee0df3392",
+      "retrieved_at_utc": "2026-11-08T04:41:15.485859+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Carlos+Vives+El+modelo+alfab%C3%A9tico"
+    },
+    {
+      "response_sha256": "2679cf6f4b510a978c043e6979c20fc2e61326bfb9bfea48f03edcbda7860367",
+      "retrieved_at_utc": "2026-11-08T04:41:18.791473+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Carlos+Vives+Hechicera+%28Pap%C3%A1+Kumb%C3%A9+remix%29"
+    },
+    {
+      "response_sha256": "072accba510f4f19d66bec47b4b3bdf3c856e6685df82a57eb22515cf2f49cc9",
+      "retrieved_at_utc": "2026-11-08T04:41:21.889634+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Carlos+Vives+Honda+herida"
+    },
+    {
+      "response_sha256": "a6cfcd0aecb2be499019e91f32dbd1e7528398b3eb6140989231258e14074612",
+      "retrieved_at_utc": "2026-11-08T04:41:25.179433+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Carlos+Vives+La+cachucha+bacana"
+    },
+    {
+      "response_sha256": "0ba037ba8970b16b942834fd4d9da4dce92970e99234fffa3c10d5a417db7e16",
+      "retrieved_at_utc": "2026-11-08T04:41:29.630450+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Carlos+Vives+La+foto+de+los+dos+%28remix%29"
+    },
+    {
+      "response_sha256": "cc67bac56038405e682cb3c3746b6dda8a5fc38699557c3e336d31ae53e98519",
+      "retrieved_at_utc": "2026-11-08T04:41:32.353807+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Carlos+Vives+La+Gota+Fria+%28Pablo+Flores+Club+mix%29"
+    },
+    {
+      "response_sha256": "f761d5dde1b57edc5655d3e11d6bb5b0b7d8a54ae70a99ddd1da1f05ded692ce",
+      "retrieved_at_utc": "2026-11-08T04:41:34.701260+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Carlos+Vives+La+mona+del+Ca%C3%B1aguate"
+    },
+    {
+      "response_sha256": "b92dc22ac854d62112018b641585af3617472388eab02b9f97027f878d221fc8",
+      "retrieved_at_utc": "2026-11-08T04:41:37.972646+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Carlos+Vives+La+puya+puy%C3%A1"
+    },
+    {
+      "response_sha256": "b52b50045cdd742d892589f69b9fa859ea358f62ce1045b87701d0f37c178608",
+      "retrieved_at_utc": "2026-11-08T04:41:41.201025+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Carlos+Vives+La+tijera"
+    },
+    {
+      "response_sha256": "b6696c04b46c936ce182a18e49f5845ea09599934f6dc895b0678ec0b9a01aa7",
+      "retrieved_at_utc": "2026-11-08T04:41:44.328480+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Carlos+Vives+Lirio+rojo"
+    },
+    {
+      "response_sha256": "18b37df6ee226e27db6a9c104d28f67b26e10c043df74b5c340f1830e91b33a5",
+      "retrieved_at_utc": "2026-11-08T04:41:47.567827+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Carlos+Vives+Los+consejos+del+difunto"
+    },
+    {
+      "response_sha256": "74bf076a2cc028cd581d5ca4e306b3a218368669c56d8e2679c7aa559f13a7a6",
+      "retrieved_at_utc": "2026-11-08T04:41:50.840774+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Carlos+Vives+Los+ni%C3%B1os+olvidados"
+    },
+    {
+      "response_sha256": "8712bd4cb9924e3e678f2f875d78c288968ed938c9f7afe3f9af8e6f2d4891be",
+      "retrieved_at_utc": "2026-11-08T04:41:54.594971+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Carlos+Vives+M%C3%A1s+que+t%C3%BA+no+hay+nadie"
+    },
+    {
+      "response_sha256": "95201688033db5131fcf98640fd9d12992c61f8fea11ed81008e4bbe0fbe0aa5",
+      "retrieved_at_utc": "2026-11-08T04:41:58.255014+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Carlos+Vives+No+hay+nada"
+    },
+    {
+      "response_sha256": "e3a6aaccc777938cdcd2a52596344ee059847a124099ae5a8f119fa60ad0dd8a",
+      "retrieved_at_utc": "2026-11-08T04:42:00.389245+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Carlos+Vives+Pa+Mayte+%2812+Inch+mix%29"
+    },
+    {
+      "response_sha256": "be3c092d268dc66246b640f0b881e7fcde3d17ec79eaccc3529406f61881da6a",
+      "retrieved_at_utc": "2026-11-08T04:42:03.662070+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Carlos+Vives+Pa+Mayte+%28Original+version%29"
+    },
+    {
+      "response_sha256": "335d254b678b21bd175d5eeb1300592f815585faa1e5bc6507cc20623dc612ed",
+      "retrieved_at_utc": "2026-11-08T04:42:06.807581+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Carlos+Vives+Pa%27+Mayte+%28remastered+30+a%C3%B1os%29"
+    },
+    {
+      "response_sha256": "3b07784a647d0ebc02b3ba0e3eea37465033ad525e2cf8ab3a2b9ca683516d40",
+      "retrieved_at_utc": "2026-11-08T04:42:11.002923+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Carlos+Vives+Pambe"
+    },
+    {
+      "response_sha256": "4309b042e96c12836cffc37485cbd138897195a15924e98e012bd5f9d991dd15",
+      "retrieved_at_utc": "2026-11-08T04:42:13.255402+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Carlos+Vives+Quadrate+Aqui"
+    },
+    {
+      "response_sha256": "c2ebf71f8d970acd397727f8710f79cd4f5aca4a4a2da01fd99107369c6696aa",
+      "retrieved_at_utc": "2026-11-08T04:42:16.499378+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Carlos+Vives+Qu%C3%A9date+aqu%C3%AD"
+    },
+    {
+      "response_sha256": "33215e892c85bd227faba174f2330e863860b409a93838ff5e9ecd3c66620983",
+      "retrieved_at_utc": "2026-11-08T04:42:19.537591+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Carlos+Vives+Sin+negativo"
+    },
+    {
+      "response_sha256": "d82d9a39401cda16ee002ecbec1c7b2c20622d3fa8745f2be9b5006ebcbe5d5c",
+      "retrieved_at_utc": "2026-11-08T04:42:22.838696+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Carlos+Vives+Sol+de+Mediod%C3%ADa"
+    },
+    {
+      "response_sha256": "dff2c66d74102add66403f98ee3c2fac1f5591ea8daef86aabab3ba990d62f46",
+      "retrieved_at_utc": "2026-11-08T04:29:37.948008+00:00",
+      "url": "https://itunes.apple.com/lookup?country=US&entity=song&id=471744&limit=200"
+    },
+    {
+      "response_sha256": "ce47c2bba03bfc68d84950c521890aa825aeed6fc69cbe6191b0d5174c9b655e",
+      "retrieved_at_utc": "2026-11-08T04:29:40.847230+00:00",
+      "url": "https://itunes.apple.com/lookup?country=ES&entity=song&id=471744&limit=200"
+    },
+    {
+      "response_sha256": "33215e892c85bd227faba174f2330e863860b409a93838ff5e9ecd3c66620983",
+      "retrieved_at_utc": "2026-11-08T04:42:25.947495+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Coldplay+Green+Eyes+%2F+Mooie+Ellebogen"
+    },
+    {
+      "response_sha256": "33215e892c85bd227faba174f2330e863860b409a93838ff5e9ecd3c66620983",
+      "retrieved_at_utc": "2026-11-08T04:42:29.172362+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Coldplay+Green+Eyes%2C+Mooie+Ellebogen+%28live%29"
+    },
+    {
+      "response_sha256": "c85f0ba6aec0fd2441378e6d0d0bc20d4d751bc934205b0116c9dbb13721544d",
+      "retrieved_at_utc": "2026-11-08T04:42:32.402700+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Coldplay+Guns"
+    },
+    {
+      "response_sha256": "bbedd27b25ee1d9ae161186522fe0e0fe45ba137ebd54704c6b381ab18df85fb",
+      "retrieved_at_utc": "2026-11-08T04:42:35.643658+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Coldplay+Heroes"
+    },
+    {
+      "response_sha256": "a08d3ce5493b00a27a7f275d2ce1b165e0fcabb4da5b2e3ce13f5c1a1881fdeb",
+      "retrieved_at_utc": "2026-11-08T04:42:38.922270+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Coldplay+High+Speed+%28instrumental%29"
+    },
+    {
+      "response_sha256": "05bb6f9318d880929346ad5119edd7b30b2c5e18eea122a468356f81018bb53a",
+      "retrieved_at_utc": "2026-11-08T04:42:42.009290+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Coldplay+Higher+Power+%28Ti%C3%ABsto+extended+remix%29"
+    },
+    {
+      "response_sha256": "33215e892c85bd227faba174f2330e863860b409a93838ff5e9ecd3c66620983",
+      "retrieved_at_utc": "2026-11-08T04:42:45.290866+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Coldplay+Humankind+%28live+in+Mexico+City%29"
+    },
+    {
+      "response_sha256": "798d41ad3d28d84e21cda6162413757d6ab817f6e3cb72bd46e07fa79dd8ee32",
+      "retrieved_at_utc": "2026-11-08T04:42:48.429990+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Coldplay+Hungry+Heart"
+    },
+    {
+      "response_sha256": "d8716e6f7bc629acec0c0ded76bf4cf18069136192198fb09592446487628f9a",
+      "retrieved_at_utc": "2026-11-08T04:42:51.651997+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Coldplay+Midnight+%28Henrik+Schwarz+remix%29"
+    },
+    {
+      "response_sha256": "7924db5abccba3c14b3baa941e5422ac8ef814e5dfbee6e19da2a57a5a23029a",
+      "retrieved_at_utc": "2026-11-08T04:42:54.846493+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Coldplay+Midnight+%28instrumental%29"
+    },
+    {
+      "response_sha256": "a31053b60fa185bc8006d600f70d96cb05fe5226fa73be540d2f27898ae85e94",
+      "retrieved_at_utc": "2026-11-08T04:42:57.974580+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Coldplay+Midnight+%28Jacoo+Remix%29"
+    },
+    {
+      "response_sha256": "33215e892c85bd227faba174f2330e863860b409a93838ff5e9ecd3c66620983",
+      "retrieved_at_utc": "2026-11-08T04:43:01.189462+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Coldplay+Midnight+%2F+Charlie+Brown"
+    },
+    {
+      "response_sha256": "33215e892c85bd227faba174f2330e863860b409a93838ff5e9ecd3c66620983",
+      "retrieved_at_utc": "2026-11-08T04:43:04.480666+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Coldplay+Mooeie+Ellebogen"
+    },
+    {
+      "response_sha256": "381342b47de7e0b16a3e661c5b8d9d0288ca7c52e58a956534a1e2ab5ef07ead",
+      "retrieved_at_utc": "2026-11-08T04:43:07.790624+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Coldplay+Murder"
+    },
+    {
+      "response_sha256": "a7af349b479933c6c710031ca174c532102efbfcd98bd619ab5e6ad280f45ff3",
+      "retrieved_at_utc": "2026-11-08T04:43:11.443233+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Coldplay+MX%2FHurts+Like+Heaven"
+    },
+    {
+      "response_sha256": "81b366db8326ae7f09912bf7d06a0bcc74a1ec2c3efd9311bc9b1bfc15b70af6",
+      "retrieved_at_utc": "2026-11-08T04:43:14.454771+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Coldplay+My+Universe+%28Coldplay+X+BTS%29"
+    },
+    {
+      "response_sha256": "454e856cb9e42dc7ac118b111659cade3bc61b6a97e690e4b5fd457651075509",
+      "retrieved_at_utc": "2026-11-08T04:43:17.318393+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Coldplay+No+More+Keeping+My+Feet+on+the+Ground"
+    },
+    {
+      "response_sha256": "3964e0941860b340eb08119b5f8d3b210ad3d3f761de4cf4147288b36026a948",
+      "retrieved_at_utc": "2026-11-08T04:43:22.310852+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Coldplay+O"
+    },
+    {
+      "response_sha256": "334a692ca7762d7ad49e8648f1bbbdf01c505035694f3000d10d9f68f66e81fa",
+      "retrieved_at_utc": "2026-11-08T04:43:23.643909+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Coldplay+Special+Track"
+    },
+    {
+      "response_sha256": "3b3e092680b048e46b984d47556f1449c2bb5f08344be25ac6aa124dbfac879c",
+      "retrieved_at_utc": "2026-11-08T04:43:26.922727+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Coldplay+Speed+of+Sound+%28B1+remix%29"
+    },
+    {
+      "response_sha256": "33215e892c85bd227faba174f2330e863860b409a93838ff5e9ecd3c66620983",
+      "retrieved_at_utc": "2026-11-08T04:43:30.171238+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Coldplay+Speed+of+Sound+%28Karl+G+%2706+edit%29"
+    },
+    {
+      "response_sha256": "5ab777c8e90eadcbc71dc05cc533606687966edb37188cf5bc6d527cacbf04c3",
+      "retrieved_at_utc": "2026-11-08T04:43:33.466859+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Coldplay+Spies+%28instrumental%29"
+    },
+    {
+      "response_sha256": "33215e892c85bd227faba174f2330e863860b409a93838ff5e9ecd3c66620983",
+      "retrieved_at_utc": "2026-11-08T04:43:36.463097+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Coldplay+The+Scientist+%28Factor+B%27s+in+Loving+Memory+of+Ellie+Gray+remix%29"
+    },
+    {
+      "response_sha256": "03b243b733efe0c1f4e91c456345c3530f9c7baa8d6f1ce79c97e592395ca384",
+      "retrieved_at_utc": "2026-11-08T04:43:41.301056+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Coldplay+The+Scientist+%28live%29"
+    },
+    {
+      "response_sha256": "0979d327760d906e5517f9cc3d0df052840772fc825e022f9c2240c4a20e637e",
+      "retrieved_at_utc": "2026-11-08T04:43:43.399355+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Coldplay+Things+I+Don%27t+Understand+%28instrumental%29"
+    },
+    {
+      "response_sha256": "33215e892c85bd227faba174f2330e863860b409a93838ff5e9ecd3c66620983",
+      "retrieved_at_utc": "2026-11-08T04:43:46.062829+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Coldplay+Til+Kingdom+Come+%3D+%E3%83%86%E3%82%A3%E3%83%AB%E3%83%BB%E3%82%AD%E3%83%B3%E3%82%B0%E3%83%80%E3%83%A0%E3%83%BB%E3%82%AB%E3%83%A0"
+    },
+    {
+      "response_sha256": "982b84728cfda7d1448bfb053de8d1b6dbbc61c957ae52da5e18474ed800f07f",
+      "retrieved_at_utc": "2026-11-08T04:43:51.686229+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Coldplay+Till+Kingdom+Come"
+    },
+    {
+      "response_sha256": "33215e892c85bd227faba174f2330e863860b409a93838ff5e9ecd3c66620983",
+      "retrieved_at_utc": "2026-11-08T04:43:52.473317+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Coldplay+What+If+%28Tom+Lord+Alge+mix%29"
+    },
+    {
+      "response_sha256": "eb8efc4c33597ea3bce9347918c184f15e86ca2a645acdc5a676971e6d045896",
+      "retrieved_at_utc": "2026-11-08T04:43:55.918223+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Coldplay+What+If%3F"
+    },
+    {
+      "response_sha256": "93314e2ae5eeb112954d2a49eb8d0d22baec43ca7556201bba5e3c15e501c60e",
+      "retrieved_at_utc": "2026-11-08T04:44:01.190579+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Coldplay+What+the+World+Needs+Now"
+    },
+    {
+      "response_sha256": "3521ba4dc0f7c600325d2e8bd7a76b748bc1c429009b3813a74c944fd157caee",
+      "retrieved_at_utc": "2026-11-08T04:44:02.694762+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Coldplay+Where+Is+My+Boy"
+    },
+    {
+      "response_sha256": "33215e892c85bd227faba174f2330e863860b409a93838ff5e9ecd3c66620983",
+      "retrieved_at_utc": "2026-11-08T04:44:05.297558+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Coldplay+White+Shadows+%28DJ+Preach+Bootleg+remix%29"
+    },
+    {
+      "response_sha256": "9abf3ec07b678b7185929751ff8e125c4a3fa66d02813aa9076cad8a021a1727",
+      "retrieved_at_utc": "2026-11-08T04:44:08.493431+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Coldplay+White+Shadows+%28instrumental%29"
+    },
+    {
+      "response_sha256": "dc4b63b73b66fc294b55b092cff0124d0d132e81ddeed0a5e28d5e1900bdc8e5",
+      "retrieved_at_utc": "2026-11-08T04:44:11.748918+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Coldplay+X+Marks+the+Spot"
+    },
+    {
+      "response_sha256": "a1b963787a758185adde575e7eb9abe8a264c8412d0e6fd4de81a1f7f8311407",
+      "retrieved_at_utc": "2026-11-08T04:29:45.479904+00:00",
+      "url": "https://itunes.apple.com/lookup?country=US&entity=song&id=1031397873&limit=200"
+    },
+    {
+      "response_sha256": "d86f0854e58c72acdcb521471c8689edbec251047f383463598e4288f65f1d76",
+      "retrieved_at_utc": "2026-11-08T04:29:48.452578+00:00",
+      "url": "https://itunes.apple.com/lookup?country=ES&entity=song&id=1031397873&limit=200"
+    },
+    {
+      "response_sha256": "3aa64d788ac17b3cf7edfda7cd82d9f3571ebfe77453707e65cc054e4f638888",
+      "retrieved_at_utc": "2026-11-08T04:44:17.083762+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Dua+Lipa+After+Light"
+    },
+    {
+      "response_sha256": "33215e892c85bd227faba174f2330e863860b409a93838ff5e9ecd3c66620983",
+      "retrieved_at_utc": "2026-11-08T04:44:18.105623+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Dua+Lipa+Autumn+Rain"
+    },
+    {
+      "response_sha256": "c93367282b5a4a8bf81197cefb00a565640ff3bfc3e2a3bc4e02302c7eb45d39",
+      "retrieved_at_utc": "2026-11-08T04:44:23.687021+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Dua+Lipa+Bad+Bad+Bad"
+    },
+    {
+      "response_sha256": "15c6b65755711cf0ce8d8b30032f12b1d41b9cbddaf1ea5121d23e99c2e6e11b",
+      "retrieved_at_utc": "2026-11-08T04:44:27.672863+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Dua+Lipa+Bang+Bang"
+    },
+    {
+      "response_sha256": "31282c8a7b39c478204984c251aa6e55a3c1ad8cde81a2fdbb39f2e29476ce28",
+      "retrieved_at_utc": "2026-11-08T04:44:30.559098+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Dua+Lipa+Be+the+One+%28With+You+remix%29"
+    },
+    {
+      "response_sha256": "33215e892c85bd227faba174f2330e863860b409a93838ff5e9ecd3c66620983",
+      "retrieved_at_utc": "2026-11-08T04:44:31.152180+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Dua+Lipa+Blow+Your+Mind+%28Mwah%29+%28Alex+Metric+remix%29"
+    },
+    {
+      "response_sha256": "c74ab88d7f2b8111225ef348de4f09e02aea54c3aeeb0a5dbfcb4db580febc4f",
+      "retrieved_at_utc": "2026-11-08T04:44:34.513755+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Dua+Lipa+Blow+Your+Mind+%28Mwah%29+%28Night+Moves+remix%29"
+    },
+    {
+      "response_sha256": "33215e892c85bd227faba174f2330e863860b409a93838ff5e9ecd3c66620983",
+      "retrieved_at_utc": "2026-11-08T04:44:37.500431+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Dua+Lipa+break+my+heart+%28OO+lazy+heartbreak+mix%29"
+    },
+    {
+      "response_sha256": "33215e892c85bd227faba174f2330e863860b409a93838ff5e9ecd3c66620983",
+      "retrieved_at_utc": "2026-11-08T04:44:40.682902+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Dua+Lipa+Break+My+Heart+%28Solardo+remix%29"
+    },
+    {
+      "response_sha256": "e37557b17d7e9732a427abffd30c5c0d9f8762057d3bd13f43a2b232a88697a1",
+      "retrieved_at_utc": "2026-11-08T04:44:44.285403+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Dua+Lipa+Carry+On"
+    },
+    {
+      "response_sha256": "8f673eba4ed34772375309aac29f2037a2e42a28052fb617386c70f4bd54a67a",
+      "retrieved_at_utc": "2026-11-08T04:44:48.883891+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Dua+Lipa+Deep"
+    },
+    {
+      "response_sha256": "195f72e225936b80f8ca47b86d4d5e633b07dfc37267baadceae72365680efa6",
+      "retrieved_at_utc": "2026-11-08T04:44:52.301016+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Dua+Lipa+Do+It+Again"
+    },
+    {
+      "response_sha256": "effe7a25353e3cde1e44b7eb3838ab28c1f9ea0759e71f77e26f902fcb8cd03c",
+      "retrieved_at_utc": "2026-11-08T04:44:56.193601+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Dua+Lipa+Don%27t+Start+Now+%28live+from+Studio+2054%29"
+    },
+    {
+      "response_sha256": "149c0567bad7cee0243a0c0e02a2afdf776397a1bdbd44cfe87151e540e404c1",
+      "retrieved_at_utc": "2026-11-08T04:44:56.762003+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Dua+Lipa+Don%27t+Start+Now+%28Never+Dull%27s+disco+rework%29"
+    },
+    {
+      "response_sha256": "ddcf5b90ec9cceaa16fc6196843a0b57f939c615e9a63e43759a5c58eaaae7a1",
+      "retrieved_at_utc": "2026-11-08T04:45:01.460533+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Dua+Lipa+Don%E2%80%99t+Start+Now+%28KAYTRANADA+remix%29"
+    },
+    {
+      "response_sha256": "332f1e771f0a9582eba5b8b675d1866a3c9568d0d009d6b02d08d994bd8d0d4e",
+      "retrieved_at_utc": "2026-11-08T04:45:05.644785+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Dua+Lipa+Don%E2%80%99t+Start+Now+%28Regard+remix%29"
+    },
+    {
+      "response_sha256": "a52fd2fd25853a49c0b64a2e4b0c41f4d893d99014877ba03d701cd9985a4c2f",
+      "retrieved_at_utc": "2026-11-08T04:45:06.358634+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Dua+Lipa+Fever+%28Vantage+remix%29"
+    },
+    {
+      "response_sha256": "1cfc87e4da428640e5f474122dae10e5558e5422a53e6ef9adb4c45f3e1230a8",
+      "retrieved_at_utc": "2026-11-08T04:45:09.585386+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Dua+Lipa+Future+Nostalgia+%28Joe+Goddard+remix%29"
+    },
+    {
+      "response_sha256": "33215e892c85bd227faba174f2330e863860b409a93838ff5e9ecd3c66620983",
+      "retrieved_at_utc": "2026-11-08T04:45:12.785487+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Dua+Lipa+Retrograde"
+    },
+    {
+      "response_sha256": "dbd442d1e22eab30cb99a9a8bf216914508efaa8ea27b9d6525713afd3371581",
+      "retrieved_at_utc": "2026-11-08T04:45:16.174411+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Dua+Lipa+Stand+My+Ground"
+    },
+    {
+      "response_sha256": "853910e818f52b9cef8142f3557f0af97066f3839c19f664fae493848a3dc42f",
+      "retrieved_at_utc": "2026-11-08T04:45:19.312538+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Dua+Lipa+Sunshine+%28live+from+the+Royal+Albert+Hall%29"
+    },
+    {
+      "response_sha256": "62e5749b568741602475a18c0b46d443462b78f428661cf113f0ecf495ac2726",
+      "retrieved_at_utc": "2026-11-08T04:45:23.109791+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Dua+Lipa+Talk+About+It"
+    },
+    {
+      "response_sha256": "5c1dbf2a83541ed93920024d720aa62e02243a4bf4dc88ddaf43749878ffd3b7",
+      "retrieved_at_utc": "2026-11-08T04:45:27.659853+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Dua+Lipa+Tell+Me"
+    },
+    {
+      "response_sha256": "3110e5acae6a97598abcb49cdcb3d6bc4581e32aa3d785b6cc93eb55a2a85188",
+      "retrieved_at_utc": "2026-11-08T04:45:29.027609+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Dua+Lipa+The+Hills"
+    },
+    {
+      "response_sha256": "f050bc72033e355476ac6c2a8e6cd117fe076bebb1a2db416ba999c02ee8cf4f",
+      "retrieved_at_utc": "2026-11-08T04:45:32.181524+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Dua+Lipa+Training+Season+%28acapella%29"
+    },
+    {
+      "response_sha256": "ee13c16fe3feb81e05553e29837dd8041700fe2d16739770dcd5f664385735ac",
+      "retrieved_at_utc": "2026-11-08T04:45:35.482949+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Dua+Lipa+Training+Season+%2F+Make+You+Mine+%28mixed%29"
+    },
+    {
+      "response_sha256": "e9494935acf726748092ef9f9dc4f7894a7c6ea5e69e75cf776bc65c43f20f4c",
+      "retrieved_at_utc": "2026-11-08T04:45:40.482247+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Dua+Lipa+Try"
+    },
+    {
+      "response_sha256": "7eaf0f04eab441a1f594f9ff4380ac9846b4c701ecd5c0d46362750a74c63e0d",
+      "retrieved_at_utc": "2026-11-08T04:45:43.132671+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Dua+Lipa+Un+Dia+%28live+from+Studio+2054%29"
+    },
+    {
+      "response_sha256": "9451e2a3edaef407593fceeaef5c4fab35b900ef890c8902734ce1833bd2318a",
+      "retrieved_at_utc": "2026-11-08T04:45:46.209625+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Dua+Lipa+Used+To+You"
+    },
+    {
+      "response_sha256": "917d0a38c8fa0331d3cb1148c14b42fbc6234da270283980a81f7cd9f7eb75d5",
+      "retrieved_at_utc": "2026-11-08T04:45:48.205313+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Dua+Lipa+We+Die+Differently"
+    },
+    {
+      "response_sha256": "d836c455734b39897d9069735ef599e46344ecf12ce3e7618952288fd5d5939c",
+      "retrieved_at_utc": "2026-11-08T04:29:52.180821+00:00",
+      "url": "https://itunes.apple.com/lookup?country=US&entity=song&id=183313439&limit=200"
+    },
+    {
+      "response_sha256": "e5c0b26d1e3e857f98b628a8f369ae941f929f2b6aecf4db5e8743edaa5cdd2d",
+      "retrieved_at_utc": "2026-11-08T04:29:55.583980+00:00",
+      "url": "https://itunes.apple.com/lookup?country=ES&entity=song&id=183313439&limit=200"
+    },
+    {
+      "response_sha256": "a19642291517d24b57bbf38288c6d209035cd446964d95766a636e31f32593de",
+      "retrieved_at_utc": "2026-11-08T04:45:51.259079+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Ed+Sheeran+Antisocial+%28MK+remix%29"
+    },
+    {
+      "response_sha256": "202b144f1c1d42b9185f3907470fd7204383d1c9ec23ae3e82656c929fedfed9",
+      "retrieved_at_utc": "2026-11-08T04:45:55.131476+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Ed+Sheeran+Chasing+Cars"
+    },
+    {
+      "response_sha256": "27f3ac8171ff8aa6f29085bbab729b3cd8d4715701c2266b5de00e0b37275fc7",
+      "retrieved_at_utc": "2026-11-08T04:45:58.019939+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Ed+Sheeran+Collaborations+Medley+%28live%29"
+    },
+    {
+      "response_sha256": "932b9b371e0df4f29ea8f7017a9260096d7016f6ff21381499a03556f65ebb3b",
+      "retrieved_at_utc": "2026-11-08T04:46:00.873734+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Ed+Sheeran+Crashing"
+    },
+    {
+      "response_sha256": "465493c29021865b3777e03c908aa6e9d598407a932f9b01f7b6279057119935",
+      "retrieved_at_utc": "2026-11-08T04:46:06.104516+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Ed+Sheeran+Crazy"
+    },
+    {
+      "response_sha256": "2191bc33b811df3c24639b8028cd72d18b50d5f3bf173c49a87064709a39154a",
+      "retrieved_at_utc": "2026-11-08T04:46:09.707401+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Ed+Sheeran+Cross+Me+%28M%E2%80%9022+remix%29"
+    },
+    {
+      "response_sha256": "b01db53f84c755e27ed03ee11bf4e8729a5a11078ccf7b111b2d2ebd7e7ee9a7",
+      "retrieved_at_utc": "2026-11-08T04:46:12.753202+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Ed+Sheeran+Dive+%28live%29"
+    },
+    {
+      "response_sha256": "9d62b35c949bb7da7233d26c1f9cf8602106a0b4b6565c87f3b53ed2449760b4",
+      "retrieved_at_utc": "2026-11-08T04:46:15.901287+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Ed+Sheeran+Don%27t+Look+Down"
+    },
+    {
+      "response_sha256": "36dc997d31de6a0303f1ec8bcc7f966612f693c1bccd0eefa7d6f7df81861228",
+      "retrieved_at_utc": "2026-11-08T04:46:19.042379+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Ed+Sheeran+Don%E2%80%99t+Look+Down+%28remix%29"
+    },
+    {
+      "response_sha256": "33215e892c85bd227faba174f2330e863860b409a93838ff5e9ecd3c66620983",
+      "retrieved_at_utc": "2026-11-08T04:46:20.048752+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Ed+Sheeran+Don%E2%80%99t+vs+Back+to+Life+%28mixed+by+DJ+Ivan+Santana%29"
+    },
+    {
+      "response_sha256": "33215e892c85bd227faba174f2330e863860b409a93838ff5e9ecd3c66620983",
+      "retrieved_at_utc": "2026-11-08T04:46:23.197683+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Ed+Sheeran+Drunk+%28Lazy+Jay%E2%80%99s+Rave-O-Lution+dub%29"
+    },
+    {
+      "response_sha256": "7b88b4277c376ced506f4214072be85d3741f449b22f0b23dec5be3cca85b73b",
+      "retrieved_at_utc": "2026-11-08T04:46:26.586445+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Ed+Sheeran+Drunk+%28Lazy+Jay%E2%80%99s+Wasted+in+London+remix%29"
+    },
+    {
+      "response_sha256": "df3632b938bad201b4e46fa5742983fc251fceb3da39d8b4ccd668df30598495",
+      "retrieved_at_utc": "2026-11-08T04:46:29.707345+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Ed+Sheeran+Dusty"
+    },
+    {
+      "response_sha256": "33215e892c85bd227faba174f2330e863860b409a93838ff5e9ecd3c66620983",
+      "retrieved_at_utc": "2026-11-08T04:46:32.834492+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Ed+Sheeran+Ed+Sheeran+Mini+Club+Mix+%28mixed+by+Allstar%29"
+    },
+    {
+      "response_sha256": "4fb97e1958ba53d3035e29a40622e8fdd8739c9059e9d6753a94b829e80d2df0",
+      "retrieved_at_utc": "2026-11-08T04:46:37.384971+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Ed+Sheeran+Lego+House+%28acoustic%29"
+    },
+    {
+      "response_sha256": "474983fd69351e6dde6b13b2dcd2a3572d663224eb692db839416c7eacd38b5f",
+      "retrieved_at_utc": "2026-11-08T04:46:39.979357+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Ed+Sheeran+Little+Bird"
+    },
+    {
+      "response_sha256": "7dcdbf041b76327a84fda845e1c0c9cbb580bf2c955f586d9f4d338abccbb299",
+      "retrieved_at_utc": "2026-11-08T04:46:42.674120+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Ed+Sheeran+Midnight"
+    },
+    {
+      "response_sha256": "4d9a33b0c09e34bc6f76133e7edbba4b0e59df04fe9a774c9b53bd997e40c8ef",
+      "retrieved_at_utc": "2026-11-08T04:46:45.778448+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Ed+Sheeran+Mindless"
+    },
+    {
+      "response_sha256": "f587dfe9908833c128df9834fa26da35acf34a6b9abe615bcbe6de29a8dca6c8",
+      "retrieved_at_utc": "2026-11-08T04:46:49.754032+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Ed+Sheeran+Moving"
+    },
+    {
+      "response_sha256": "68850d906af4b6c59e72736ad33bd1a6e6d18c8d0bf718e9b3589d878dfde482",
+      "retrieved_at_utc": "2026-11-08T04:46:52.371676+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Ed+Sheeran+Punchline"
+    },
+    {
+      "response_sha256": "b6420458fcf744f12e068ebb72ea80fbcd78daf87f19023d05ccb9e605271781",
+      "retrieved_at_utc": "2026-11-08T04:46:55.361978+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Ed+Sheeran+Rapture"
+    },
+    {
+      "response_sha256": "33215e892c85bd227faba174f2330e863860b409a93838ff5e9ecd3c66620983",
+      "retrieved_at_utc": "2026-11-08T04:46:58.504989+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Ed+Sheeran+Shape+Of+You+%28Chunky+Dip+%26+Trillogee+Bootleg%29"
+    },
+    {
+      "response_sha256": "d7107afe50ae3197a211314bdcbba83f90470773146c57d4b50b014254d4b1e8",
+      "retrieved_at_utc": "2026-11-08T04:47:02.532494+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Ed+Sheeran+Shape+of+You+%28Major+Lazer+remix%29"
+    },
+    {
+      "response_sha256": "33215e892c85bd227faba174f2330e863860b409a93838ff5e9ecd3c66620983",
+      "retrieved_at_utc": "2026-11-08T04:47:04.941687+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Ed+Sheeran+Shape+of+You+%28Noiziatrics+remix%29"
+    },
+    {
+      "response_sha256": "33215e892c85bd227faba174f2330e863860b409a93838ff5e9ecd3c66620983",
+      "retrieved_at_utc": "2026-11-08T04:47:08.092423+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Ed+Sheeran+That%E2%80%99s+On+Me+%28live+from+Narine%E2%80%99s+living+room%29"
+    },
+    {
+      "response_sha256": "920f90dbebf061c45b6767c20c818f07aa7be63acca5536115465c45058aa01f",
+      "retrieved_at_utc": "2026-11-08T04:47:11.424788+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Ed+Sheeran+The+A+Team+%28BBC+Maida+Vale+session%29"
+    },
+    {
+      "response_sha256": "b179c50cd2607c49eaf22a3102aa34feff296fc611910902603f5c8307a6ca21",
+      "retrieved_at_utc": "2026-11-08T04:47:14.567182+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Ed+Sheeran+Thinking+Out+Loud+%28Campfire+version%29"
+    },
+    {
+      "response_sha256": "d976cb2d5cc54721aaa4a615843f031994068ccec78322f24bf4a2802909e2a0",
+      "retrieved_at_utc": "2026-11-08T04:47:17.731334+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Ed+Sheeran+Toughest"
+    },
+    {
+      "response_sha256": "bebd9723897d517bc4e8dc1c2c1b98ed6b3110e26e05a7f55fa7eb6d658bb2f9",
+      "retrieved_at_utc": "2026-11-08T04:29:59.135380+00:00",
+      "url": "https://itunes.apple.com/lookup?country=US&entity=song&id=358714030&limit=200"
+    },
+    {
+      "response_sha256": "c5a5981d00333c8d30d76e6985a8b5f206305f81df0e8ff2dccce528ea0b5876",
+      "retrieved_at_utc": "2026-11-08T04:30:02.800284+00:00",
+      "url": "https://itunes.apple.com/lookup?country=ES&entity=song&id=358714030&limit=200"
+    },
+    {
+      "response_sha256": "76f9498dd801b8cd50a55370b99ff7f89d09380f8db41170e25b6309cdeb7e2e",
+      "retrieved_at_utc": "2026-11-08T04:47:21.733373+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Imagine+Dragons+30+Lives+%28original+demo+version%29"
+    },
+    {
+      "response_sha256": "33215e892c85bd227faba174f2330e863860b409a93838ff5e9ecd3c66620983",
+      "retrieved_at_utc": "2026-11-08T04:47:24.168314+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Imagine+Dragons+Blablabla"
+    },
+    {
+      "response_sha256": "34cef0fc2ea5153e18cdc875704af4ef738937f1aab718f2ea26fe9591fe82d9",
+      "retrieved_at_utc": "2026-11-08T04:47:27.684503+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Imagine+Dragons+Blurry"
+    },
+    {
+      "response_sha256": "7dc3790e8f0911b48625c228ce1a4679c51854780edf363f05078d690674aa7e",
+      "retrieved_at_utc": "2026-11-08T04:47:31.628611+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Imagine+Dragons+Burn+Out+%28Extended%29"
+    },
+    {
+      "response_sha256": "320898cc053b57142b9fe0ad04037191639daaa40e302d078d587fba76e4ab14",
+      "retrieved_at_utc": "2026-11-08T04:47:35.134106+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Imagine+Dragons+Clouds"
+    },
+    {
+      "response_sha256": "4d92f0d64c8e7c74e5e1668780ee18158a0c31f06096e6232c7345ee4d97a6d1",
+      "retrieved_at_utc": "2026-11-08T04:47:37.225633+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Imagine+Dragons+Cool+Out+%28Extended%29"
+    },
+    {
+      "response_sha256": "98ae44ab79cd05066ca50bf005893dd48ab45e0e46131e2eb6272d0dc0a52973",
+      "retrieved_at_utc": "2026-11-08T04:47:41.871803+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Imagine+Dragons+Enemy"
+    },
+    {
+      "response_sha256": "5770beeace7294459219042104f26d2fa639f00ef49f3df795745d03e9f9cdc7",
+      "retrieved_at_utc": "2026-11-08T04:47:45.067351+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Imagine+Dragons+Enemy+%28Extended%29"
+    },
+    {
+      "response_sha256": "2011b7df620a28182d0d37c62dd4e9049f9476634b475674de514086993865c0",
+      "retrieved_at_utc": "2026-11-08T04:47:48.002050+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Imagine+Dragons+I+Need+a+Minute"
+    },
+    {
+      "response_sha256": "2f5929cff1b5a97bd28ce85069d49d3ee4e555f98f372a4a82fcda59f013a443",
+      "retrieved_at_utc": "2026-11-08T04:47:49.769849+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Imagine+Dragons+I%27ve+Just+Begun"
+    },
+    {
+      "response_sha256": "a6864b21c5fe02b31eb727ba15d451cd27de8eb843fdc8cc6f03276dc8ed99f9",
+      "retrieved_at_utc": "2026-11-08T04:47:53.692316+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Imagine+Dragons+Intro"
+    },
+    {
+      "response_sha256": "0890f608c33b42d1fce861798cfc47bfe576e5814b4005a033457412afb393b9",
+      "retrieved_at_utc": "2026-11-08T04:47:56.171436+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Imagine+Dragons+Introduction"
+    },
+    {
+      "response_sha256": "57cdbcb5cafbf62bc51d4cec4b49a276b980dbebdf32317ce6c9cb322e17bbd8",
+      "retrieved_at_utc": "2026-11-08T04:47:59.683048+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Imagine+Dragons+It+Comes+Back+To+You+%28Extended%29"
+    },
+    {
+      "response_sha256": "5650b5ccbb43697a2a034db3d2070cd520123e04b0e60de17af2726e4b32274e",
+      "retrieved_at_utc": "2026-11-08T04:48:02.609269+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Imagine+Dragons+It%27s+Time+%28Kat+Krazy+extended+mix%29"
+    },
+    {
+      "response_sha256": "a3cd22e17da0752ff3cb9bb8147201a89ecd1b920856b6f1c289229a8abf7ae2",
+      "retrieved_at_utc": "2026-11-08T04:48:07.582462+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Imagine+Dragons+It%E2%80%99s+Time+%28Extended%29"
+    },
+    {
+      "response_sha256": "6dabce1f4ce82df3cb90a717c6da2339eea69e4438654ec5690608ecbb045331",
+      "retrieved_at_utc": "2026-11-08T04:48:11.190612+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Imagine+Dragons+I%E2%80%99m+So+Sorry+%28demo%29"
+    },
+    {
+      "response_sha256": "17eaa7f895e440a28fe3483d9853d2276ea8175e927448b8649bd8950496db11",
+      "retrieved_at_utc": "2026-11-08T04:48:12.238371+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Imagine+Dragons+Shots+%28Astrolith+remix%29"
+    },
+    {
+      "response_sha256": "9ad05239954a2682befcf94b00588dca382a9742e5e006b122fa31cc592e8008",
+      "retrieved_at_utc": "2026-11-08T04:48:16.843663+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Imagine+Dragons+Shots+%28demo+2%29"
+    },
+    {
+      "response_sha256": "44a85d1e9a244d2c381be59c1ddf8e5c30251d6c9043e18f93123c858ef7630b",
+      "retrieved_at_utc": "2026-11-08T04:48:19.617409+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Imagine+Dragons+Shots+%28The+Young+Professionals+remix%29"
+    },
+    {
+      "response_sha256": "0ea7b49b89632ab535841da875c78c0f23adacd916177c67d45295fc9dcfbec4",
+      "retrieved_at_utc": "2026-11-08T04:48:23.496257+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Imagine+Dragons+Speak+to+Me"
+    },
+    {
+      "response_sha256": "7377be8e0a2449b9e49ecf0d34de5f5fb1dbb4a32c6cafcbd1b6883e4fc72e53",
+      "retrieved_at_utc": "2026-11-08T04:48:25.152925+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Imagine+Dragons+The+Beating+of+My+Heart"
+    },
+    {
+      "response_sha256": "af470f165d003d89ce84370058744f5308173b1d98ccc6cf05f63344fc1eda24",
+      "retrieved_at_utc": "2026-11-08T04:48:28.651790+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Imagine+Dragons+Wings+%28instrumental%29"
+    },
+    {
+      "response_sha256": "49bf2f34425bd12518d0c9f09ee8b9a9858237fef1ec470d1eb827e5a3ca6b77",
+      "retrieved_at_utc": "2026-11-08T04:48:31.715879+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Imagine+Dragons+Wrecked+%28Extended%29"
+    },
+    {
+      "response_sha256": "33215e892c85bd227faba174f2330e863860b409a93838ff5e9ecd3c66620983",
+      "retrieved_at_utc": "2026-11-08T04:48:34.596173+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Imagine+Dragons+Your+Scars+Illuminate+%28demo+2%29"
+    },
+    {
+      "response_sha256": "61e3636a65db320fdff941fc69e54cf3fd8e06ac3fca07ec422ebc6e8c00c902",
+      "retrieved_at_utc": "2026-11-08T04:30:06.013536+00:00",
+      "url": "https://itunes.apple.com/lookup?country=US&entity=song&id=103856&limit=200"
+    },
+    {
+      "response_sha256": "ea3ab32b7d12a58ce28c6e67681b36b3d7d3b043cc632302701f23d3d64e6ba1",
+      "retrieved_at_utc": "2026-11-08T04:30:09.318740+00:00",
+      "url": "https://itunes.apple.com/lookup?country=ES&entity=song&id=103856&limit=200"
+    },
+    {
+      "response_sha256": "428aa033f4f4344a923616051b2cc9b307de90b34256773c8bb0dd5f0fe9489c",
+      "retrieved_at_utc": "2026-11-08T04:48:38.056700+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Juanes+A+Dios+le+pido+%28I+Ask+God%29"
+    },
+    {
+      "response_sha256": "440a9417f898a6d57853304092d1bbfcc53e7cbe1af0a7a84057bb6ce846062d",
+      "retrieved_at_utc": "2026-11-08T04:48:41.114231+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Juanes+Ah%C3%AD+le+va"
+    },
+    {
+      "response_sha256": "dd424cdc0a12016cb1d9757c3ff0f09c8b755d22614cc2595e4fcaa924a20689",
+      "retrieved_at_utc": "2026-11-08T04:48:44.253425+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Juanes+Alguna+vez"
+    },
+    {
+      "response_sha256": "76bb340c24be8b224087842f5d05647626399a38adcd08e55906dd191aa739d1",
+      "retrieved_at_utc": "2026-11-08T04:48:47.443293+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Juanes+Aurora"
+    },
+    {
+      "response_sha256": "6a6d99e6af5ac7a8790f0bd2a99e6baf09452198fdef40713b1942e245c5106d",
+      "retrieved_at_utc": "2026-11-08T04:48:50.699916+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Juanes+C%C3%B3mo+Pudiste"
+    },
+    {
+      "response_sha256": "f72de901b29ffbc925e1f158e989a4c1850cec9d2bef7810b992cf51e291faa5",
+      "retrieved_at_utc": "2026-11-08T04:48:54.077640+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Juanes+Destino"
+    },
+    {
+      "response_sha256": "f7b37303198462131e6c20eef39fdf0c9fa665b9398c5b581fdfcb19e82d4e23",
+      "retrieved_at_utc": "2026-11-08T04:48:57.039167+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Juanes+El+ratico+%28MOSKA+remix%29"
+    },
+    {
+      "response_sha256": "33215e892c85bd227faba174f2330e863860b409a93838ff5e9ecd3c66620983",
+      "retrieved_at_utc": "2026-11-08T04:49:00.191673+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Juanes+Es+por+ti+%28Tigo+music+sessions%29"
+    },
+    {
+      "response_sha256": "c6d50ddbaa9c40ab4dbacf545b6e959ff3f1f724da4e9b60f8a6f38fd5fb1b56",
+      "retrieved_at_utc": "2026-11-08T04:49:03.463834+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Juanes+Esto+no+acaba"
+    },
+    {
+      "response_sha256": "8d22198d35df978c4bb6463483dbce3e3c8497c70679e2ae7c25a8c39bbe7482",
+      "retrieved_at_utc": "2026-11-08T04:49:06.782432+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Juanes+Fijate+Bien"
+    },
+    {
+      "response_sha256": "c9a176d877a3cb57b90571d23a2864edcc4ca888432bf6bc9d18b297fd703573",
+      "retrieved_at_utc": "2026-11-08T04:49:09.910491+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Juanes+Hermosa+ingrata+%28Bruno+Martini+remix%29"
+    },
+    {
+      "response_sha256": "1470ba2c5288a9c7eb06e5910dcbfacecc0da970ffce7c21df7c97fb0a85595c",
+      "retrieved_at_utc": "2026-11-08T04:49:13.609827+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Juanes+La+camisa+negra+%28Toy+Hern%C3%A1ndez-remix%29"
+    },
+    {
+      "response_sha256": "33215e892c85bd227faba174f2330e863860b409a93838ff5e9ecd3c66620983",
+      "retrieved_at_utc": "2026-11-08T04:49:16.237604+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Juanes+La+luz+%28Tigo+music+sessions%29"
+    },
+    {
+      "response_sha256": "173c90fd19e27dad75e00aa30d701af4bd09505a84ad76b2e581bd17dcbc9dc0",
+      "retrieved_at_utc": "2026-11-08T04:49:19.598150+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Juanes+Lo+Nuestro"
+    },
+    {
+      "response_sha256": "33215e892c85bd227faba174f2330e863860b409a93838ff5e9ecd3c66620983",
+      "retrieved_at_utc": "2026-11-08T04:49:22.683227+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Juanes+Loco+de+amor+%28Tigo+music+sessions%29"
+    },
+    {
+      "response_sha256": "bb31fd70bf0d06edab9a5d772bde7dfb818b2cc7426efc30cbd72fd3402a19b0",
+      "retrieved_at_utc": "2026-11-08T04:49:25.866567+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Juanes+Minas+piedras"
+    },
+    {
+      "response_sha256": "a9d347681ee37646abe450ab6dc4c621363e60fd50e0b61378dffccd3fbd4317",
+      "retrieved_at_utc": "2026-11-08T04:49:30.406146+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Juanes+M%C3%A1s"
+    },
+    {
+      "response_sha256": "4860a6380786cb745d39f812224d04f921d6b632219cf6b6275648ce60ac39d4",
+      "retrieved_at_utc": "2026-11-08T04:49:32.302992+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Juanes+Nada+Que+Perder"
+    },
+    {
+      "response_sha256": "394c0a98495bf5af81a18f29358c91f1e67c736d3038e526e3ca2084f18831f2",
+      "retrieved_at_utc": "2026-11-08T04:49:35.491847+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Juanes+Para+sert+eterne"
+    },
+    {
+      "response_sha256": "33215e892c85bd227faba174f2330e863860b409a93838ff5e9ecd3c66620983",
+      "retrieved_at_utc": "2026-11-08T04:49:38.748922+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Juanes+Para+tu+amor+%28Shepherds+Bush+Empire%29"
+    },
+    {
+      "response_sha256": "85e2b4c328963c495641faa4b90438b7c99ba52ec906c8de27492a436814875e",
+      "retrieved_at_utc": "2026-11-08T04:49:41.890165+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Juanes+Perro+viejo"
+    },
+    {
+      "response_sha256": "33215e892c85bd227faba174f2330e863860b409a93838ff5e9ecd3c66620983",
+      "retrieved_at_utc": "2026-11-08T04:49:45.081373+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Juanes+Workout+I%3A+Fotografia"
+    },
+    {
+      "response_sha256": "ac3a95821fa3368106f5a705fff570499ffecd85885faade3e3de783c487fcb5",
+      "retrieved_at_utc": "2026-11-08T04:30:12.764917+00:00",
+      "url": "https://itunes.apple.com/lookup?country=US&entity=song&id=290814601&limit=200"
+    },
+    {
+      "response_sha256": "5ee40d99a66816846f3d3201adb61cea3f08caa4835b3858943f595a45e28988",
+      "retrieved_at_utc": "2026-11-08T04:30:15.943568+00:00",
+      "url": "https://itunes.apple.com/lookup?country=ES&entity=song&id=290814601&limit=200"
+    },
+    {
+      "response_sha256": "cc2c5982cbeced1ddcd1f48bfcdc94c954bfed327a241bbaede122f4fa7484b1",
+      "retrieved_at_utc": "2026-11-08T04:49:49.005316+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=KAROL+G+%2B57"
+    },
+    {
+      "response_sha256": "5706fd785702ea850b4bcc95ad263771c0ae1f8bc2656d343ce2e3309887ce63",
+      "retrieved_at_utc": "2026-11-08T04:49:53.636676+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=KAROL+G+As%C3%AD+es+el+amor"
+    },
+    {
+      "response_sha256": "f83b8e5f1f7ce0b9aee5495870e2cfe996e821a56588a55ec2d5e3e9713a4c3a",
+      "retrieved_at_utc": "2026-11-08T04:49:54.828822+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=KAROL+G+Bajo+control"
+    },
+    {
+      "response_sha256": "07341fb55952edea877c156eb03bb49c13b90fc23e73dcc8ad927330a494cdb7",
+      "retrieved_at_utc": "2026-11-08T04:49:58.217932+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=KAROL+G+Love+With+a+Quality"
+    },
+    {
+      "response_sha256": "39c9ae885264c492efe8a16f03040c58fc76483a47923d566dbd20136f28cbff",
+      "retrieved_at_utc": "2026-11-08T04:50:01.316516+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=KAROL+G+MAMIII"
+    },
+    {
+      "response_sha256": "33215e892c85bd227faba174f2330e863860b409a93838ff5e9ecd3c66620983",
+      "retrieved_at_utc": "2026-11-08T04:50:04.462791+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=KAROL+G+Mi+Luz+eterna"
+    },
+    {
+      "response_sha256": "33215e892c85bd227faba174f2330e863860b409a93838ff5e9ecd3c66620983",
+      "retrieved_at_utc": "2026-11-08T04:50:07.620539+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=KAROL+G+Provenza+%28Bachata+Versi%C3%B3n+Remix+DJC%29"
+    },
+    {
+      "response_sha256": "33215e892c85bd227faba174f2330e863860b409a93838ff5e9ecd3c66620983",
+      "retrieved_at_utc": "2026-11-08T04:50:10.731506+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=KAROL+G+Provenza+%28ETX+Guaracha+Remix%29"
+    },
+    {
+      "response_sha256": "290fa38b60daac1b09040acb9d1462b49418f7164abd6d74c248b68f7f6deb50",
+      "retrieved_at_utc": "2026-11-08T04:30:18.731372+00:00",
+      "url": "https://itunes.apple.com/lookup?country=US&entity=song&id=102834&limit=200"
+    },
+    {
+      "response_sha256": "031446ecace9225822a9507f31fdb97a18f77562ae9c24cd79a16a3817c95e98",
+      "retrieved_at_utc": "2026-11-08T04:30:22.200171+00:00",
+      "url": "https://itunes.apple.com/lookup?country=ES&entity=song&id=102834&limit=200"
+    },
+    {
+      "response_sha256": "d60869325d7d4188b262d99e3e887a9acf06d83559eb674a604d4d3f8083b6b0",
+      "retrieved_at_utc": "2026-11-08T04:50:13.998625+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Luis+Fonsi+As%C3%AD+Debe+Ser"
+    },
+    {
+      "response_sha256": "f4aaaa5480957f5698e62200ecf5ca0c8bde6c7166334943576d3d5a2477a6d8",
+      "retrieved_at_utc": "2026-11-08T04:50:17.339263+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Luis+Fonsi+Aunque+Estes+Con+%C3%89l"
+    },
+    {
+      "response_sha256": "6077d6a6e82db60f5580c1c20f27469ee090d28436a31ed6923f1a29575e600d",
+      "retrieved_at_utc": "2026-11-08T04:50:20.589711+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Luis+Fonsi+Despacito+%28Regard+remix%29"
+    },
+    {
+      "response_sha256": "f21921fb4c1e6e1ef4e9dc9214fda4e1315c41b9a09b2f727e9713848971681f",
+      "retrieved_at_utc": "2026-11-08T04:50:23.908416+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Luis+Fonsi+Despacito+%28remix%29"
+    },
+    {
+      "response_sha256": "d76f7b76a70bb6a0d80bca39b232a0c23532604325956b10667ebf1b3ddeac7a",
+      "retrieved_at_utc": "2026-11-08T04:50:27.849996+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Luis+Fonsi+Dime+que+no"
+    },
+    {
+      "response_sha256": "f063626a1322cea4b52532cefa1fcc48603347f7d47f50041e2d3d75009fb2d6",
+      "retrieved_at_utc": "2026-11-08T04:50:30.561480+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Luis+Fonsi+Echame+La+Culpa"
+    },
+    {
+      "response_sha256": "c71fd336d922741f9c6ec13cf68a4bad50239e72aea20c6f9517efd81fba1033",
+      "retrieved_at_utc": "2026-11-08T04:50:33.272242+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Luis+Fonsi+Escondido"
+    },
+    {
+      "response_sha256": "f2b41facf827aabd0e234a003faf713edbf4f15edd237313810a351e84b35c91",
+      "retrieved_at_utc": "2026-11-08T04:50:36.432378+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Luis+Fonsi+Extra%C3%B1o+sentimento"
+    },
+    {
+      "response_sha256": "cefe88e567f58e7fb782a9b88e48b7e7a8e6d6b54cb0292442b970ffc9a33310",
+      "retrieved_at_utc": "2026-11-08T04:50:39.725916+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Luis+Fonsi+Fuera+de+control"
+    },
+    {
+      "response_sha256": "679c13d7fb672f0d73428222a6ca144908cb767c77f2827c4b65b7ead52dc459",
+      "retrieved_at_utc": "2026-11-08T04:50:42.788237+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Luis+Fonsi+Keep+My+Cool"
+    },
+    {
+      "response_sha256": "e5bb5de5cf445fad16d93e9c71078ed3957c4784c7a808f940fa1bed1b711191",
+      "retrieved_at_utc": "2026-11-08T04:50:46.016508+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Luis+Fonsi+Me+ir%C3%A9+%28remix%29"
+    },
+    {
+      "response_sha256": "c252d4e49a1a42fca1971337d1657ca3492ab173e54e3fa4ca4aff1fd241b5d0",
+      "retrieved_at_utc": "2026-11-08T04:50:49.234395+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Luis+Fonsi+Me+lo+dice+el+alma"
+    },
+    {
+      "response_sha256": "61faef9765f2ab8d70071d62e77b43ef72ece73e02e4ff9cc0c69de4a96e4092",
+      "retrieved_at_utc": "2026-11-08T04:50:52.349842+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Luis+Fonsi+Me+lo+dijo+el+silencio"
+    },
+    {
+      "response_sha256": "cefba5d4bfd19d29031ad1a52b6f7d27d5432dc83e9460102016946c86e0d8d6",
+      "retrieved_at_utc": "2026-11-08T04:50:56.149504+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Luis+Fonsi+Mi+sue%C3%B1o+%28club+mix%29"
+    },
+    {
+      "response_sha256": "6ae651774295a31978ec361decef1cd697a780b3fb345d1c843f5a0abc296254",
+      "retrieved_at_utc": "2026-11-08T04:50:59.651686+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Luis+Fonsi+No+Me+Doy+por+Vencido+%5BUrban+Remix%5D"
+    },
+    {
+      "response_sha256": "5c112dfffa7114c339ff563216df11bc0e9b587d78b43acd42b8ba902867ba91",
+      "retrieved_at_utc": "2026-11-08T04:51:02.683160+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Luis+Fonsi+Not+on+You"
+    },
+    {
+      "response_sha256": "80da5b5ccd6370478252e447f2d7c9b96246967079cf5561dc536a4eacf24ceb",
+      "retrieved_at_utc": "2026-11-08T04:51:05.605434+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Luis+Fonsi+Por+ella"
+    },
+    {
+      "response_sha256": "31c9cb305e821a83cbddd735d24fb4806a3d4f0a517d56ce7e6e4695a5f0e10b",
+      "retrieved_at_utc": "2026-11-08T04:51:08.465287+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Luis+Fonsi+Qui%C3%A9n+le+va+a+decir"
+    },
+    {
+      "response_sha256": "9b939af6551286917d21e76a520b4e7e55666890d809ce2309a46a26739ce793",
+      "retrieved_at_utc": "2026-11-08T04:51:12.658477+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Luis+Fonsi+Qu%C3%A9+quieres+de+m%C3%AD"
+    },
+    {
+      "response_sha256": "5ba6ff51108196ae7261ac53e4c4dfd97e31bea99b3df99fbb7380b4c4976c59",
+      "retrieved_at_utc": "2026-11-08T04:51:14.786538+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Luis+Fonsi+Save+Me"
+    },
+    {
+      "response_sha256": "33215e892c85bd227faba174f2330e863860b409a93838ff5e9ecd3c66620983",
+      "retrieved_at_utc": "2026-11-08T04:51:17.998211+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Luis+Fonsi+Secret+%28Lenny+B.+club+mix%29"
+    },
+    {
+      "response_sha256": "0db6914638a72ebad066bd6fb5a81d104b31ef5f08d04c5ff35124afb675d35c",
+      "retrieved_at_utc": "2026-11-08T04:51:21.311245+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Luis+Fonsi+Todo+vuelve+a+empezar"
+    },
+    {
+      "response_sha256": "6868f928872fd245a9be18751f87f5761a603b6bddafb2e3246179f76f8f96ff",
+      "retrieved_at_utc": "2026-11-08T04:51:24.651867+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Luis+Fonsi+Turn+It+Up"
+    },
+    {
+      "response_sha256": "ff192b446d76f62b6fae7ea0aa59dff99055a11f6b47216aa04ee32006482b57",
+      "retrieved_at_utc": "2026-11-08T04:51:27.672251+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Luis+Fonsi+V%C3%ADctima"
+    },
+    {
+      "response_sha256": "0cebd61867b249af0993781d2847ce22381a65a0fe315f515d614fb90090095d",
+      "retrieved_at_utc": "2026-11-08T04:51:31.140733+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Luis+Fonsi+Y+ahora+c%C3%B3mo+te+olvido"
+    },
+    {
+      "response_sha256": "f2236a7a6d0db5725486c78bdc19789e39eb1fca1e57406b99738625244c0e52",
+      "retrieved_at_utc": "2026-11-08T04:51:34.174270+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Luis+Fonsi+Yo+frente+al+amor"
+    },
+    {
+      "response_sha256": "a4c2c70072e79074b62660df073d2ea7aa692d59772526d713acac02f0a291ac",
+      "retrieved_at_utc": "2026-11-08T04:30:24.980117+00:00",
+      "url": "https://itunes.apple.com/lookup?country=US&entity=song&id=14937569&limit=200"
+    },
+    {
+      "response_sha256": "9ef0f07ca84fb98e25c87426ffcc48e3c2db19a5002b82e83f4c6d539309f0e0",
+      "retrieved_at_utc": "2026-11-08T04:30:28.097566+00:00",
+      "url": "https://itunes.apple.com/lookup?country=ES&entity=song&id=14937569&limit=200"
+    },
+    {
+      "response_sha256": "fc38a1431e7587e186a976eb6c8d1a1c08d939310379a6f550f08b110e1eedb2",
+      "retrieved_at_utc": "2026-11-08T04:51:38.324385+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Natalia+Lafourcade+Azul+%28en+vivo%29"
+    },
+    {
+      "response_sha256": "e0babfddb98c596c4c584bac0d58db229bba2bad3132bc58909b6cab5af5bddb",
+      "retrieved_at_utc": "2026-11-08T04:51:40.379096+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Natalia+Lafourcade+Burbujas+de+amor"
+    },
+    {
+      "response_sha256": "6fd37bf3c6c5259fded32fd1ca7a15f5d51cf494157e89d2bda5aa112f0b602e",
+      "retrieved_at_utc": "2026-11-08T04:51:44.992162+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Natalia+Lafourcade+El+fin"
+    },
+    {
+      "response_sha256": "cece1cb6f580b90aa60c1df026e258ab5ac30740542d5c2207fa7333f40d7d4a",
+      "retrieved_at_utc": "2026-11-08T04:51:46.994709+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Natalia+Lafourcade+Elefantes+%28remix%29"
+    },
+    {
+      "response_sha256": "3e84d0b77f92383087226d70b5af48827f301a15f55a1165e888f44c0d2128b5",
+      "retrieved_at_utc": "2026-11-08T04:51:50.482186+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Natalia+Lafourcade+Hoy+mi+d%C3%ADa+uno"
+    },
+    {
+      "response_sha256": "e9b129841b637613eaba701622ff628ae2b4c753561d7dd9b1efc332b1f3a52d",
+      "retrieved_at_utc": "2026-11-08T04:51:53.274252+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Natalia+Lafourcade+Ilumina"
+    },
+    {
+      "response_sha256": "33215e892c85bd227faba174f2330e863860b409a93838ff5e9ecd3c66620983",
+      "retrieved_at_utc": "2026-11-08T04:51:56.461705+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Natalia+Lafourcade+La+Llorona+%28versi%C3%B3n+ac%C3%BAstica%29"
+    },
+    {
+      "response_sha256": "f8beedfefa1056e518802e1834c06be4c35b48b12cd44fe44b541a9cff46585f",
+      "retrieved_at_utc": "2026-11-08T04:51:59.658255+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Natalia+Lafourcade+Llevarte+a+Marte"
+    },
+    {
+      "response_sha256": "81ebb5c805ba18d1485c9d07939a5d59c0e71ef14f3986c43d61bde3a0cc3c1b",
+      "retrieved_at_utc": "2026-11-08T04:52:02.995375+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Natalia+Lafourcade+Lo+que+construimos+%28lyric+video%29"
+    },
+    {
+      "response_sha256": "4381011d7a0850d2416cfaf3b8f2d315544b4d2e5a2c67ef89f042a3441b573f",
+      "retrieved_at_utc": "2026-11-08T04:52:06.075647+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Natalia+Lafourcade+Ma%C3%B1ana+olvidar%C3%A9"
+    },
+    {
+      "response_sha256": "e790a08bfdbbc7ed0d1de4a8a49550a6b42018bced2917e83d091a35ddb1a80b",
+      "retrieved_at_utc": "2026-11-08T04:52:09.257427+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Natalia+Lafourcade+Nos+llevamos+tan+bien"
+    },
+    {
+      "response_sha256": "5a15f4d864d7349d9be2007f97827b04bfe7bdae5422c0587e5a8a09d944352c",
+      "retrieved_at_utc": "2026-11-08T04:52:12.630380+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Natalia+Lafourcade+Oraci%C3%B3n+Caribe"
+    },
+    {
+      "response_sha256": "23ce6a927b69a0cbdca71fd97f496ffb699bc6ae995805d654554f084749973d",
+      "retrieved_at_utc": "2026-11-08T04:52:15.835366+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Natalia+Lafourcade+Te+sigo"
+    },
+    {
+      "response_sha256": "2654dc92c64bd439dbf86a0861cf04a0d9201ed2a2ef80ec669b32a9e57c6644",
+      "retrieved_at_utc": "2026-11-08T04:52:18.891115+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Natalia+Lafourcade+Tiempo+al+viento+%28ac%C3%BAstica%29"
+    },
+    {
+      "response_sha256": "4f58ce8d17b3bf289443316675ea56939c1eaac625b3e2d10fa7db7c239f791d",
+      "retrieved_at_utc": "2026-11-08T04:52:22.547628+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Natalia+Lafourcade+Todo+lo+que+tengo+es+real"
+    },
+    {
+      "response_sha256": "33215e892c85bd227faba174f2330e863860b409a93838ff5e9ecd3c66620983",
+      "retrieved_at_utc": "2026-11-08T04:52:25.302388+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Natalia+Lafourcade+Viaje+por+lo+eterno"
+    },
+    {
+      "response_sha256": "cbd0012e28fc2ef5158358638cae1206f2d12d4db35a0d02bf11524b028d9b8c",
+      "retrieved_at_utc": "2026-11-08T04:52:29.981137+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Natalia+Lafourcade+Y+todo+para+que"
+    },
+    {
+      "response_sha256": "4e7d0791ff0dbcad9f5861ad427a72ec800a3ebfe16d92e349f0322a059c32b0",
+      "retrieved_at_utc": "2026-11-08T04:30:32.147867+00:00",
+      "url": "https://itunes.apple.com/lookup?country=US&entity=song&id=313845115&limit=200"
+    },
+    {
+      "response_sha256": "2b2ebcc4314b11702160155d49fcb8b29f2ed4d204cb3ac7365fb5b55f812a6e",
+      "retrieved_at_utc": "2026-11-08T04:30:35.329412+00:00",
+      "url": "https://itunes.apple.com/lookup?country=ES&entity=song&id=313845115&limit=200"
+    },
+    {
+      "response_sha256": "33215e892c85bd227faba174f2330e863860b409a93838ff5e9ecd3c66620983",
+      "retrieved_at_utc": "2026-11-08T04:52:31.762659+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=ROSAL%C3%8DA+A+pal%C3%A9+%28Afraamix%29"
+    },
+    {
+      "response_sha256": "fadafbd3bd99e894d95971e9ad90346718b231fa3abe2b02dfe1761cbbe29b0c",
+      "retrieved_at_utc": "2026-11-08T04:52:34.912391+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=ROSAL%C3%8DA+A+pal%C3%A9+%28Gesaffelstein+remix%29"
+    },
+    {
+      "response_sha256": "e06694e12d081bb58f6b3955d978dc63c168fc6134d81757b93f611a46b7c20f",
+      "retrieved_at_utc": "2026-11-08T04:52:38.161045+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=ROSAL%C3%8DA+A+Pal%C3%A9+%28remix%29"
+    },
+    {
+      "response_sha256": "33215e892c85bd227faba174f2330e863860b409a93838ff5e9ecd3c66620983",
+      "retrieved_at_utc": "2026-11-08T04:52:41.378223+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=ROSAL%C3%8DA+BIZCOCHITO+%28LEORD+Y+HARACA+KIKO+REMIX%29"
+    },
+    {
+      "response_sha256": "33215e892c85bd227faba174f2330e863860b409a93838ff5e9ecd3c66620983",
+      "retrieved_at_utc": "2026-11-08T04:52:44.541704+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=ROSAL%C3%8DA+BIZCOCHITO+%28Never+Dull+extended+remix%29"
+    },
+    {
+      "response_sha256": "249e01ae4aa47ed2c594a071c6eb7aff570912dd967ed9218cd912e106209cc3",
+      "retrieved_at_utc": "2026-11-08T04:52:50.158402+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=ROSAL%C3%8DA+Con+altura"
+    },
+    {
+      "response_sha256": "33215e892c85bd227faba174f2330e863860b409a93838ff5e9ecd3c66620983",
+      "retrieved_at_utc": "2026-11-08T04:52:50.910790+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=ROSAL%C3%8DA+Dio%24+No%24+Libre+Del+Dinero+%28Henry+Saiz+remix%29"
+    },
+    {
+      "response_sha256": "33215e892c85bd227faba174f2330e863860b409a93838ff5e9ecd3c66620983",
+      "retrieved_at_utc": "2026-11-08T04:52:54.061070+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=ROSAL%C3%8DA+MOTOMAMI+%28ICQ+BABY+remix%29"
+    },
+    {
+      "response_sha256": "a51b971c19ccc4afab3ebabc5cebe66731a753330dda3de6f303b05e082adbb4",
+      "retrieved_at_utc": "2026-11-08T04:52:57.323288+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=ROSAL%C3%8DA+Nothing%E2%80%99s+Special"
+    },
+    {
+      "response_sha256": "9a95a4f46fe845c7dedbfc91d8ba2144be4f54b640f1f7870a98324be5e63aa2",
+      "retrieved_at_utc": "2026-11-08T04:53:00.638504+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=ROSAL%C3%8DA+Omega"
+    },
+    {
+      "response_sha256": "33215e892c85bd227faba174f2330e863860b409a93838ff5e9ecd3c66620983",
+      "retrieved_at_utc": "2026-11-08T04:53:03.742139+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=ROSAL%C3%8DA+Saoko+%28King+Doudou+remix%29"
+    },
+    {
+      "response_sha256": "639c1ebde4519d51471bd859cb9e8f767bb60eb2ffe76e7f7300bfbc25572c3e",
+      "retrieved_at_utc": "2026-11-08T04:53:07.045463+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=ROSAL%C3%8DA+%C2%A1Ay%2C+Paquita%21"
+    },
+    {
+      "response_sha256": "89f778a2e796dc7cc99720345c9825ef8c10737f65659de085c925d8cd0bfe7b",
+      "retrieved_at_utc": "2026-11-08T04:30:37.916233+00:00",
+      "url": "https://itunes.apple.com/lookup?country=US&entity=song&id=722264654&limit=200"
+    },
+    {
+      "response_sha256": "02ab1652e83808d04b87918e82352024dffad29d52773e428229ddf1510dd322",
+      "retrieved_at_utc": "2026-11-08T04:30:41.777699+00:00",
+      "url": "https://itunes.apple.com/lookup?country=ES&entity=song&id=722264654&limit=200"
+    },
+    {
+      "response_sha256": "7b2f2b906a8ad63cd1c8ef0d8e3234f2c43c46b6a65729173e3f8878a3277a7e",
+      "retrieved_at_utc": "2026-11-08T04:53:10.226713+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Sebasti%C3%A1n+Yatra+Alguien+rob%C3%B3"
+    },
+    {
+      "response_sha256": "40e2dd370b8c227067c2945c4dda28f7c2b3db96dc4bce86dbc4cc3ebb344c18",
+      "retrieved_at_utc": "2026-11-08T04:53:14.556756+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Sebasti%C3%A1n+Yatra+Amen"
+    },
+    {
+      "response_sha256": "b63fa12a6fe75a4ad52c4d969652573eac1c086e4769697f5bea8550c0c04940",
+      "retrieved_at_utc": "2026-11-08T04:53:18.041904+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Sebasti%C3%A1n+Yatra+Como+si+nada"
+    },
+    {
+      "response_sha256": "26f0f37a6b0583e117f1021867b2cb3e5b8ac061d82985638fdf8bdbb415167b",
+      "retrieved_at_utc": "2026-11-08T04:53:20.548054+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Sebasti%C3%A1n+Yatra+Dime"
+    },
+    {
+      "response_sha256": "33215e892c85bd227faba174f2330e863860b409a93838ff5e9ecd3c66620983",
+      "retrieved_at_utc": "2026-11-08T04:53:23.020512+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Sebasti%C3%A1n+Yatra+El+beve+espacio+en+que+no+est%C3%A1s"
+    },
+    {
+      "response_sha256": "5c0a93eb701f590b8f662aabf81fcfe2f144af09a8a37e932639921f06542364",
+      "retrieved_at_utc": "2026-11-08T04:53:26.287123+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Sebasti%C3%A1n+Yatra+El+final+que+so%C3%B1%C3%A1bamos"
+    },
+    {
+      "response_sha256": "ec24a0cf1c5b7407896095e21d9d8ba327d9c40c87854e45f685fca67403f4a0",
+      "retrieved_at_utc": "2026-11-08T04:53:29.433262+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Sebasti%C3%A1n+Yatra+El+psic%C3%B3logo"
+    },
+    {
+      "response_sha256": "735c72f19c06a15902928fc4e9cb88fc8adf9d766fbf473dcc0ed08cb0718717",
+      "retrieved_at_utc": "2026-11-08T04:53:32.578316+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Sebasti%C3%A1n+Yatra+Para+olvidar+%28ac%C3%BAstica%29"
+    },
+    {
+      "response_sha256": "96620c489a552197fea5b9723c72f2f0081aa08dee98347938be373fb46d92da",
+      "retrieved_at_utc": "2026-11-08T04:53:35.740044+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Sebasti%C3%A1n+Yatra+Par%C3%ADs"
+    },
+    {
+      "response_sha256": "03dc47b6856ed91fff403ba7794556cd5af3f157a6cdcdc07774c6d2dd62e422",
+      "retrieved_at_utc": "2026-11-08T04:53:40.019455+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Sebasti%C3%A1n+Yatra+Por+perro"
+    },
+    {
+      "response_sha256": "97e2ff69362f461269a819eb8e7ce87cc03ffe99b898119a8d7c03811b31577f",
+      "retrieved_at_utc": "2026-11-08T04:53:42.261199+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Sebasti%C3%A1n+Yatra+Querida"
+    },
+    {
+      "response_sha256": "d2f583dafeead9796c9416568b1f77dc99ed0ea1a8397b73201ee63c6771fbdb",
+      "retrieved_at_utc": "2026-11-08T04:53:45.701677+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Sebasti%C3%A1n+Yatra+Robarte+un+beso+%28One+World%3A+Together+at+Home%29"
+    },
+    {
+      "response_sha256": "f2066b65886d932316367b1b9ea5e79beb47af8735238f48d640bd7a3d6b31a9",
+      "retrieved_at_utc": "2026-11-08T04:53:50.038779+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Sebasti%C3%A1n+Yatra+Runaway"
+    },
+    {
+      "response_sha256": "6617b5054b0a1a79214011ea0ea9eb493005063ab837ae381eec34c5f4d472c6",
+      "retrieved_at_utc": "2026-11-08T04:53:51.994767+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Sebasti%C3%A1n+Yatra+Sabrosura"
+    },
+    {
+      "response_sha256": "08dc861d175a8a96f2fe22a0541dcb34f5fae092627a69ed4f83c6c39e339326",
+      "retrieved_at_utc": "2026-11-08T04:53:54.982094+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Sebasti%C3%A1n+Yatra+%C3%93leo+de+mujer+con+sombrero"
+    },
+    {
+      "response_sha256": "52a4ac6d6a0a934b6805690cc7760f27a0725e6f857988398820a35b07a6eaef",
+      "retrieved_at_utc": "2026-11-08T04:30:44.949191+00:00",
+      "url": "https://itunes.apple.com/lookup?country=US&entity=song&id=889327&limit=200"
+    },
+    {
+      "response_sha256": "38097593bcda6100edc338c6fbbe8ebb2f87138fc04f6c1a7aef6f273c37925c",
+      "retrieved_at_utc": "2026-11-08T04:30:48.171495+00:00",
+      "url": "https://itunes.apple.com/lookup?country=ES&entity=song&id=889327&limit=200"
+    },
+    {
+      "response_sha256": "33215e892c85bd227faba174f2330e863860b409a93838ff5e9ecd3c66620983",
+      "retrieved_at_utc": "2026-11-08T04:53:58.269593+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Shakira+Addicted+to+You+%28DJ+Chus+Iberican+vocal+mix%29"
+    },
+    {
+      "response_sha256": "33215e892c85bd227faba174f2330e863860b409a93838ff5e9ecd3c66620983",
+      "retrieved_at_utc": "2026-11-08T04:54:01.414255+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Shakira+Addicted+to+You+%28DJ+Chus+radio+mix%29"
+    },
+    {
+      "response_sha256": "a9753a1de9492cc7b22060b05e8adc7a6af08a9c83e6e61c742d31da66882d71",
+      "retrieved_at_utc": "2026-11-08T04:54:04.919036+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Shakira+Back+in+Black"
+    },
+    {
+      "response_sha256": "6de72a9b37b1aef877b7dd88c37ab8ee07353d13ad727aa6dd2dd1921de1aeec",
+      "retrieved_at_utc": "2026-11-08T04:54:07.960778+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Shakira+Bersama+S+One"
+    },
+    {
+      "response_sha256": "74b8864200c59128077ecf05ba5cfcb28b88c03287e3fc197697eedf0e1de0c5",
+      "retrieved_at_utc": "2026-11-08T04:54:11.140374+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Shakira+Can%27t+Remember+to+Forget+You+%28TOKYO+SKA+PARADISE+ORCHESTRA+REMIX%29"
+    },
+    {
+      "response_sha256": "c48f2e407c85663f19dfacf3fabe8a58f42e8bdbb1b9bec241c038d71c88106e",
+      "retrieved_at_utc": "2026-11-08T04:54:14.913759+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Shakira+Can%E2%80%99t+Remember+to+Forget+You"
+    },
+    {
+      "response_sha256": "a11d8d22b3d9858eef9e6a16febd7abcf4d20009a06487277f24bbbf3f43dc56",
+      "retrieved_at_utc": "2026-11-08T04:54:19.907079+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Shakira+Hips+Don%27t+Lie+%28Wyclef+mix+show+mix%29"
+    },
+    {
+      "response_sha256": "3af37498bb64ba95871a33aefc5ed6dc67e900844ca57b38e1de7004b44798ce",
+      "retrieved_at_utc": "2026-11-08T04:54:23.688790+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Shakira+Hips+Don%E2%80%99t+Lie+%28Spotify+Anniversary+version%29"
+    },
+    {
+      "response_sha256": "33215e892c85bd227faba174f2330e863860b409a93838ff5e9ecd3c66620983",
+      "retrieved_at_utc": "2026-11-08T04:54:23.961734+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Shakira+Illegal+%28Johnny+Vicious+Roxy+Radio+Mix%29"
+    },
+    {
+      "response_sha256": "33215e892c85bd227faba174f2330e863860b409a93838ff5e9ecd3c66620983",
+      "retrieved_at_utc": "2026-11-08T04:54:27.169022+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Shakira+Illegal+%28Johnny+Vicious+Warehouse+Radio+Mix%29"
+    },
+    {
+      "response_sha256": "33215e892c85bd227faba174f2330e863860b409a93838ff5e9ecd3c66620983",
+      "retrieved_at_utc": "2026-11-08T04:54:30.440605+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Shakira+Inevitable+%28Soft+Final+Ballad%29"
+    },
+    {
+      "response_sha256": "c9af251a90a6cd040fcd433ee0c7103be2151cc3f94ad03c7b38fba1b53b791c",
+      "retrieved_at_utc": "2026-11-08T04:54:34.678797+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Shakira+La+La+La+%28Brasil+2014%29"
+    },
+    {
+      "response_sha256": "49b9b43a4653a6e2782b2444467887c1242b8cf06f64db66ed3d46715c5fc1ad",
+      "retrieved_at_utc": "2026-11-08T04:54:36.719528+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Shakira+La+maza"
+    },
+    {
+      "response_sha256": "33215e892c85bd227faba174f2330e863860b409a93838ff5e9ecd3c66620983",
+      "retrieved_at_utc": "2026-11-08T04:54:40.004073+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Shakira+La+Tortura+%28DJ+Manish+Arabhanghra+remix%29"
+    },
+    {
+      "response_sha256": "33215e892c85bd227faba174f2330e863860b409a93838ff5e9ecd3c66620983",
+      "retrieved_at_utc": "2026-11-08T04:54:43.110356+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Shakira+La+tortura+%28DJ+Manish+Arabhangra+remix%29"
+    },
+    {
+      "response_sha256": "33215e892c85bd227faba174f2330e863860b409a93838ff5e9ecd3c66620983",
+      "retrieved_at_utc": "2026-11-08T04:54:46.370570+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Shakira+Las+de+la+infuicion+%28club+extended+mix%29"
+    },
+    {
+      "response_sha256": "33215e892c85bd227faba174f2330e863860b409a93838ff5e9ecd3c66620983",
+      "retrieved_at_utc": "2026-11-08T04:54:49.649520+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Shakira+Las+de+la+intuici%C3%B3n+%28English+radio+Pacha+Red+mix%29"
+    },
+    {
+      "response_sha256": "33215e892c85bd227faba174f2330e863860b409a93838ff5e9ecd3c66620983",
+      "retrieved_at_utc": "2026-11-08T04:54:52.797519+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Shakira+Las+de+La+Intuici%C3%B3n+%28Jim+%27Shaft%27+Ryan+Zoned+Out+Spanish+remix%29"
+    },
+    {
+      "response_sha256": "0c508f114914e8a6a81e61b9ffee6aea4496739c6f5982befecb3759f2339991",
+      "retrieved_at_utc": "2026-11-08T04:54:55.988221+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Shakira+Loba+%28Album+Version%29"
+    },
+    {
+      "response_sha256": "33215e892c85bd227faba174f2330e863860b409a93838ff5e9ecd3c66620983",
+      "retrieved_at_utc": "2026-11-08T04:54:59.140309+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Shakira+She+Wolf+%28Moto+Blanco+radio+edit%29"
+    },
+    {
+      "response_sha256": "a9330ac023097da96a787bdcd191de98af87a9adb5c65c1b82f1b37aea558ed4",
+      "retrieved_at_utc": "2026-11-08T04:55:02.775636+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Shakira+She+Wolf+-+sped%E2%80%90up"
+    },
+    {
+      "response_sha256": "71deb7bd17609267d0db6341a8e8cdd7be7680755adc5b25927a33d01028b1d1",
+      "retrieved_at_utc": "2026-11-08T04:55:05.629853+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Shakira+Sombra"
+    },
+    {
+      "response_sha256": "613ae4594dbefc618bf3a3fc8e2a0c79ff966abdab90cfe34e020f271d60b7ef",
+      "retrieved_at_utc": "2026-11-08T04:55:08.924800+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Shakira+Te+aviso"
+    },
+    {
+      "response_sha256": "33215e892c85bd227faba174f2330e863860b409a93838ff5e9ecd3c66620983",
+      "retrieved_at_utc": "2026-11-08T04:55:12.008486+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Shakira+Te+aviso%2C+te+anuncio+%28Tango%29+%28Gigidagostinopsicoremix+edit%29"
+    },
+    {
+      "response_sha256": "4e25606e7d49629ec0a57aaf414a676c8a389d6d5aec2f27b698823eac4d9627",
+      "retrieved_at_utc": "2026-11-08T04:55:16.954448+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Shakira+Techno+Remix"
+    },
+    {
+      "response_sha256": "b56b75b020a913f22d035850e0d9fd80bf69d139a18e5e1599fc03479a5b02cb",
+      "retrieved_at_utc": "2026-11-08T04:55:18.546615+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Shakira+Timor"
+    },
+    {
+      "response_sha256": "a9d502aa3a4ce20681c53abddb283cbda08eb988db35c553d3537fb5c2183408",
+      "retrieved_at_utc": "2026-11-08T04:55:21.906960+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Shakira+T%C3%BA+%287%22%29"
+    },
+    {
+      "response_sha256": "1f14061910257574eb96449bd13beecb9420754ab85ca44cbd0fca0dd9988ca7",
+      "retrieved_at_utc": "2026-11-08T04:55:25.321049+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Shakira+T%C3%BA+%28dance+radio+edit%29"
+    },
+    {
+      "response_sha256": "33215e892c85bd227faba174f2330e863860b409a93838ff5e9ecd3c66620983",
+      "retrieved_at_utc": "2026-11-08T04:55:28.181006+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Shakira+T%C3%BA+%28Smog+Underground+Trip%29"
+    },
+    {
+      "response_sha256": "bdce1365bae450fdc42f42d9a775f1f55683cc0ecd490110bc62174f621073f6",
+      "retrieved_at_utc": "2026-11-08T04:55:31.213503+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Shakira+Um+pouco+de+amor+%28Portugu%C3%AAs%29"
+    },
+    {
+      "response_sha256": "3e25c19d6f6f4dca5a0d8623ef2c2a5197050886d617be4aafeb0c43196ffbe0",
+      "retrieved_at_utc": "2026-11-08T04:30:49.721926+00:00",
+      "url": "https://itunes.apple.com/lookup?country=US&entity=song&id=159260351&limit=200"
+    },
+    {
+      "response_sha256": "bf341011cc10daba2f34afb7ac063eeb3270789ab784b1dcea240e7a776dbe21",
+      "retrieved_at_utc": "2026-11-08T04:30:55.278135+00:00",
+      "url": "https://itunes.apple.com/lookup?country=ES&entity=song&id=159260351&limit=200"
+    },
+    {
+      "response_sha256": "cc5b060afcccc954a19875ac66065b917df62e61ca212d595d618c0d28a88e16",
+      "retrieved_at_utc": "2026-11-08T04:55:36.887195+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Taylor+Swift+Better+Man"
+    },
+    {
+      "response_sha256": "0e8d07d38305f05833245cb2952a33e149be210ddbf701711c481728d437e411",
+      "retrieved_at_utc": "2026-11-08T04:55:39.883799+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Taylor+Swift+Better+Off"
+    },
+    {
+      "response_sha256": "3f3b50b0b416a9a702ddbc8930165a605279c14c327feb5ccc84a4c2ee2f2155",
+      "retrieved_at_utc": "2026-11-08T04:55:41.134659+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Taylor+Swift+Blank+Space+%28Dirty+Pop+Radio+Mix%29"
+    },
+    {
+      "response_sha256": "33215e892c85bd227faba174f2330e863860b409a93838ff5e9ecd3c66620983",
+      "retrieved_at_utc": "2026-11-08T04:55:44.075258+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Taylor+Swift+Blank+Space+%28DJ+Scooter+Remix%29"
+    },
+    {
+      "response_sha256": "33215e892c85bd227faba174f2330e863860b409a93838ff5e9ecd3c66620983",
+      "retrieved_at_utc": "2026-11-08T04:55:47.322380+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Taylor+Swift+Blank+Space+Selfie+%28DJ+Firth+edit%29"
+    },
+    {
+      "response_sha256": "979b99507bf68633ab7854338af906fb238a1a74702c866c6fce80b62d5c2fd4",
+      "retrieved_at_utc": "2026-11-08T04:55:52.068903+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Taylor+Swift+Breathless"
+    },
+    {
+      "response_sha256": "33215e892c85bd227faba174f2330e863860b409a93838ff5e9ecd3c66620983",
+      "retrieved_at_utc": "2026-11-08T04:55:53.766939+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Taylor+Swift+Look+What+You+Made+Me+Do+%28Craig+Vanity+vs.+James+Acosta+extended%29"
+    },
+    {
+      "response_sha256": "33215e892c85bd227faba174f2330e863860b409a93838ff5e9ecd3c66620983",
+      "retrieved_at_utc": "2026-11-08T04:55:56.949978+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Taylor+Swift+Look+What+You+Made+Me+Do+%28handbag+house+club+mix%29"
+    },
+    {
+      "response_sha256": "bd1d916a996db63ce5b400401bd20847d92c71c18c88911f385ba731ebb1c20c",
+      "retrieved_at_utc": "2026-11-08T04:56:02.553320+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Taylor+Swift+Look+What+You+Made+Me+Do+%28live+From+the+Eras+Tour+the+Final+Show%29"
+    },
+    {
+      "response_sha256": "1c444d5a17927ae7bcfa9e048dabdc479e0c906ea359d62c537dc64b5770bbd9",
+      "retrieved_at_utc": "2026-11-08T04:56:04.252028+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Taylor+Swift+Love+Story+%28Digital+Dog+radio+mix%29"
+    },
+    {
+      "response_sha256": "290356db49021774f8b9b45aae06f9f52e27ca194b59e775155094c4ab0205e9",
+      "retrieved_at_utc": "2026-11-08T04:56:06.984953+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Taylor+Swift+SuperStar"
+    },
+    {
+      "response_sha256": "00e8039c9b8e6a5f1a27616808bb61e78e016e5962ed32ffc3e6f92690fa1b8e",
+      "retrieved_at_utc": "2026-11-08T04:56:10.462167+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Taylor+Swift+Sweet+Tea+and+God%E2%80%99s+Graces"
+    },
+    {
+      "response_sha256": "7f512e97e9640694abcd9cb9acd95c59e7deee4813ad9f249d8439849f7b4c97",
+      "retrieved_at_utc": "2026-11-08T04:56:13.834309+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Taylor+Swift+Sweeter+Than+Fiction+%28Taylor%E2%80%99s+version%29"
+    },
+    {
+      "response_sha256": "33215e892c85bd227faba174f2330e863860b409a93838ff5e9ecd3c66620983",
+      "retrieved_at_utc": "2026-11-08T04:56:16.163499+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Taylor+Swift+Swim+Interlude"
+    },
+    {
+      "response_sha256": "76c11b7d98be225f14dcbb665ef32bd613379a240f6196642d80f5abefe83e60",
+      "retrieved_at_utc": "2026-11-08T04:56:19.566800+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Taylor+Swift+Teardrops+on+My+Guitar+%28Cahill+extended+mix%29"
+    },
+    {
+      "response_sha256": "33215e892c85bd227faba174f2330e863860b409a93838ff5e9ecd3c66620983",
+      "retrieved_at_utc": "2026-11-08T04:56:22.537308+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Taylor+Swift+Teardrops+on+My+Guitar+%28Joe+Bermudez+radio+mix%29"
+    },
+    {
+      "response_sha256": "f3a5775476a63b9785e546d6d1cb83ca0c458981ef3a91a1932ec3c01a3e8555",
+      "retrieved_at_utc": "2026-11-08T04:56:26.199987+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Taylor+Swift+Teardrops+on+My+Guitar+%28live+acoustic+2007%29"
+    },
+    {
+      "response_sha256": "05e6216e05e75502ce29309c07187ee1733679f7c8b3cd7d75b9eb592388b68d",
+      "retrieved_at_utc": "2026-11-08T04:56:29.556190+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Taylor+Swift+Teardrops+on+My+Guitar+%28Taylor%E2%80%99s+version%29"
+    },
+    {
+      "response_sha256": "082e93a59a5cf5b8a528e72eb4b7027b8a8f4d39142a09ebbd4a16fee2cc0e47",
+      "retrieved_at_utc": "2026-11-08T04:56:34.388270+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Taylor+Swift+Tell+Me+Why"
+    },
+    {
+      "response_sha256": "a49c928ac191dde4f3b5b35dd78f3919e55d51c246127e25eb7123ec687b4c75",
+      "retrieved_at_utc": "2026-11-08T04:56:35.558036+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Taylor+Swift+Tennessee"
+    },
+    {
+      "response_sha256": "27d085394e1044ef17f2464693a94ac8f2d2088f89540cf5f565992337689edf",
+      "retrieved_at_utc": "2026-11-08T04:56:40.425465+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Taylor+Swift+Wildest+Dreams+%28radio+edit%29"
+    },
+    {
+      "response_sha256": "369e06422bb0c0383fc31855ee7969173c5c0a02c7830e4104d29a9645c3ab51",
+      "retrieved_at_utc": "2026-11-08T04:56:43.754314+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Taylor+Swift+willow+%2890%E2%80%99s+trend+remix%29"
+    },
+    {
+      "response_sha256": "9cd8136471b44d7c76dca1ebda1afb99ffe8e97509e24df21b8073d97900ab83",
+      "retrieved_at_utc": "2026-11-08T04:56:44.995659+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Taylor+Swift+willow+%28dancing+witch+version%29+%28Elvira+remix%29"
+    },
+    {
+      "response_sha256": "c5dcb91ef548cbbf6b44ba7f5688a259ede2d4afdac76768f39933f0da701eb9",
+      "retrieved_at_utc": "2026-11-08T04:56:49.877089+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Taylor+Swift+willow+%28instrumental+version%29"
+    },
+    {
+      "response_sha256": "f5b366baa5217a8736135a87ec010c43f7e3c2f5975b93af21c3cd5fa1c4a01d",
+      "retrieved_at_utc": "2026-11-08T04:56:51.562907+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Taylor+Swift+wonderland+%5Bnightcore%5D"
+    },
+    {
+      "response_sha256": "7159832b4de6dfe659f6508b8de2d9d37ed63cd2638af8a2e8c6d7603a6f315b",
+      "retrieved_at_utc": "2026-11-08T04:56:56.808801+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Taylor+Swift+Wood"
+    },
+    {
+      "response_sha256": "3cce5bd565a0ece42f3e270353963cf1412e30470069b9194f86255e4656fb8c",
+      "retrieved_at_utc": "2026-11-08T04:56:59.890783+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=Taylor+Swift+You"
+    },
+    {
+      "response_sha256": "2eb0661d3d4b235f794299e1a44aab00e2132d4fa64e5ed17fd8155c9af4f0ef",
+      "retrieved_at_utc": "2026-11-08T04:31:00.695420+00:00",
+      "url": "https://itunes.apple.com/lookup?country=US&entity=song&id=479756766&limit=200"
+    },
+    {
+      "response_sha256": "7537c270a7ce118b14111f2adc427cb406352bdacfb0085c732099dbd68e53d6",
+      "retrieved_at_utc": "2026-11-08T04:31:04.653591+00:00",
+      "url": "https://itunes.apple.com/lookup?country=ES&entity=song&id=479756766&limit=200"
+    },
+    {
+      "response_sha256": "4fde87295eb1a4bb12b5ca24391970ca41e091aa1d63c2be880350651567a2e6",
+      "retrieved_at_utc": "2026-11-08T04:57:02.034374+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=The+Weeknd+Die+For+You+%2F+Is+There+Someone+Else"
+    },
+    {
+      "response_sha256": "8ceef6ff77ef4316d1617fe3a679db57884ed17b4f2ec23531cc5d5d5fe61e33",
+      "retrieved_at_utc": "2026-11-08T04:57:04.252656+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=The+Weeknd+Drug+Thrills"
+    },
+    {
+      "response_sha256": "ea92fdb538e3310188a25ee2f5b70edc27be031775859d713318346148f76dde",
+      "retrieved_at_utc": "2026-11-08T04:57:09.677900+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=The+Weeknd+Drunk+in+Love"
+    },
+    {
+      "response_sha256": "33215e892c85bd227faba174f2330e863860b409a93838ff5e9ecd3c66620983",
+      "retrieved_at_utc": "2026-11-08T04:57:10.582364+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=The+Weeknd+Earned+It+%28Kizomba+remix+by+DJ+Kayel+2015%29"
+    },
+    {
+      "response_sha256": "c5fa75cb9b6844ec1365abc6f4a0375470b17a87b22013c6819590f8706209f6",
+      "retrieved_at_utc": "2026-11-08T04:57:13.829423+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=The+Weeknd+Earned+It+%28Wasted+Fates+Edit%29"
+    },
+    {
+      "response_sha256": "c8ce105793b9b7ae7cfc740b712ea2fad50392f4d345b7ba61b2eead1bd487c9",
+      "retrieved_at_utc": "2026-11-08T04:57:18.142295+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=The+Weeknd+Ebony"
+    },
+    {
+      "response_sha256": "6fd20ce7f71bfd8c02075ab7ad5b55d3166102a1a76320b3511678cc7064c5a4",
+      "retrieved_at_utc": "2026-11-08T04:57:20.280343+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=The+Weeknd+Enjoy+the+Show+%28single+version%29"
+    },
+    {
+      "response_sha256": "5f4ba4a62a95e0a675e3bb28f3067bfa20f0632d080e479cf4d56f71a134a8c7",
+      "retrieved_at_utc": "2026-11-08T04:57:25.681381+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=The+Weeknd+Fall+for+This"
+    },
+    {
+      "response_sha256": "e2512924d10b105f9b17ca7f3a441705ee09b0bdbc41b52fa0fe0c0175396a6f",
+      "retrieved_at_utc": "2026-11-08T04:57:26.650820+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=The+Weeknd+Here+We+Go...+Again+%28Chopped+Not+Slopped%29"
+    },
+    {
+      "response_sha256": "33215e892c85bd227faba174f2330e863860b409a93838ff5e9ecd3c66620983",
+      "retrieved_at_utc": "2026-11-08T04:57:29.829618+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=The+Weeknd+High+for+This+%28DJ+Ray+G-Mixxx%29"
+    },
+    {
+      "response_sha256": "2606ebb17d7164ad7d08433d2d2ed38eea70c30be4c7742853e66fb5170c03c0",
+      "retrieved_at_utc": "2026-11-08T04:57:35.032107+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=The+Weeknd+High+for+This+%28remix%29"
+    },
+    {
+      "response_sha256": "f9dcfeacf580bb33e38b7dac53486017c2542af1e775ec90d85a77e62e638fa5",
+      "retrieved_at_utc": "2026-11-08T04:57:36.234902+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=The+Weeknd+House+of+Balloons+%28CnS%29"
+    },
+    {
+      "response_sha256": "40e460b29aae5699135e298b688c6f3ccb0861729f5f91e7a5279a4e8c3158ed",
+      "retrieved_at_utc": "2026-11-08T04:57:39.711039+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=The+Weeknd+House+of+Balloons+%28remix%29"
+    },
+    {
+      "response_sha256": "33215e892c85bd227faba174f2330e863860b409a93838ff5e9ecd3c66620983",
+      "retrieved_at_utc": "2026-11-08T04:57:42.666196+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=The+Weeknd+House+of+Balloons+%2F+Glass+Table+Girls+%28slab%27ed%29"
+    },
+    {
+      "response_sha256": "c887e8114b9eb11bcdace1c7fea60c592f9eda93a300e3ecc67962fef4a68984",
+      "retrieved_at_utc": "2026-11-08T04:57:45.933052+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=The+Weeknd+Hurricane+%2F+The+Hills"
+    },
+    {
+      "response_sha256": "4b56ab952b2b09d03f626e39611bb46fb757d48ea94098f14490eedb81474c74",
+      "retrieved_at_utc": "2026-11-08T04:57:50.135862+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=The+Weeknd+I+Can%E2%80%99t+Fucking+Sing"
+    },
+    {
+      "response_sha256": "520352ab0661f7c47c0249fa305db92e3cf15d2159969e675b00b8bc493d5327",
+      "retrieved_at_utc": "2026-11-08T04:57:53.185389+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=The+Weeknd+I+Gotchu"
+    },
+    {
+      "response_sha256": "cf74d24223de66396c37016b880364dd849c84501d30b0c769ad22e99a4e4d7b",
+      "retrieved_at_utc": "2026-11-08T04:57:57.873903+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=The+Weeknd+Missed+You"
+    },
+    {
+      "response_sha256": "7d211cd6efb8d5d81ae8bf266892bdc5fa241218ce0ed5249c4ccd4bbab7851e",
+      "retrieved_at_utc": "2026-11-08T04:58:00.395683+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=The+Weeknd+Montreal"
+    },
+    {
+      "response_sha256": "e2512924d10b105f9b17ca7f3a441705ee09b0bdbc41b52fa0fe0c0175396a6f",
+      "retrieved_at_utc": "2026-11-08T04:58:01.842838+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=The+Weeknd+Nothing+Without+You+%28Chopped+Not+Slopped%29"
+    },
+    {
+      "response_sha256": "09e20f0fa9fecf8c989811190d6753fecc9a6fb19e60287caabae11326d27385",
+      "retrieved_at_utc": "2026-11-08T04:58:05.761596+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=The+Weeknd+Popular+%28instrumental%29"
+    },
+    {
+      "response_sha256": "5c05def9adf7f9263d198084cfb802301a4da7dd5aa6a2aa02e376e9b646043d",
+      "retrieved_at_utc": "2026-11-08T04:58:10.301790+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=The+Weeknd+Pretty"
+    },
+    {
+      "response_sha256": "e2512924d10b105f9b17ca7f3a441705ee09b0bdbc41b52fa0fe0c0175396a6f",
+      "retrieved_at_utc": "2026-11-08T04:58:11.505532+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=The+Weeknd+Pretty+%28Chopped+Not+Slopped%29"
+    },
+    {
+      "response_sha256": "33215e892c85bd227faba174f2330e863860b409a93838ff5e9ecd3c66620983",
+      "retrieved_at_utc": "2026-11-08T04:58:14.647378+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=The+Weeknd+Prisoner+%28Chopped+Not+Slopped%29"
+    },
+    {
+      "response_sha256": "e2512924d10b105f9b17ca7f3a441705ee09b0bdbc41b52fa0fe0c0175396a6f",
+      "retrieved_at_utc": "2026-11-08T04:58:17.925913+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=The+Weeknd+Professional+%28Chopped+Not+Slopped%29"
+    },
+    {
+      "response_sha256": "c804ecb090458feee8cf69de626957ae9ac9e797b6dcc1d8e9aceedc7936dfaf",
+      "retrieved_at_utc": "2026-11-08T04:58:21.285232+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=The+Weeknd+Professional+%28Kicks+n+Licks+Remix%29"
+    },
+    {
+      "response_sha256": "60924e82f5c197036c71860f80b15c4da36afb3fecfce3cf9e4debe7b349ce38",
+      "retrieved_at_utc": "2026-11-08T04:58:24.350089+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=The+Weeknd+Rambo+%28remix%29"
+    },
+    {
+      "response_sha256": "e2512924d10b105f9b17ca7f3a441705ee09b0bdbc41b52fa0fe0c0175396a6f",
+      "retrieved_at_utc": "2026-11-08T04:58:27.548607+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=The+Weeknd+Real+Life+%28Chopped+Not+Slopped%29"
+    },
+    {
+      "response_sha256": "86286c11b8e7ab28a0f2ccd0ed4717304ef5ca78af4f9ac273ead3d2acd85881",
+      "retrieved_at_utc": "2026-11-08T04:58:30.741110+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=The+Weeknd+Starry+Eyes+%28MIKE+DEAN+remix%29"
+    },
+    {
+      "response_sha256": "33215e892c85bd227faba174f2330e863860b409a93838ff5e9ecd3c66620983",
+      "retrieved_at_utc": "2026-11-08T04:58:33.848048+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=The+Weeknd+Take+My+Breath+%28MORIS+BLAK+remix%29"
+    },
+    {
+      "response_sha256": "e2512924d10b105f9b17ca7f3a441705ee09b0bdbc41b52fa0fe0c0175396a6f",
+      "retrieved_at_utc": "2026-11-08T04:58:37.079782+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=The+Weeknd+Tell+Your+Friends+%28Chopped+Not+Slopped%29"
+    },
+    {
+      "response_sha256": "6a9e9d7a7e9bb282136481714e81ddeffe8e6a91c9def29ac9551b51ad7b32c5",
+      "retrieved_at_utc": "2026-11-08T04:58:40.351116+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=The+Weeknd+The+Birds+Interlude+%28Grill+Z+Remix%29"
+    },
+    {
+      "response_sha256": "8f9c79e7011b872e42ba03e827af1d0c14eb4986c0e7cd7fc10c2f1a7dfa6495",
+      "retrieved_at_utc": "2026-11-08T04:58:43.532308+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=The+Weeknd+The+Birds+Part+2+%28Chopped+%26+Screwed+by+Slim+K%29"
+    },
+    {
+      "response_sha256": "e2512924d10b105f9b17ca7f3a441705ee09b0bdbc41b52fa0fe0c0175396a6f",
+      "retrieved_at_utc": "2026-11-08T04:58:46.807246+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=The+Weeknd+The+Birds+Part+One+%28Chopped+Not+Slopped%29"
+    },
+    {
+      "response_sha256": "eca337ae709d0c82d35df714dbf0622a3b967d91bc0ead0375c714f7a854c977",
+      "retrieved_at_utc": "2026-11-08T04:58:50.854188+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=The+Weeknd+The+Birds+Pt.+2+%28slowed%29"
+    },
+    {
+      "response_sha256": "a639fad7e07a11a81830d0ea67947e9ab97e4029f920673e498f088e014c5a79",
+      "retrieved_at_utc": "2026-11-08T04:58:53.545020+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=The+Weeknd+The+Cure"
+    },
+    {
+      "response_sha256": "bf985fad512edad2bbf5406935d8bfd71a00775b6b3b1a01465e68420358986e",
+      "retrieved_at_utc": "2026-11-08T04:58:56.368442+00:00",
+      "url": "https://itunes.apple.com/search?country=US&entity=song&limit=200&media=music&term=The+Weeknd+The+Fall+%28CnS%29"
+    }
+  ],
+  "artifact_type": "association_audit",
+  "artist_identity_limitation": "cross-identifiers from MusicBrainz; Apple profile names checked; not independent human identity adjudication",
+  "association_counts": {
+    "corroborated_exact": 376,
+    "not_checked_non_song_candidate": 24,
+    "not_corroborated": 400
+  },
+  "audit_protocol_version": 2,
+  "audit_tool_sha256": "fe631781c40b29170031f46f07c7ff1ad76d6329fc874efb32e46dccef6f4e15",
+  "batch_only": false,
+  "cache_hits": {
+    "apple": 519,
+    "musicbrainz": 20
+  },
+  "catalog_sha256": "1fcf93d44410de7647b50cb14afdc37063da1be33910e1b48106a6548c22a168",
+  "collection_manifest_sha256": "443c438731cb4331d447e40211025af8cc6e7064cbd8215920f33fc590407ac9",
+  "countries": [
+    "US",
+    "ES"
+  ],
+  "coverage_limitations": "storefront availability, 200-result caps, source errors, search indexing and metadata differences",
+  "created_at_utc": "2026-11-08T05:06:11.104612+00:00",
+  "files_sha256": {
+    "artist_identity_links.json": "aa0acc8b5742a6e1254e637c3d71a71520fc467240fe813a1faeb77959be2482",
+    "association_audit.csv": "37f70a4b91b9c521c8a6697f5f4f0f773e16d9059f405b8bff575c4306d3ef8c",
+    "corroborated_catalog.csv": "2b54b44103d2a2a750848573638626803aa2d803a67b14b3282a304ff865c314",
+    "corroborated_metadata.csv": "74fe98b4f69958f11328ccaf34f6aba21231962a7e68fe358226482969723e59",
+    "evidence.jsonl": "b3a032e7d26d1ece69e126cb710c017ac846c8cebb17389553aba1486a052449"
+  },
+  "human_reviews_created": 0,
+  "independent_source": "Apple iTunes Search API; distinct metadata publisher, not guaranteed independent upstream feeds",
+  "matching_policy": "same linked Apple artist ID and exact title after NFC/case/whitespace/typography normalization; accents and all version words retained",
+  "musicbrainz_requests": [
+    {
+      "response_sha256": "ac76cde99f7d91b138de8b9f82a87bfad1ed8b0e45bb2e377fde01ca6ea31de8",
+      "retrieved_at_utc": "2026-11-08T04:28:44.188643+00:00",
+      "url": "https://musicbrainz.org/ws/2/artist/cc2c9c3c-b7bc-4b8b-84d8-4fbd8779e493?fmt=json&inc=url-rels"
+    },
+    {
+      "response_sha256": "5dcdc19bf588eb3d5cd037baf94b103462662671fa5edd9cd260f9653396926f",
+      "retrieved_at_utc": "2026-11-08T04:28:50.764099+00:00",
+      "url": "https://musicbrainz.org/ws/2/artist/f4fdbb4c-e4b7-47a0-b83b-d91bbfcfa387?fmt=json&inc=url-rels"
+    },
+    {
+      "response_sha256": "e0206bc07ad038fc487ba71ceb5bd85c4c24ffa7af6c7915ea03f59a76809a1c",
+      "retrieved_at_utc": "2026-11-08T04:28:57.553888+00:00",
+      "url": "https://musicbrainz.org/ws/2/artist/89aa5ecb-59ad-46f5-b3eb-2d424e941f19?fmt=json&inc=url-rels"
+    },
+    {
+      "response_sha256": "498761105e79dbc0ba14658cdf0f891dc6f3e332e21958415f5fd116167b7e27",
+      "retrieved_at_utc": "2026-11-08T04:29:04.470016+00:00",
+      "url": "https://musicbrainz.org/ws/2/artist/f4abc0b5-3f7a-4eff-8f78-ac078dbce533?fmt=json&inc=url-rels"
+    },
+    {
+      "response_sha256": "343a6390dd200fce98a4480261ad37079a70cbb71fecd3f5f60cf8043c600c4e",
+      "retrieved_at_utc": "2026-11-08T04:29:14.311465+00:00",
+      "url": "https://musicbrainz.org/ws/2/artist/afb680f2-b6eb-4cd7-a70b-a63b25c763d5?fmt=json&inc=url-rels"
+    },
+    {
+      "response_sha256": "18656aa57110fde41affe4f7bb5b8ababff9fa2ebc40fe788ec4372ab7c862e0",
+      "retrieved_at_utc": "2026-11-08T04:29:22.393575+00:00",
+      "url": "https://musicbrainz.org/ws/2/artist/ed90e3b4-8eb8-4f9d-a24e-533c0c60c720?fmt=json&inc=url-rels"
+    },
+    {
+      "response_sha256": "b474a20e09f2dd2c0576b51082f44ca399511be69954563ca50fc53d49ebbecd",
+      "retrieved_at_utc": "2026-11-08T04:29:29.207594+00:00",
+      "url": "https://musicbrainz.org/ws/2/artist/ac367c2e-7783-41e5-a184-131da6b0c166?fmt=json&inc=url-rels"
+    },
+    {
+      "response_sha256": "c3a0273229c3ec4ef23e4a70c6533441cf92324494aa25f9376eecf2c6e6171e",
+      "retrieved_at_utc": "2026-11-08T04:29:35.661225+00:00",
+      "url": "https://musicbrainz.org/ws/2/artist/cc197bad-dc9c-440d-a5b5-d52ba2e14234?fmt=json&inc=url-rels"
+    },
+    {
+      "response_sha256": "a31e133b98514d7e2be4d205ed546de0d9b4c06252eaecafda1589c8dca4bf80",
+      "retrieved_at_utc": "2026-11-08T04:29:42.544182+00:00",
+      "url": "https://musicbrainz.org/ws/2/artist/6f1a58bf-9b1b-49cf-a44a-6cefad7ae04f?fmt=json&inc=url-rels"
+    },
+    {
+      "response_sha256": "628f936ce4d66e6c1b7b388ceeea97011146228c705bc431f1e8721fa083897e",
+      "retrieved_at_utc": "2026-11-08T04:29:49.955953+00:00",
+      "url": "https://musicbrainz.org/ws/2/artist/b8a7c51f-362c-4dcb-a259-bc6e0095f0a6?fmt=json&inc=url-rels"
+    },
+    {
+      "response_sha256": "12c86885e0a040627156de95de5552c2550c87f82ac36fc9aba80835fe92f244",
+      "retrieved_at_utc": "2026-11-08T04:29:57.019212+00:00",
+      "url": "https://musicbrainz.org/ws/2/artist/012151a8-0f9a-44c9-997f-ebd68b5389f9?fmt=json&inc=url-rels"
+    },
+    {
+      "response_sha256": "6554f21d720c2dfcf0e5b90ee8defa4a87e8b3466661f6f35cec709e8c2c503c",
+      "retrieved_at_utc": "2026-11-08T04:30:04.037707+00:00",
+      "url": "https://musicbrainz.org/ws/2/artist/8b0f05ce-354e-4121-9e0b-8b4732ea844f?fmt=json&inc=url-rels"
+    },
+    {
+      "response_sha256": "a3982a93de3be1fc338d7134c0b0ad444986510fd0dfdeccd0378955d1715799",
+      "retrieved_at_utc": "2026-11-08T04:30:10.499083+00:00",
+      "url": "https://musicbrainz.org/ws/2/artist/de22adae-f8ac-414f-b653-b0162611bd60?fmt=json&inc=url-rels"
+    },
+    {
+      "response_sha256": "0c7179f651ad5272c1e258111351317320986fc47cc9419c795e17508d652c0e",
+      "retrieved_at_utc": "2026-11-08T04:30:16.949123+00:00",
+      "url": "https://musicbrainz.org/ws/2/artist/d68fda90-ab8d-4799-be56-317ba4ae700f?fmt=json&inc=url-rels"
+    },
+    {
+      "response_sha256": "7c0e9092c31df34fd59291b6f244e4b21f7775632975aee12ecad6b362e51204",
+      "retrieved_at_utc": "2026-11-08T04:30:23.222128+00:00",
+      "url": "https://musicbrainz.org/ws/2/artist/2ceb4e66-4eaa-4dba-ad3a-30df3b742557?fmt=json&inc=url-rels"
+    },
+    {
+      "response_sha256": "c087b3a5d2d145daf5ca6e75fc301996021863e2777106374470b1ed25bd5f9c",
+      "retrieved_at_utc": "2026-11-08T04:30:29.290729+00:00",
+      "url": "https://musicbrainz.org/ws/2/artist/25f3abd9-63b5-471a-bd25-feb9672dfa11?fmt=json&inc=url-rels"
+    },
+    {
+      "response_sha256": "220360d2336c84efccaf4d044f757316652cebda8b383af35537b0de538a5003",
+      "retrieved_at_utc": "2026-11-08T04:30:36.351277+00:00",
+      "url": "https://musicbrainz.org/ws/2/artist/151d9c35-43b8-49b9-a69a-5db6525dbcd2?fmt=json&inc=url-rels"
+    },
+    {
+      "response_sha256": "fb14e219b498463f6f0c7a18ebae1b57a6bf019286d445acf7638c5d1d0ed7e8",
+      "retrieved_at_utc": "2026-11-08T04:30:42.961145+00:00",
+      "url": "https://musicbrainz.org/ws/2/artist/bf24ca37-25f4-4e34-9aec-460b94364cfc?fmt=json&inc=url-rels"
+    },
+    {
+      "response_sha256": "4546a9ea65dd82ed6a917b388f0eed9ccff7e17ae535c20290be776fbe4da644",
+      "retrieved_at_utc": "2026-11-08T04:30:49.618160+00:00",
+      "url": "https://musicbrainz.org/ws/2/artist/20244d07-534f-4eff-b4d4-930878889970?fmt=json&inc=url-rels"
+    },
+    {
+      "response_sha256": "99e8aac79f9ce44f8b8c6bf770f9dce6c8c559a21bb80e78c8ff59c49e72de7f",
+      "retrieved_at_utc": "2026-11-08T04:30:57.811632+00:00",
+      "url": "https://musicbrainz.org/ws/2/artist/c8b03190-306c-4120-bb0b-6f2ebfc06ea9?fmt=json&inc=url-rels"
+    }
+  ],
+  "mutable_files": [],
+  "n_corroborated_metadata_candidates": 376,
+  "n_input_pairs": 800,
+  "network_requests": {
+    "apple": 0,
+    "musicbrainz": 0
+  },
+  "python_version": "3.13.13 (main, Apr  7 2026, 18:19:01) [Clang 21.0.0 (clang-2100.0.123.102)]",
+  "release_policy": "Apple releaseDate must be parseable, timezone-aware and no later than the evidence retrieval timestamp; no audio/rights verification",
+  "schema_version": 1,
+  "scientific_status": "metadata corroboration only; human language/eligibility review, alias grouping and independent query benchmark still required",
+  "source_rights": "Apple evidence is not CC0; keep this audit local pending terms/licensing review",
+  "targeted_search_country": "US",
+  "terms_url": "https://performance-partners.apple.com/search-api",
+  "tool_sha256": "28c060bc2a6d6fc7a80748e49eb37d6f7a5a79cd34775322ca37f3e339b4bf3e",
+  "tool_version": "0.1.0",
+  "unmatched_policy": "lack of exact evidence is unresolved, not proof of an incorrect MusicBrainz association",
+  "vocal_language_assessed": false
+}

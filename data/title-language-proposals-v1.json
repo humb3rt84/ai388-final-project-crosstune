@@ -1,0 +1,237 @@
+{
+  "artifact_type": "ai_title_language_proposals",
+  "source_catalog_sha256": "1fcf93d44410de7647b50cb14afdc37063da1be33910e1b48106a6548c22a168",
+  "n_source_rows": 800,
+  "labeler_type": "AI_assistant",
+  "human_review_status": "pending",
+  "method": "AI reading of every displayed title string, encoded explicitly by 1-based data-row position in the checksum-pinned original CSV. Not inferred from artist, nationality, repertoire group, album language or audio.",
+  "language_policy": "Language of lexical title text. Ignore explicitly identified performer, producer and edition/version qualifiers when assigning the title-language proposal. Translation subtitles count as title text. Proper names alone, numeric titles, shared EN/ES words, opaque acronyms and unclear coined forms remain unknown. Human adjudication must confirm this operational definition.",
+  "legend": {
+    "E": "en",
+    "S": "es",
+    "M": "mixed",
+    "O": "other",
+    "U": "unknown"
+  },
+  "blocks": [
+    {
+      "first_row": 1,
+      "last_row": 40,
+      "labels": "E E E E E E E E E E E E E E E E E E E E E U E E E E E E E E E E E E E E E E E E"
+    },
+    {
+      "first_row": 41,
+      "last_row": 80,
+      "labels": "E E E E E E E E E E E E E E E E E U E E E U E E E E E E E E E E E E E E E E E E"
+    },
+    {
+      "first_row": 81,
+      "last_row": 120,
+      "labels": "S S S U M M M M M U S S U U S U S U E S U S S S U U S S U E S S S S U S S S S S"
+    },
+    {
+      "first_row": 121,
+      "last_row": 160,
+      "labels": "E E E E E U E E E E E E E E E E E E U E O E U E E E E E E E E E E E E E U E E E"
+    },
+    {
+      "first_row": 161,
+      "last_row": 200,
+      "labels": "U E E E M E E E E E E E E E E E E E E E E E S E E E E E E E E E E E E E E E E E"
+    },
+    {
+      "first_row": 201,
+      "last_row": 240,
+      "labels": "U S S O U S S S S S S S S S S U U S S S S U U S S S S S S S U S S S S S S S S S"
+    },
+    {
+      "first_row": 241,
+      "last_row": 280,
+      "labels": "S S S S S S S S S S S S S S S S S S S S S S S S S S S U S U S S U S S S S S S S"
+    },
+    {
+      "first_row": 281,
+      "last_row": 320,
+      "labels": "M M E E E E E E E E E E O E E E E E U E U E E E E E E E E E E M E E E E E E E E"
+    },
+    {
+      "first_row": 321,
+      "last_row": 360,
+      "labels": "E E E U E E E E E E E E E E E E E E E E E E E E E E E E E E E E E E E E E S E E"
+    },
+    {
+      "first_row": 361,
+      "last_row": 400,
+      "labels": "E E O E E E E E E E E E E E E E E E E E E E E E E E E E E E E E E E E E E E E E"
+    },
+    {
+      "first_row": 401,
+      "last_row": 440,
+      "labels": "E U E U E E E E E E E E E E E E E E E E U E E E E E E E E E E E E E E E E E E E"
+    },
+    {
+      "first_row": 441,
+      "last_row": 480,
+      "labels": "M S S S S U M S S S S S S S S S S E S S S S S S S S E S S S S S S S S U S S S M"
+    },
+    {
+      "first_row": 481,
+      "last_row": 520,
+      "labels": "U S S S S S S S E S E S E S S U S E S S E S S E S S S S E U U U U S S S S E S S"
+    },
+    {
+      "first_row": 521,
+      "last_row": 560,
+      "labels": "S S S S S S S S S S S S S U S E E S S S S S S E S O S S S U U E E S S S E S S S"
+    },
+    {
+      "first_row": 561,
+      "last_row": 600,
+      "labels": "S S S S S S S S S S S U S S S S E S S S U U S S S S S S S S S S E S S S S S S S"
+    },
+    {
+      "first_row": 601,
+      "last_row": 640,
+      "labels": "S S S S U S S U S E S S S S S S M S S O O S S S U U U E U S U O S S S E U S S S"
+    },
+    {
+      "first_row": 641,
+      "last_row": 680,
+      "labels": "S S U E S S S S S U U S S S S S S S U U S S M S S U S S S S U S E S S S M S S S"
+    },
+    {
+      "first_row": 681,
+      "last_row": 720,
+      "labels": "U E E E S E U E E E E E E U U S S S S S S S S S E E S S S S E S S U E U S S S O"
+    },
+    {
+      "first_row": 721,
+      "last_row": 760,
+      "labels": "E E E E E E E E E E E E E E E E E E E E E E E E E U E E E E E E E E E E E E E E"
+    },
+    {
+      "first_row": 761,
+      "last_row": 800,
+      "labels": "E E E E E E E E E E E E E E E E E E E E U E U E E E E E U E E E E E E E E E E E"
+    }
+  ],
+  "row_notes": {
+    "22": "Intro is shared shorthand, not enough evidence of title language.",
+    "58": "Hampstead is a place name; the artist's usual language does not settle it.",
+    "62": "Intro is shared shorthand.",
+    "84": "Amorfoda is an opaque coined/stylized form; do not force EN/ES.",
+    "85": "Artist-on-track commentary wording, not automatically a musical song.",
+    "86": "Artist-on-track commentary wording, not automatically a musical song.",
+    "87": "Artist-on-track commentary wording, not automatically a musical song.",
+    "88": "Artist-on-track commentary wording, not automatically a musical song.",
+    "89": "BAD plus CON plus a proper name: mixed lexical content.",
+    "90": "BOOKER T is a personal name.",
+    "93": "Dakiti is a name/opaque token; the edition label Mixed is not song-title language.",
+    "94": "Same opaque base title; DJ/transition qualifiers do not establish its language.",
+    "96": "DAKITI with accents remains a name/opaque token.",
+    "98": "EUROPA is shared across multiple languages and can be a proper name.",
+    "101": "Stylized KLOuFRENS may evoke English close friends, but the proposal remains unknown.",
+    "105": "La Romana may be a place name; requires explicit adjudication.",
+    "106": "Same possible place name; English edition wording is separate.",
+    "109": "MIA may be an acronym, a name or an unaccented Spanish form.",
+    "115": "Pure is shared by English and French; no contextual disambiguation.",
+    "126": "Billie Bossa Nova combines a name and a widely borrowed Portuguese genre term.",
+    "139": "KEN is a name or acronym.",
+    "141": "French lexical title, not English despite the artist's repertoire.",
+    "143": "NDA is an opaque acronym under this conservative title-label policy.",
+    "157": "TV is a shared abbreviation.",
+    "161": "24K is a numeric/unit label.",
+    "165": "Magic and Senorita combine English and Spanish lexical title content.",
+    "183": "Lo arriesgo todo is Spanish despite the artist's predominantly English repertoire.",
+    "201": "Alaska is a proper place name.",
+    "204": "BEBE with a final circumflex is the Portuguese spelling, not Spanish BEBE with an acute accent.",
+    "205": "Culpable is a valid word in both English and Spanish.",
+    "216": "KESI is stylized/opaque; do not automatically expand it.",
+    "217": "Same opaque base title; a remix qualifier is not language evidence.",
+    "222": "Luna is shared across languages and can be a personal name.",
+    "223": "Machu Picchu is a proper place name.",
+    "224": "Spanish adjective with a product name; a proper name does not make the title mixed.",
+    "231": "PLIS is a phonetic borrowing/stylization requiring adjudication.",
+    "268": "Pambe is opaque without external linguistic evidence.",
+    "269": "The title describes a band introduction; eligibility needs adjudication.",
+    "270": "Quadrate Aqui appears malformed; do not silently repair it to a different title.",
+    "273": "Rosa can be a name or a shared word across languages.",
+    "281": "English and Dutch title components.",
+    "282": "English and Dutch title components; live is a version qualifier.",
+    "293": "Apparently Dutch, with a possible spelling discrepancy.",
+    "299": "Mylo Xyloto is a coined proper-name-like title.",
+    "301": "A single letter cannot establish language.",
+    "312": "English title plus Japanese-script title rendering, not EN/ES-only content.",
+    "324": "Bang Bang is cross-lingual onomatopoeia.",
+    "358": "Un Dia is an unaccented Spanish phrase despite the artist's predominantly English repertoire.",
+    "363": "Azizam is a Persian transliteration; this is a title assessment, not a vocal-language claim.",
+    "402": "Amsterdam is a place name.",
+    "404": "Blablabla is cross-lingual onomatopoeia.",
+    "421": "Intro is shared shorthand.",
+    "441": "Spanish title plus an English translation subtitle.",
+    "446": "Aurora can be a name or a word in several languages.",
+    "447": "English production-feature description plus Spanish title; not automatically a song.",
+    "476": "Para sert eterne appears malformed; no automatic language correction.",
+    "480": "English Workout plus Spanish Fotografia; exact title content is mixed.",
+    "481": "A numerical dialing-code-like title is not a language label.",
+    "494": "Stylized Spanish slang; human adjudication needed.",
+    "496": "DVD is an international abbreviation.",
+    "502": "Stylized Spanish mami; human adjudication needed.",
+    "510": "Provenza is a place name; do not infer language from the singer.",
+    "511": "Same place-name base title; the edition qualifier is separate.",
+    "512": "Same place-name base title; the edition qualifier is separate.",
+    "513": "Same place-name base title; the edition qualifier is separate.",
+    "515": "Stylized Spanish slang; human adjudication needed.",
+    "519": "Coined Spanish-style compound; human adjudication needed.",
+    "534": "Extraño sentimento may mix languages or contain a metadata typo; do not silently correct it.",
+    "546": "Portuguese lexical phrase, not Spanish.",
+    "550": "Roma is a proper place name.",
+    "551": "San Juan is a proper place name.",
+    "572": "Georgina is a personal name.",
+    "581": "Mango is a shared English/Spanish word.",
+    "582": "Mango is a shared English/Spanish word; remix does not resolve it.",
+    "605": "Berghain is a proper venue name; do not infer language from lyrics.",
+    "608": "Catalina is a personal name.",
+    "610": "Stylized English cute.",
+    "617": "Spanish syntax with the English lexical item stalker; mixed proposal requires review.",
+    "620": "Sicilian phrase, outside EN/ES.",
+    "621": "Japanese-origin lexical term; not evidence of Japanese vocals.",
+    "625": "LLYLM is an acronym; do not expand it to determine the label.",
+    "626": "Magnolias is shared English/Spanish vocabulary.",
+    "627": "MOTOMAMI is a coined/stylized form; leave unresolved.",
+    "629": "Omega is a Greek letter name widely borrowed across languages.",
+    "631": "Saoko is a stylized/slang form requiring linguistic adjudication.",
+    "632": "French wine/grape term; title assessment only.",
+    "637": "TKN is opaque/acronymic.",
+    "643": "Amen is shared across languages.",
+    "650": "Dharma is a widely borrowed term.",
+    "651": "Dime is both an English noun and a Spanish imperative.",
+    "652": "Spanish phrase with an apparent beve/breve metadata spelling issue.",
+    "659": "Magdalena is a personal name.",
+    "660": "Mantra is a widely borrowed term.",
+    "663": "English main phrase and Spanish subtitle.",
+    "666": "Paris is a place name, even with localized spelling.",
+    "671": "Respiro is shared by several Romance languages.",
+    "677": "English Two plus Spanish Oruguitas.",
+    "681": "Untitled placeholder, not a linguistically classifiable song title.",
+    "687": "Bersama suggests non-EN/ES wording; association and title need investigation.",
+    "694": "Inevitable is shared English/Spanish vocabulary.",
+    "695": "La La La is onomatopoeic; a geographic/year qualifier does not settle language.",
+    "700": "Spanish phrase with an apparent infuicion/intuicion metadata typo.",
+    "702": "Spanish lexical title; an English-version qualifier does not establish the language actually sung.",
+    "714": "Generic edition/genre descriptor rather than a clear lexical song title.",
+    "716": "Timor is a proper place name.",
+    "720": "Portuguese lexical title.",
+    "735": "Title explicitly describes a talk; eligibility needs adjudication.",
+    "736": "Title explicitly describes a phone call; eligibility needs adjudication.",
+    "740": "Commentary label requires exclusion/adjudication even if a commercial listing exists.",
+    "741": "Commentary label requires exclusion/adjudication even if a commercial listing exists.",
+    "744": "Service announcement, not automatically a musical song.",
+    "746": "Tennessee is a place name.",
+    "748": "Track-by-track commentary label.",
+    "758": "Track-by-track commentary label.",
+    "781": "Montreal is a place name.",
+    "783": "Popular is shared English/Spanish vocabulary.",
+    "789": "Rambo is a proper name."
+  }
+}

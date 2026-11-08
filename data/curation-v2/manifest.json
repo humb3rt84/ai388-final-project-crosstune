@@ -1,0 +1,64 @@
+{
+  "ai_title_language_counts_all_rows": {
+    "en": 412,
+    "es": 290,
+    "mixed": 15,
+    "other": 9,
+    "unknown": 74
+  },
+  "artifact_type": "curation_review",
+  "audit_manifest_sha256": "1442f27479c8fa06f11a4838539a91a870e64c3197194443b62aba78388bba2f",
+  "balanced_pair_upper_bound_before_human_review": 278,
+  "candidate_language_counts_ai_not_gold": {
+    "en": 139,
+    "es": 189
+  },
+  "candidate_song_family_counts_suggested": {
+    "en": 121,
+    "es": 185
+  },
+  "collection_manifest_sha256": "443c438731cb4331d447e40211025af8cc6e7064cbd8215920f33fc590407ac9",
+  "created_at_utc": "2026-11-08T05:06:11.219211+00:00",
+  "curation_tool_sha256": "6f9e9751ce1d09f8d56cb634d6213096f28136eaf264fe6a011a18780559a789",
+  "files_sha256": {
+    "all_assessed.csv": "314cff3175180b6ca24795802f89657bcab07ddc6b1307a1760e868b70f53275",
+    "readiness.json": "ff12c982422fbdd21c9b5d17983f36eb69a6eaeca3146c89b2f1e761644778eb",
+    "research_candidates.csv": "f84636147aff9b3de85976d4ca7f3ec8a3cea744f3b5372cd8b4bf13705075e9",
+    "sample.csv": "bb7230d6c103657926e0b1008aa8442ac9fa49c332fdd9e5fc7b05e776dcc522",
+    "unresolved_or_excluded.csv": "31eca3a3ced244e3aa54632d16efca83b118b248a169c62126c9e9d5580a9ea8"
+  },
+  "human_reviews_created": 0,
+  "human_test_queries_collected": 0,
+  "independent_association_counts": {
+    "corroborated_exact": 376,
+    "not_checked_non_song_candidate": 24,
+    "not_corroborated": 400
+  },
+  "label_provenance": "AI_assistant_not_human",
+  "limitations": [
+    "Apple listings corroborate metadata; they are not audio listening or infallible ground truth.",
+    "Unmatched rows are unresolved, not proven false.",
+    "Language proposals are AI judgments, not independent human gold.",
+    "Version grouping is a conservative suggestion, not verified musical-work identity."
+  ],
+  "mutable_files": [
+    "catalog_review.csv"
+  ],
+  "n_independently_corroborated_en_es_candidates": 328,
+  "original_rows_accounted_for": 800,
+  "python_version": "3.13.13 (main, Apr  7 2026, 18:19:01) [Clang 21.0.0 (clang-2100.0.123.102)]",
+  "remaining_gates": [
+    "Human adjudication of title language, exact edition/credit ambiguity and non-song eligibility.",
+    "Review related-song family suggestions before song-disjoint splitting.",
+    "Predefine source/target budgets and freeze catalog/splits.",
+    "Independently author and review challenge queries; never tune on final test.",
+    "Review source licenses before publishing evidence or annotations."
+  ],
+  "schema_version": 1,
+  "source_rights": "Original MusicBrainz core metadata is CC0; Apple evidence/AI annotations do not inherit CC0",
+  "status": "NOT_RESEARCH_READY",
+  "title_proposals_sha256": "5e1970cc49da35a1c6725f79bff2c305d090f352ac03de52b5fae4cdf00188c0",
+  "tool_sha256": "28c060bc2a6d6fc7a80748e49eb37d6f7a5a79cd34775322ca37f3e339b4bf3e",
+  "tool_version": "0.1.0",
+  "vocal_language_assessed": false
+}

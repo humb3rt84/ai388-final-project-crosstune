@@ -1,0 +1,970 @@
+{
+  "artifact_type": "collection",
+  "cache_hits": 0,
+  "created_at_utc": "2026-11-08T04:07:49.756292+00:00",
+  "files_sha256": {
+    "artists_resolved.csv": "8b5096f800a288fdc99a20883bdeba8ccb3c3454677e8cc3756e2ea5e1fdf04e",
+    "catalog_candidates.csv": "1fcf93d44410de7647b50cb14afdc37063da1be33910e1b48106a6548c22a168"
+  },
+  "identity_granularity": "first-credited-artist/title pair; recording candidates are not recording-level gold",
+  "metadata_license": "CC0-1.0; only exported core fields",
+  "mutable_files": [
+    "catalog_review.csv"
+  ],
+  "n_artists": 20,
+  "n_pairs": 800,
+  "network_requests": 117,
+  "python_version": "3.13.13 (main, Apr  7 2026, 18:19:01) [Clang 21.0.0 (clang-2100.0.123.102)]",
+  "raw_cache_license": "not a redistributable dataset; search responses can contain supplementary data",
+  "rights_source": "https://musicbrainz.org/doc/About/Data_License",
+  "sampling": [
+    {
+      "all_pages_fetched": false,
+      "api_recording_count": 644,
+      "artist_mbid": "cc2c9c3c-b7bc-4b8b-84d8-4fbd8779e493",
+      "artist_name": "Adele",
+      "eligible_pair_pool": 197,
+      "sampled_page_indices": [
+        0,
+        1,
+        2,
+        5,
+        6
+      ],
+      "selected_pairs": 40,
+      "skipped_recordings": {
+        "not_first_credited_artist": 22,
+        "video": 41
+      }
+    },
+    {
+      "all_pages_fetched": false,
+      "api_recording_count": 2901,
+      "artist_mbid": "20244d07-534f-4eff-b4d4-930878889970",
+      "artist_name": "Taylor Swift",
+      "eligible_pair_pool": 154,
+      "sampled_page_indices": [
+        3,
+        14,
+        22,
+        27,
+        29
+      ],
+      "selected_pairs": 40,
+      "skipped_recordings": {
+        "not_first_credited_artist": 6,
+        "video": 79
+      }
+    },
+    {
+      "all_pages_fetched": false,
+      "api_recording_count": 922,
+      "artist_mbid": "6f1a58bf-9b1b-49cf-a44a-6cefad7ae04f",
+      "artist_name": "Dua Lipa",
+      "eligible_pair_pool": 265,
+      "sampled_page_indices": [
+        0,
+        1,
+        2,
+        7,
+        8
+      ],
+      "selected_pairs": 40,
+      "skipped_recordings": {
+        "not_first_credited_artist": 113,
+        "video": 15
+      }
+    },
+    {
+      "all_pages_fetched": false,
+      "api_recording_count": 1086,
+      "artist_mbid": "b8a7c51f-362c-4dcb-a259-bc6e0095f0a6",
+      "artist_name": "Ed Sheeran",
+      "eligible_pair_pool": 198,
+      "sampled_page_indices": [
+        0,
+        2,
+        5,
+        7,
+        9
+      ],
+      "selected_pairs": 40,
+      "skipped_recordings": {
+        "not_first_credited_artist": 87,
+        "video": 38
+      }
+    },
+    {
+      "all_pages_fetched": false,
+      "api_recording_count": 3036,
+      "artist_mbid": "cc197bad-dc9c-440d-a5b5-d52ba2e14234",
+      "artist_name": "Coldplay",
+      "eligible_pair_pool": 174,
+      "sampled_page_indices": [
+        11,
+        16,
+        21,
+        24,
+        28
+      ],
+      "selected_pairs": 40,
+      "skipped_recordings": {
+        "not_first_credited_artist": 6,
+        "video": 23
+      }
+    },
+    {
+      "all_pages_fetched": false,
+      "api_recording_count": 1731,
+      "artist_mbid": "c8b03190-306c-4120-bb0b-6f2ebfc06ea9",
+      "artist_name": "The Weeknd",
+      "eligible_pair_pool": 218,
+      "sampled_page_indices": [
+        3,
+        5,
+        8,
+        10,
+        13
+      ],
+      "selected_pairs": 40,
+      "skipped_recordings": {
+        "not_first_credited_artist": 72,
+        "video": 17
+      }
+    },
+    {
+      "all_pages_fetched": false,
+      "api_recording_count": 554,
+      "artist_mbid": "f4abc0b5-3f7a-4eff-8f78-ac078dbce533",
+      "artist_name": "Billie Eilish",
+      "eligible_pair_pool": 235,
+      "sampled_page_indices": [
+        0,
+        2,
+        3,
+        4,
+        5
+      ],
+      "selected_pairs": 40,
+      "skipped_recordings": {
+        "not_first_credited_artist": 14,
+        "video": 76
+      }
+    },
+    {
+      "all_pages_fetched": false,
+      "api_recording_count": 592,
+      "artist_mbid": "afb680f2-b6eb-4cd7-a70b-a63b25c763d5",
+      "artist_name": "Bruno Mars",
+      "eligible_pair_pool": 192,
+      "sampled_page_indices": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "selected_pairs": 40,
+      "skipped_recordings": {
+        "not_first_credited_artist": 148,
+        "video": 20
+      }
+    },
+    {
+      "all_pages_fetched": false,
+      "api_recording_count": 1492,
+      "artist_mbid": "f4fdbb4c-e4b7-47a0-b83b-d91bbfcfa387",
+      "artist_name": "Ariana Grande",
+      "eligible_pair_pool": 211,
+      "sampled_page_indices": [
+        2,
+        4,
+        6,
+        9,
+        12
+      ],
+      "selected_pairs": 40,
+      "skipped_recordings": {
+        "not_first_credited_artist": 42,
+        "video": 42
+      }
+    },
+    {
+      "all_pages_fetched": false,
+      "api_recording_count": 835,
+      "artist_mbid": "012151a8-0f9a-44c9-997f-ebd68b5389f9",
+      "artist_name": "Imagine Dragons",
+      "eligible_pair_pool": 239,
+      "sampled_page_indices": [
+        0,
+        1,
+        3,
+        6,
+        8
+      ],
+      "selected_pairs": 40,
+      "skipped_recordings": {
+        "not_first_credited_artist": 12,
+        "video": 40
+      }
+    },
+    {
+      "all_pages_fetched": false,
+      "api_recording_count": 514,
+      "artist_mbid": "89aa5ecb-59ad-46f5-b3eb-2d424e941f19",
+      "artist_name": "Bad Bunny",
+      "eligible_pair_pool": 189,
+      "sampled_page_indices": [
+        0,
+        1,
+        2,
+        3,
+        5
+      ],
+      "selected_pairs": 40,
+      "skipped_recordings": {
+        "not_first_credited_artist": 149,
+        "video": 24
+      }
+    },
+    {
+      "all_pages_fetched": false,
+      "api_recording_count": 1220,
+      "artist_mbid": "bf24ca37-25f4-4e34-9aec-460b94364cfc",
+      "artist_name": "Shakira",
+      "eligible_pair_pool": 236,
+      "sampled_page_indices": [
+        0,
+        4,
+        5,
+        9,
+        10
+      ],
+      "selected_pairs": 40,
+      "skipped_recordings": {
+        "not_first_credited_artist": 60,
+        "video": 54
+      }
+    },
+    {
+      "all_pages_fetched": true,
+      "api_recording_count": 290,
+      "artist_mbid": "de22adae-f8ac-414f-b653-b0162611bd60",
+      "artist_name": "KAROL G",
+      "eligible_pair_pool": 147,
+      "sampled_page_indices": [
+        0,
+        1,
+        2
+      ],
+      "selected_pairs": 40,
+      "skipped_recordings": {
+        "not_first_credited_artist": 60,
+        "video": 5
+      }
+    },
+    {
+      "all_pages_fetched": true,
+      "api_recording_count": 189,
+      "artist_mbid": "25f3abd9-63b5-471a-bd25-feb9672dfa11",
+      "artist_name": "ROSALÍA",
+      "eligible_pair_pool": 108,
+      "sampled_page_indices": [
+        0,
+        1
+      ],
+      "selected_pairs": 40,
+      "skipped_recordings": {
+        "not_first_credited_artist": 43,
+        "video": 29
+      }
+    },
+    {
+      "all_pages_fetched": true,
+      "api_recording_count": 156,
+      "artist_mbid": "ed90e3b4-8eb8-4f9d-a24e-533c0c60c720",
+      "artist_name": "Camilo",
+      "eligible_pair_pool": 92,
+      "sampled_page_indices": [
+        0,
+        1
+      ],
+      "selected_pairs": 40,
+      "skipped_recordings": {
+        "not_first_credited_artist": 46,
+        "video": 2
+      }
+    },
+    {
+      "all_pages_fetched": false,
+      "api_recording_count": 522,
+      "artist_mbid": "8b0f05ce-354e-4121-9e0b-8b4732ea844f",
+      "artist_name": "Juanes",
+      "eligible_pair_pool": 210,
+      "sampled_page_indices": [
+        0,
+        1,
+        2,
+        3,
+        5
+      ],
+      "selected_pairs": 40,
+      "skipped_recordings": {
+        "not_first_credited_artist": 79,
+        "video": 56
+      }
+    },
+    {
+      "all_pages_fetched": true,
+      "api_recording_count": 194,
+      "artist_mbid": "151d9c35-43b8-49b9-a69a-5db6525dbcd2",
+      "artist_name": "Sebastián Yatra",
+      "eligible_pair_pool": 107,
+      "sampled_page_indices": [
+        0,
+        1
+      ],
+      "selected_pairs": 40,
+      "skipped_recordings": {
+        "not_first_credited_artist": 74,
+        "video": 1
+      }
+    },
+    {
+      "all_pages_fetched": true,
+      "api_recording_count": 410,
+      "artist_mbid": "d68fda90-ab8d-4799-be56-317ba4ae700f",
+      "artist_name": "Luis Fonsi",
+      "eligible_pair_pool": 231,
+      "sampled_page_indices": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "selected_pairs": 40,
+      "skipped_recordings": {
+        "not_first_credited_artist": 93,
+        "video": 20
+      }
+    },
+    {
+      "all_pages_fetched": true,
+      "api_recording_count": 415,
+      "artist_mbid": "2ceb4e66-4eaa-4dba-ad3a-30df3b742557",
+      "artist_name": "Natalia Lafourcade",
+      "eligible_pair_pool": 204,
+      "sampled_page_indices": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "selected_pairs": 40,
+      "skipped_recordings": {
+        "not_first_credited_artist": 79,
+        "video": 45
+      }
+    },
+    {
+      "all_pages_fetched": false,
+      "api_recording_count": 601,
+      "artist_mbid": "ac367c2e-7783-41e5-a184-131da6b0c166",
+      "artist_name": "Carlos Vives",
+      "eligible_pair_pool": 297,
+      "sampled_page_indices": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "selected_pairs": 40,
+      "skipped_recordings": {
+        "not_first_credited_artist": 54,
+        "video": 39
+      }
+    }
+  ],
+  "sampling_policy": "seeded browse-page sample, then seeded pair sample per artist; not uniform over all songs",
+  "schema_version": 1,
+  "seed": 3882026,
+  "seed_file_sha256": "c51d5ca95d99cc9033337fcd6cb419015c828c5be4237ed2acbfaa4852da72e2",
+  "source_requests": [
+    {
+      "response_sha256": "9bfafcbfc01d4aca824bf535a0231c365b85146d2d31f96555fd3a6638fb9807",
+      "retrieved_at_utc": "2026-11-08T04:04:11.636829+00:00",
+      "url": "https://musicbrainz.org/ws/2/artist/cc2c9c3c-b7bc-4b8b-84d8-4fbd8779e493?fmt=json"
+    },
+    {
+      "response_sha256": "9b539f88d4bb7277a22a000caacca243671d991bd9c4dc92d37ae1ff3c96e061",
+      "retrieved_at_utc": "2026-11-08T04:04:14.579028+00:00",
+      "url": "https://musicbrainz.org/ws/2/recording?artist=cc2c9c3c-b7bc-4b8b-84d8-4fbd8779e493&fmt=json&inc=artist-credits&limit=100&offset=0"
+    },
+    {
+      "response_sha256": "48cb1c846f34a36b34af089aa991dea30834ed2cd08a1a59f6fd18b757a4c9a6",
+      "retrieved_at_utc": "2026-11-08T04:04:16.132287+00:00",
+      "url": "https://musicbrainz.org/ws/2/recording?artist=cc2c9c3c-b7bc-4b8b-84d8-4fbd8779e493&fmt=json&inc=artist-credits&limit=100&offset=100"
+    },
+    {
+      "response_sha256": "63b52c66e474802f71b5168553128b30ab0f1a744b6a5b818340a977bc525638",
+      "retrieved_at_utc": "2026-11-08T04:04:19.438561+00:00",
+      "url": "https://musicbrainz.org/ws/2/recording?artist=cc2c9c3c-b7bc-4b8b-84d8-4fbd8779e493&fmt=json&inc=artist-credits&limit=100&offset=200"
+    },
+    {
+      "response_sha256": "87e58f5a1ea6b5f71a6cd4dfc94a000d74b1fbbab76b1e09d50f0440375790c3",
+      "retrieved_at_utc": "2026-11-08T04:04:21.211740+00:00",
+      "url": "https://musicbrainz.org/ws/2/recording?artist=cc2c9c3c-b7bc-4b8b-84d8-4fbd8779e493&fmt=json&inc=artist-credits&limit=100&offset=500"
+    },
+    {
+      "response_sha256": "de9350038da4c0fdd5a06072f1e8f5e02ce72a9872d584e750f8b09dff47136b",
+      "retrieved_at_utc": "2026-11-08T04:04:22.540853+00:00",
+      "url": "https://musicbrainz.org/ws/2/recording?artist=cc2c9c3c-b7bc-4b8b-84d8-4fbd8779e493&fmt=json&inc=artist-credits&limit=100&offset=600"
+    },
+    {
+      "response_sha256": "d03ba9ed1a5c45145fee3fa39574610c8c4c3d1358a39aee1343e6107c6e76b6",
+      "retrieved_at_utc": "2026-11-08T04:04:23.537946+00:00",
+      "url": "https://musicbrainz.org/ws/2/artist/20244d07-534f-4eff-b4d4-930878889970?fmt=json"
+    },
+    {
+      "response_sha256": "23693fa368409299d9a16dd8b61a04ed805b3631aa521d43cad7ce754eee2cc8",
+      "retrieved_at_utc": "2026-11-08T04:04:25.401641+00:00",
+      "url": "https://musicbrainz.org/ws/2/recording?artist=20244d07-534f-4eff-b4d4-930878889970&fmt=json&inc=artist-credits&limit=100&offset=0"
+    },
+    {
+      "response_sha256": "14eabbe9c0ff337f7c70c2b7d9e23a4d0b76eb8d198977ed244deb8c995f29b3",
+      "retrieved_at_utc": "2026-11-08T04:04:26.470370+00:00",
+      "url": "https://musicbrainz.org/ws/2/recording?artist=20244d07-534f-4eff-b4d4-930878889970&fmt=json&inc=artist-credits&limit=100&offset=300"
+    },
+    {
+      "response_sha256": "73b1364f58fca840302f4b7561161a5b3b418788a5f9985ab864eaf1a7da7184",
+      "retrieved_at_utc": "2026-11-08T04:04:29.290027+00:00",
+      "url": "https://musicbrainz.org/ws/2/recording?artist=20244d07-534f-4eff-b4d4-930878889970&fmt=json&inc=artist-credits&limit=100&offset=1400"
+    },
+    {
+      "response_sha256": "138e6acb28b27e28c77565349ed4086949cef698a68e06eb7a59fa1cf103df04",
+      "retrieved_at_utc": "2026-11-08T04:04:30.451973+00:00",
+      "url": "https://musicbrainz.org/ws/2/recording?artist=20244d07-534f-4eff-b4d4-930878889970&fmt=json&inc=artist-credits&limit=100&offset=2200"
+    },
+    {
+      "response_sha256": "72888a2089c426a9b0adbca711aa4bb3910a4055f21d71880757ef6e3b250ccb",
+      "retrieved_at_utc": "2026-11-08T04:04:33.160780+00:00",
+      "url": "https://musicbrainz.org/ws/2/recording?artist=20244d07-534f-4eff-b4d4-930878889970&fmt=json&inc=artist-credits&limit=100&offset=2700"
+    },
+    {
+      "response_sha256": "3e9d667e5fc75bd419a5acf99daaef3cba025896b40081135db8932879f6058a",
+      "retrieved_at_utc": "2026-11-08T04:04:35.618141+00:00",
+      "url": "https://musicbrainz.org/ws/2/recording?artist=20244d07-534f-4eff-b4d4-930878889970&fmt=json&inc=artist-credits&limit=100&offset=2900"
+    },
+    {
+      "response_sha256": "e5246496c2159cd473abea1f778596892596a6441834741f352db97a6fe90967",
+      "retrieved_at_utc": "2026-11-08T04:04:37.984140+00:00",
+      "url": "https://musicbrainz.org/ws/2/artist/6f1a58bf-9b1b-49cf-a44a-6cefad7ae04f?fmt=json"
+    },
+    {
+      "response_sha256": "a8100971a4964bf0aacf25c972c53695d3ae0df2e95163c2358ca487500c989b",
+      "retrieved_at_utc": "2026-11-08T04:04:40.606088+00:00",
+      "url": "https://musicbrainz.org/ws/2/recording?artist=6f1a58bf-9b1b-49cf-a44a-6cefad7ae04f&fmt=json&inc=artist-credits&limit=100&offset=0"
+    },
+    {
+      "response_sha256": "6f11f9954e9ecfab3486e2a249fdaa6beb6f7bf3168064e5f8327f461dcbee83",
+      "retrieved_at_utc": "2026-11-08T04:04:41.546752+00:00",
+      "url": "https://musicbrainz.org/ws/2/recording?artist=6f1a58bf-9b1b-49cf-a44a-6cefad7ae04f&fmt=json&inc=artist-credits&limit=100&offset=100"
+    },
+    {
+      "response_sha256": "9ac58b41583a01390b45b4639379737ac945d5eb85e9648c8c68623b4ec55f5e",
+      "retrieved_at_utc": "2026-11-08T04:04:42.779851+00:00",
+      "url": "https://musicbrainz.org/ws/2/recording?artist=6f1a58bf-9b1b-49cf-a44a-6cefad7ae04f&fmt=json&inc=artist-credits&limit=100&offset=200"
+    },
+    {
+      "response_sha256": "75360a129ef71982c37e413f7a5aa5ab906864d2fe12686a27eaf11bc582bff7",
+      "retrieved_at_utc": "2026-11-08T04:04:45.658820+00:00",
+      "url": "https://musicbrainz.org/ws/2/recording?artist=6f1a58bf-9b1b-49cf-a44a-6cefad7ae04f&fmt=json&inc=artist-credits&limit=100&offset=700"
+    },
+    {
+      "response_sha256": "58c80e15a109d6ea1569cd6208fbc9c302ad3f3811f5c15431b47b2d82877e70",
+      "retrieved_at_utc": "2026-11-08T04:04:48.281932+00:00",
+      "url": "https://musicbrainz.org/ws/2/recording?artist=6f1a58bf-9b1b-49cf-a44a-6cefad7ae04f&fmt=json&inc=artist-credits&limit=100&offset=800"
+    },
+    {
+      "response_sha256": "eaca8a50bf7fa747ee912ea189eb56bc20939eae16ee11891e91576e4a77e972",
+      "retrieved_at_utc": "2026-11-08T04:04:50.570581+00:00",
+      "url": "https://musicbrainz.org/ws/2/artist/b8a7c51f-362c-4dcb-a259-bc6e0095f0a6?fmt=json"
+    },
+    {
+      "response_sha256": "b5958e46922b0e4e34f92847793c6d103d798b0f15a52bd68cd97b605e66738f",
+      "retrieved_at_utc": "2026-11-08T04:04:51.653803+00:00",
+      "url": "https://musicbrainz.org/ws/2/recording?artist=b8a7c51f-362c-4dcb-a259-bc6e0095f0a6&fmt=json&inc=artist-credits&limit=100&offset=0"
+    },
+    {
+      "response_sha256": "bad66eed4bcc95b3dd1c757f9bc3866c49c55270fc43b9da0131bc5948c6c1a4",
+      "retrieved_at_utc": "2026-11-08T04:04:53.882443+00:00",
+      "url": "https://musicbrainz.org/ws/2/recording?artist=b8a7c51f-362c-4dcb-a259-bc6e0095f0a6&fmt=json&inc=artist-credits&limit=100&offset=200"
+    },
+    {
+      "response_sha256": "f32c5919a76e3ce606610079130cfcfb931197c76418fd83832951a00dfbf645",
+      "retrieved_at_utc": "2026-11-08T04:04:56.675733+00:00",
+      "url": "https://musicbrainz.org/ws/2/recording?artist=b8a7c51f-362c-4dcb-a259-bc6e0095f0a6&fmt=json&inc=artist-credits&limit=100&offset=500"
+    },
+    {
+      "response_sha256": "b56c7af25c152b852eb64b45c474e767f17a3bd8e6ac2c4790dd0b7a5015c670",
+      "retrieved_at_utc": "2026-11-08T04:04:59.291950+00:00",
+      "url": "https://musicbrainz.org/ws/2/recording?artist=b8a7c51f-362c-4dcb-a259-bc6e0095f0a6&fmt=json&inc=artist-credits&limit=100&offset=700"
+    },
+    {
+      "response_sha256": "5618a9c583a52949030f465bb6d3fc4e195faaa1aa0ecdd9c15fd0901dccc299",
+      "retrieved_at_utc": "2026-11-08T04:05:00.173613+00:00",
+      "url": "https://musicbrainz.org/ws/2/recording?artist=b8a7c51f-362c-4dcb-a259-bc6e0095f0a6&fmt=json&inc=artist-credits&limit=100&offset=900"
+    },
+    {
+      "response_sha256": "ebfa93fc50a53c691860455e345c323a5f844a101cc0499fafc877d1bf6db1a2",
+      "retrieved_at_utc": "2026-11-08T04:05:02.632375+00:00",
+      "url": "https://musicbrainz.org/ws/2/artist/cc197bad-dc9c-440d-a5b5-d52ba2e14234?fmt=json"
+    },
+    {
+      "response_sha256": "efa972e92981c85218fec3119098befe9d99e7df4230c667cde43b73d1caf025",
+      "retrieved_at_utc": "2026-11-08T04:05:03.474846+00:00",
+      "url": "https://musicbrainz.org/ws/2/recording?artist=cc197bad-dc9c-440d-a5b5-d52ba2e14234&fmt=json&inc=artist-credits&limit=100&offset=0"
+    },
+    {
+      "response_sha256": "b7728e4ab3512c21934afe929c6afb22fb8cb1e38ea0a0444c84f06ff77f286f",
+      "retrieved_at_utc": "2026-11-08T04:05:04.557258+00:00",
+      "url": "https://musicbrainz.org/ws/2/recording?artist=cc197bad-dc9c-440d-a5b5-d52ba2e14234&fmt=json&inc=artist-credits&limit=100&offset=1100"
+    },
+    {
+      "response_sha256": "bb14d9cfa83c20f9225c8c533ed3f22458ebf0b1377773c1d9799e0e12cc7e34",
+      "retrieved_at_utc": "2026-11-08T04:05:07.575728+00:00",
+      "url": "https://musicbrainz.org/ws/2/recording?artist=cc197bad-dc9c-440d-a5b5-d52ba2e14234&fmt=json&inc=artist-credits&limit=100&offset=1600"
+    },
+    {
+      "response_sha256": "c6da75e02ffd7b53c999f82db1d77e02d2e2b099d7ee7ef136618a1343dfaa9d",
+      "retrieved_at_utc": "2026-11-08T04:05:08.788499+00:00",
+      "url": "https://musicbrainz.org/ws/2/recording?artist=cc197bad-dc9c-440d-a5b5-d52ba2e14234&fmt=json&inc=artist-credits&limit=100&offset=2100"
+    },
+    {
+      "response_sha256": "48defc0eabb34c59a37815a72c4b355008e04e3739bd5f01a14eb89e302c7c6f",
+      "retrieved_at_utc": "2026-11-08T04:05:10.171198+00:00",
+      "url": "https://musicbrainz.org/ws/2/recording?artist=cc197bad-dc9c-440d-a5b5-d52ba2e14234&fmt=json&inc=artist-credits&limit=100&offset=2400"
+    },
+    {
+      "response_sha256": "f4f25b0c766740a5e18520e8ab2a84a00cd0a914e01a0b654efa27a2a9a2d9db",
+      "retrieved_at_utc": "2026-11-08T04:05:11.084594+00:00",
+      "url": "https://musicbrainz.org/ws/2/recording?artist=cc197bad-dc9c-440d-a5b5-d52ba2e14234&fmt=json&inc=artist-credits&limit=100&offset=2800"
+    },
+    {
+      "response_sha256": "d72182ec59532dab1225a5bd3a75c2bcaf3706fac5ccd48291fab33da2c79e02",
+      "retrieved_at_utc": "2026-11-08T04:05:12.348187+00:00",
+      "url": "https://musicbrainz.org/ws/2/artist/c8b03190-306c-4120-bb0b-6f2ebfc06ea9?fmt=json"
+    },
+    {
+      "response_sha256": "ad7a40289e362a1e9e593dcd055ea46c269d3b1d1789f68a298c1e753ad4f76b",
+      "retrieved_at_utc": "2026-11-08T04:05:15.012712+00:00",
+      "url": "https://musicbrainz.org/ws/2/recording?artist=c8b03190-306c-4120-bb0b-6f2ebfc06ea9&fmt=json&inc=artist-credits&limit=100&offset=0"
+    },
+    {
+      "response_sha256": "ba8cd615aeff8c2e7c3667e73611f50c3c65432b7b2caeef47b768e0514af032",
+      "retrieved_at_utc": "2026-11-08T04:05:16.318819+00:00",
+      "url": "https://musicbrainz.org/ws/2/recording?artist=c8b03190-306c-4120-bb0b-6f2ebfc06ea9&fmt=json&inc=artist-credits&limit=100&offset=300"
+    },
+    {
+      "response_sha256": "f09cfcfcb19b3c9047e76fd29e5efe4f1a2c693a7833b36382a8e95d51ac39cb",
+      "retrieved_at_utc": "2026-11-08T04:05:17.520713+00:00",
+      "url": "https://musicbrainz.org/ws/2/recording?artist=c8b03190-306c-4120-bb0b-6f2ebfc06ea9&fmt=json&inc=artist-credits&limit=100&offset=500"
+    },
+    {
+      "response_sha256": "ca4697f0529671c2d1242bb4656a985c9ff4a4dcfbbdb2dfa276d969981ef4ff",
+      "retrieved_at_utc": "2026-11-08T04:05:18.545332+00:00",
+      "url": "https://musicbrainz.org/ws/2/recording?artist=c8b03190-306c-4120-bb0b-6f2ebfc06ea9&fmt=json&inc=artist-credits&limit=100&offset=800"
+    },
+    {
+      "response_sha256": "da8952de7a4064309a944e6b735889fa746479230aeba9fcbdd9abb05e84764c",
+      "retrieved_at_utc": "2026-11-08T04:05:19.632734+00:00",
+      "url": "https://musicbrainz.org/ws/2/recording?artist=c8b03190-306c-4120-bb0b-6f2ebfc06ea9&fmt=json&inc=artist-credits&limit=100&offset=1000"
+    },
+    {
+      "response_sha256": "6a5ae080f1363a220afc3550ae385548dbaeedf7c53e7cc2bb6d826b3f1cfcb1",
+      "retrieved_at_utc": "2026-11-08T04:05:22.200568+00:00",
+      "url": "https://musicbrainz.org/ws/2/recording?artist=c8b03190-306c-4120-bb0b-6f2ebfc06ea9&fmt=json&inc=artist-credits&limit=100&offset=1300"
+    },
+    {
+      "response_sha256": "255224e8035c22cb029195bb9545c3ea5580b0628023354ab9d9d5a8ba115973",
+      "retrieved_at_utc": "2026-11-08T04:05:22.825947+00:00",
+      "url": "https://musicbrainz.org/ws/2/artist/f4abc0b5-3f7a-4eff-8f78-ac078dbce533?fmt=json"
+    },
+    {
+      "response_sha256": "ec700c63d13bd605f2dc027730708acd3258c9fdb5dfc01a8d93cb0716f76f63",
+      "retrieved_at_utc": "2026-11-08T04:05:24.149079+00:00",
+      "url": "https://musicbrainz.org/ws/2/recording?artist=f4abc0b5-3f7a-4eff-8f78-ac078dbce533&fmt=json&inc=artist-credits&limit=100&offset=0"
+    },
+    {
+      "response_sha256": "98dcd8a31cb1c853c66068351674f6008e252e702efdacd51ad89ddc4c03a391",
+      "retrieved_at_utc": "2026-11-08T04:05:25.695989+00:00",
+      "url": "https://musicbrainz.org/ws/2/recording?artist=f4abc0b5-3f7a-4eff-8f78-ac078dbce533&fmt=json&inc=artist-credits&limit=100&offset=200"
+    },
+    {
+      "response_sha256": "8c341c580fb1456ff00e40615360cc910ae88c9a8330d92721bbd0e9431a5852",
+      "retrieved_at_utc": "2026-11-08T04:05:26.622691+00:00",
+      "url": "https://musicbrainz.org/ws/2/recording?artist=f4abc0b5-3f7a-4eff-8f78-ac078dbce533&fmt=json&inc=artist-credits&limit=100&offset=300"
+    },
+    {
+      "response_sha256": "ced092b9e0b49c9b60d77093722b5290bfbff72f20c82dcebacd0ef3acde5a82",
+      "retrieved_at_utc": "2026-11-08T04:05:27.848870+00:00",
+      "url": "https://musicbrainz.org/ws/2/recording?artist=f4abc0b5-3f7a-4eff-8f78-ac078dbce533&fmt=json&inc=artist-credits&limit=100&offset=400"
+    },
+    {
+      "response_sha256": "d81f54f324c5186163e1d30d702dce7ffd850575c627214aa24105573525a61b",
+      "retrieved_at_utc": "2026-11-08T04:05:33.283145+00:00",
+      "url": "https://musicbrainz.org/ws/2/recording?artist=f4abc0b5-3f7a-4eff-8f78-ac078dbce533&fmt=json&inc=artist-credits&limit=100&offset=500"
+    },
+    {
+      "response_sha256": "591ff6d204d069574511f6944a0aa2cd09b0282d9a9c2756e1b261b2afde3d5e",
+      "retrieved_at_utc": "2026-11-08T04:05:34.204539+00:00",
+      "url": "https://musicbrainz.org/ws/2/artist/afb680f2-b6eb-4cd7-a70b-a63b25c763d5?fmt=json"
+    },
+    {
+      "response_sha256": "38b83d47701c40caa8a880eb39417caccf19a7b67d04c04730490c95be9747eb",
+      "retrieved_at_utc": "2026-11-08T04:05:37.563303+00:00",
+      "url": "https://musicbrainz.org/ws/2/recording?artist=afb680f2-b6eb-4cd7-a70b-a63b25c763d5&fmt=json&inc=artist-credits&limit=100&offset=0"
+    },
+    {
+      "response_sha256": "a0df2a2e001586162ec69b24b08fd8f3ba004a02d253bf681c7bcc190943b1d8",
+      "retrieved_at_utc": "2026-11-08T04:05:39.494936+00:00",
+      "url": "https://musicbrainz.org/ws/2/recording?artist=afb680f2-b6eb-4cd7-a70b-a63b25c763d5&fmt=json&inc=artist-credits&limit=100&offset=100"
+    },
+    {
+      "response_sha256": "ee3cf1a420f7509cc32227bc80f05445ccca0443b7d67887037626f0e1ab6567",
+      "retrieved_at_utc": "2026-11-08T04:05:40.576646+00:00",
+      "url": "https://musicbrainz.org/ws/2/recording?artist=afb680f2-b6eb-4cd7-a70b-a63b25c763d5&fmt=json&inc=artist-credits&limit=100&offset=200"
+    },
+    {
+      "response_sha256": "cbe4cc92ef14312ffd4e2f2319f43dd5ea592466e081526d750619b29708239d",
+      "retrieved_at_utc": "2026-11-08T04:05:41.588267+00:00",
+      "url": "https://musicbrainz.org/ws/2/recording?artist=afb680f2-b6eb-4cd7-a70b-a63b25c763d5&fmt=json&inc=artist-credits&limit=100&offset=300"
+    },
+    {
+      "response_sha256": "194b5a681d37210402a786cecc491688b12c75fa45c0b464618ede398d0dfff2",
+      "retrieved_at_utc": "2026-11-08T04:05:42.817569+00:00",
+      "url": "https://musicbrainz.org/ws/2/recording?artist=afb680f2-b6eb-4cd7-a70b-a63b25c763d5&fmt=json&inc=artist-credits&limit=100&offset=400"
+    },
+    {
+      "response_sha256": "702f473bd29f3c01d2d8501961d0ad40b5979b1f11a167d727c478a2bebfca0b",
+      "retrieved_at_utc": "2026-11-08T04:05:46.336970+00:00",
+      "url": "https://musicbrainz.org/ws/2/artist/f4fdbb4c-e4b7-47a0-b83b-d91bbfcfa387?fmt=json"
+    },
+    {
+      "response_sha256": "755ee203a45db19f0a6bc5b870e862a63cd4c606d5e4434cfece4b726768962d",
+      "retrieved_at_utc": "2026-11-08T04:05:50.339413+00:00",
+      "url": "https://musicbrainz.org/ws/2/recording?artist=f4fdbb4c-e4b7-47a0-b83b-d91bbfcfa387&fmt=json&inc=artist-credits&limit=100&offset=0"
+    },
+    {
+      "response_sha256": "689d3ea81c399ec685dcda4bc92feb73a8995a5681b66ef9b43c1ff09a1d3863",
+      "retrieved_at_utc": "2026-11-08T04:05:51.387611+00:00",
+      "url": "https://musicbrainz.org/ws/2/recording?artist=f4fdbb4c-e4b7-47a0-b83b-d91bbfcfa387&fmt=json&inc=artist-credits&limit=100&offset=200"
+    },
+    {
+      "response_sha256": "445b27b7592f7fa6d83fdfefd81c379e2b1a0a75d065104be341a7b04abcecad",
+      "retrieved_at_utc": "2026-11-08T04:05:53.382432+00:00",
+      "url": "https://musicbrainz.org/ws/2/recording?artist=f4fdbb4c-e4b7-47a0-b83b-d91bbfcfa387&fmt=json&inc=artist-credits&limit=100&offset=400"
+    },
+    {
+      "response_sha256": "8cc17533bc0d1f1a003ade168c60266fdfbd6e35156f6e6be727be1bec9c526a",
+      "retrieved_at_utc": "2026-11-08T04:05:56.865167+00:00",
+      "url": "https://musicbrainz.org/ws/2/recording?artist=f4fdbb4c-e4b7-47a0-b83b-d91bbfcfa387&fmt=json&inc=artist-credits&limit=100&offset=600"
+    },
+    {
+      "response_sha256": "5236b860a61c39256c921e3f1f856c04cdb773dd183f1ddd9adf3104b352fe34",
+      "retrieved_at_utc": "2026-11-08T04:05:57.840999+00:00",
+      "url": "https://musicbrainz.org/ws/2/recording?artist=f4fdbb4c-e4b7-47a0-b83b-d91bbfcfa387&fmt=json&inc=artist-credits&limit=100&offset=900"
+    },
+    {
+      "response_sha256": "3140097c16f819460199034b72319a1e06540b95775a15d50b0c941e957ba391",
+      "retrieved_at_utc": "2026-11-08T04:05:59.069360+00:00",
+      "url": "https://musicbrainz.org/ws/2/recording?artist=f4fdbb4c-e4b7-47a0-b83b-d91bbfcfa387&fmt=json&inc=artist-credits&limit=100&offset=1200"
+    },
+    {
+      "response_sha256": "6054168d8926c256297df5ae111d8b1332bba62815a4747de3e1f243e083b025",
+      "retrieved_at_utc": "2026-11-08T04:06:02.664929+00:00",
+      "url": "https://musicbrainz.org/ws/2/artist/012151a8-0f9a-44c9-997f-ebd68b5389f9?fmt=json"
+    },
+    {
+      "response_sha256": "7012c76e4f9607dcc4d6b639b9fce68d12e6b634128d74aa548f03d63be8496e",
+      "retrieved_at_utc": "2026-11-08T04:06:06.757050+00:00",
+      "url": "https://musicbrainz.org/ws/2/recording?artist=012151a8-0f9a-44c9-997f-ebd68b5389f9&fmt=json&inc=artist-credits&limit=100&offset=0"
+    },
+    {
+      "response_sha256": "1629490595bea2a82836bf43f95ba4a35eff6e02dfe4470d029e373542ab3f40",
+      "retrieved_at_utc": "2026-11-08T04:06:11.112044+00:00",
+      "url": "https://musicbrainz.org/ws/2/recording?artist=012151a8-0f9a-44c9-997f-ebd68b5389f9&fmt=json&inc=artist-credits&limit=100&offset=100"
+    },
+    {
+      "response_sha256": "42cf0ea35c0f897bfa268d1e4bfd0f3ad5af551e94a7f2dda361c04168f8d52d",
+      "retrieved_at_utc": "2026-11-08T04:06:12.009499+00:00",
+      "url": "https://musicbrainz.org/ws/2/recording?artist=012151a8-0f9a-44c9-997f-ebd68b5389f9&fmt=json&inc=artist-credits&limit=100&offset=300"
+    },
+    {
+      "response_sha256": "f5a9f0c367ab84a4869df59ef73db851eac0d986265343d0dcf9be304385ac6e",
+      "retrieved_at_utc": "2026-11-08T04:06:13.107189+00:00",
+      "url": "https://musicbrainz.org/ws/2/recording?artist=012151a8-0f9a-44c9-997f-ebd68b5389f9&fmt=json&inc=artist-credits&limit=100&offset=600"
+    },
+    {
+      "response_sha256": "89792f19c5f53d76a56c487a3040f36ff5d56061636a813b7c00b6ce2abd5899",
+      "retrieved_at_utc": "2026-11-08T04:06:14.141720+00:00",
+      "url": "https://musicbrainz.org/ws/2/recording?artist=012151a8-0f9a-44c9-997f-ebd68b5389f9&fmt=json&inc=artist-credits&limit=100&offset=800"
+    },
+    {
+      "response_sha256": "62ef7ed5945bf264d4d5d18bc6350a780c90e5517fe3a51382df900f42031822",
+      "retrieved_at_utc": "2026-11-08T04:06:18.308703+00:00",
+      "url": "https://musicbrainz.org/ws/2/artist/89aa5ecb-59ad-46f5-b3eb-2d424e941f19?fmt=json"
+    },
+    {
+      "response_sha256": "850b75b4cb1b9ac3a00a49e5808e22bf55890a501474c613be2fbe8e87c069dc",
+      "retrieved_at_utc": "2026-11-08T04:06:19.211148+00:00",
+      "url": "https://musicbrainz.org/ws/2/recording?artist=89aa5ecb-59ad-46f5-b3eb-2d424e941f19&fmt=json&inc=artist-credits&limit=100&offset=0"
+    },
+    {
+      "response_sha256": "d68b2340aaf5f49832101711e628e13378ebce9d1759e9ba47fcf35f1e748686",
+      "retrieved_at_utc": "2026-11-08T04:06:20.917390+00:00",
+      "url": "https://musicbrainz.org/ws/2/recording?artist=89aa5ecb-59ad-46f5-b3eb-2d424e941f19&fmt=json&inc=artist-credits&limit=100&offset=100"
+    },
+    {
+      "response_sha256": "a9b08d6072d8c1ce013d28eab53470fa089da1b358488bebc39cd45058b30a1c",
+      "retrieved_at_utc": "2026-11-08T04:06:21.963213+00:00",
+      "url": "https://musicbrainz.org/ws/2/recording?artist=89aa5ecb-59ad-46f5-b3eb-2d424e941f19&fmt=json&inc=artist-credits&limit=100&offset=200"
+    },
+    {
+      "response_sha256": "48fe804df93f84a56ef3081e3c527eb88f55d06e894eef61ba0a964f9f9db423",
+      "retrieved_at_utc": "2026-11-08T04:06:26.160872+00:00",
+      "url": "https://musicbrainz.org/ws/2/recording?artist=89aa5ecb-59ad-46f5-b3eb-2d424e941f19&fmt=json&inc=artist-credits&limit=100&offset=300"
+    },
+    {
+      "response_sha256": "142177229654b915482e280f4d5ae5e1d71547fdd78536081e9d53adac41a8c5",
+      "retrieved_at_utc": "2026-11-08T04:06:26.707259+00:00",
+      "url": "https://musicbrainz.org/ws/2/recording?artist=89aa5ecb-59ad-46f5-b3eb-2d424e941f19&fmt=json&inc=artist-credits&limit=100&offset=500"
+    },
+    {
+      "response_sha256": "e86f53b7bec8d6dabc460d1b9bcb767e38957c8e080f9b19433a1ed729b1df48",
+      "retrieved_at_utc": "2026-11-08T04:06:28.652595+00:00",
+      "url": "https://musicbrainz.org/ws/2/artist/bf24ca37-25f4-4e34-9aec-460b94364cfc?fmt=json"
+    },
+    {
+      "response_sha256": "80b46350cc948488af1edf9cf63de0b7f2057f3b5a76f11c5dd159ce7db03d6c",
+      "retrieved_at_utc": "2026-11-08T04:06:32.286840+00:00",
+      "url": "https://musicbrainz.org/ws/2/recording?artist=bf24ca37-25f4-4e34-9aec-460b94364cfc&fmt=json&inc=artist-credits&limit=100&offset=0"
+    },
+    {
+      "response_sha256": "11e2a98b5610a1c5aebdda002d29ee9cd0905e6828e140f8ed7d2900ed52812f",
+      "retrieved_at_utc": "2026-11-08T04:06:33.173405+00:00",
+      "url": "https://musicbrainz.org/ws/2/recording?artist=bf24ca37-25f4-4e34-9aec-460b94364cfc&fmt=json&inc=artist-credits&limit=100&offset=400"
+    },
+    {
+      "response_sha256": "f57957e532c165d9f280ae5dcc10ff9dfd89e24e716539c9d653d0e47454c767",
+      "retrieved_at_utc": "2026-11-08T04:06:34.763261+00:00",
+      "url": "https://musicbrainz.org/ws/2/recording?artist=bf24ca37-25f4-4e34-9aec-460b94364cfc&fmt=json&inc=artist-credits&limit=100&offset=500"
+    },
+    {
+      "response_sha256": "0535d3a5ea32f3afe4968b22f73796973d1a3f7436916ea3b478ee4e3120cc73",
+      "retrieved_at_utc": "2026-11-08T04:06:38.573080+00:00",
+      "url": "https://musicbrainz.org/ws/2/recording?artist=bf24ca37-25f4-4e34-9aec-460b94364cfc&fmt=json&inc=artist-credits&limit=100&offset=900"
+    },
+    {
+      "response_sha256": "fdd42f5a7d04da91c54108ee3b2c4d078b76cf399f3b731d2e325fd167cf593b",
+      "retrieved_at_utc": "2026-11-08T04:06:39.465523+00:00",
+      "url": "https://musicbrainz.org/ws/2/recording?artist=bf24ca37-25f4-4e34-9aec-460b94364cfc&fmt=json&inc=artist-credits&limit=100&offset=1000"
+    },
+    {
+      "response_sha256": "8b30ebb332a6603cd79ec2403d7e70dedf9a104c0b96bbbf4a03219c290c8bec",
+      "retrieved_at_utc": "2026-11-08T04:06:40.231844+00:00",
+      "url": "https://musicbrainz.org/ws/2/artist/de22adae-f8ac-414f-b653-b0162611bd60?fmt=json"
+    },
+    {
+      "response_sha256": "7f02e242b05518daad54469f8f451f85c9710cd21eb1d1e560aed2495f47e05f",
+      "retrieved_at_utc": "2026-11-08T04:06:41.780242+00:00",
+      "url": "https://musicbrainz.org/ws/2/recording?artist=de22adae-f8ac-414f-b653-b0162611bd60&fmt=json&inc=artist-credits&limit=100&offset=0"
+    },
+    {
+      "response_sha256": "a832e73a8e2140cac3169f8f28c69cd632748a7e213de8b6909dfda83d9025ad",
+      "retrieved_at_utc": "2026-11-08T04:06:42.809164+00:00",
+      "url": "https://musicbrainz.org/ws/2/recording?artist=de22adae-f8ac-414f-b653-b0162611bd60&fmt=json&inc=artist-credits&limit=100&offset=100"
+    },
+    {
+      "response_sha256": "dba0951ce5a95aee11114dcfa334596fd3cf5fbedfd403f1d0a9ca78418896d1",
+      "retrieved_at_utc": "2026-11-08T04:06:44.890515+00:00",
+      "url": "https://musicbrainz.org/ws/2/recording?artist=de22adae-f8ac-414f-b653-b0162611bd60&fmt=json&inc=artist-credits&limit=100&offset=200"
+    },
+    {
+      "response_sha256": "3c0f9fff9a436a4a4ae9349a339988e53d9a5a74be1abeacc26ee21cfee5ff64",
+      "retrieved_at_utc": "2026-11-08T04:06:45.986542+00:00",
+      "url": "https://musicbrainz.org/ws/2/artist/25f3abd9-63b5-471a-bd25-feb9672dfa11?fmt=json"
+    },
+    {
+      "response_sha256": "52d4b45166d8e58fab39f763c8399975030a074f1d32b86c35a17f8b28d6e201",
+      "retrieved_at_utc": "2026-11-08T04:06:49.584895+00:00",
+      "url": "https://musicbrainz.org/ws/2/recording?artist=25f3abd9-63b5-471a-bd25-feb9672dfa11&fmt=json&inc=artist-credits&limit=100&offset=0"
+    },
+    {
+      "response_sha256": "fc21517a1e6db7f80551425abc050ac29d5c5116f90c513a165c35a239ddf201",
+      "retrieved_at_utc": "2026-11-08T04:06:50.793308+00:00",
+      "url": "https://musicbrainz.org/ws/2/recording?artist=25f3abd9-63b5-471a-bd25-feb9672dfa11&fmt=json&inc=artist-credits&limit=100&offset=100"
+    },
+    {
+      "response_sha256": "efbffa29c01f81af2b26c15c7c4c662843b602c4576423d903066d2693541092",
+      "retrieved_at_utc": "2026-11-08T04:06:51.352938+00:00",
+      "url": "https://musicbrainz.org/ws/2/artist/ed90e3b4-8eb8-4f9d-a24e-533c0c60c720?fmt=json"
+    },
+    {
+      "response_sha256": "d38358a4b3da6c47c63238f57e0f6a48e0748282d04506a2fa94bbb36304b9c0",
+      "retrieved_at_utc": "2026-11-08T04:06:55.038418+00:00",
+      "url": "https://musicbrainz.org/ws/2/recording?artist=ed90e3b4-8eb8-4f9d-a24e-533c0c60c720&fmt=json&inc=artist-credits&limit=100&offset=0"
+    },
+    {
+      "response_sha256": "e9cd8d8f8a4a4ed460db2266a92cd5883cf8d300a2dc9c21434b92b0e7ba84ca",
+      "retrieved_at_utc": "2026-11-08T04:06:57.991184+00:00",
+      "url": "https://musicbrainz.org/ws/2/recording?artist=ed90e3b4-8eb8-4f9d-a24e-533c0c60c720&fmt=json&inc=artist-credits&limit=100&offset=100"
+    },
+    {
+      "response_sha256": "1dfb97f2a5cf9479b4347dd78ac973b57eb263a9159ce2b7841c8ab3145c4be6",
+      "retrieved_at_utc": "2026-11-08T04:07:00.817075+00:00",
+      "url": "https://musicbrainz.org/ws/2/artist/8b0f05ce-354e-4121-9e0b-8b4732ea844f?fmt=json"
+    },
+    {
+      "response_sha256": "23cf09b4b3e44aa480a075c392f783b07cbbf089aad19c88c331d971a413c87d",
+      "retrieved_at_utc": "2026-11-08T04:07:04.090709+00:00",
+      "url": "https://musicbrainz.org/ws/2/recording?artist=8b0f05ce-354e-4121-9e0b-8b4732ea844f&fmt=json&inc=artist-credits&limit=100&offset=0"
+    },
+    {
+      "response_sha256": "820b98862bcd632a056648843739e0beb1bb1badff76ed19f28059b2872db989",
+      "retrieved_at_utc": "2026-11-08T04:07:10.035734+00:00",
+      "url": "https://musicbrainz.org/ws/2/recording?artist=8b0f05ce-354e-4121-9e0b-8b4732ea844f&fmt=json&inc=artist-credits&limit=100&offset=100"
+    },
+    {
+      "response_sha256": "b0212b56c3cf2088b4dc0280ec6ac4215321113fe3a1c3d6230700003d5f4979",
+      "retrieved_at_utc": "2026-11-08T04:07:10.883837+00:00",
+      "url": "https://musicbrainz.org/ws/2/recording?artist=8b0f05ce-354e-4121-9e0b-8b4732ea844f&fmt=json&inc=artist-credits&limit=100&offset=200"
+    },
+    {
+      "response_sha256": "76a8400fbd43facba721f60f4771772504327e4030b7b8ad52d9bc4e98970314",
+      "retrieved_at_utc": "2026-11-08T04:07:13.350824+00:00",
+      "url": "https://musicbrainz.org/ws/2/recording?artist=8b0f05ce-354e-4121-9e0b-8b4732ea844f&fmt=json&inc=artist-credits&limit=100&offset=300"
+    },
+    {
+      "response_sha256": "5d7ec467873318dcc2a253d004bd02e5642885ae286623d452c2a7e3e6e0a722",
+      "retrieved_at_utc": "2026-11-08T04:07:14.068548+00:00",
+      "url": "https://musicbrainz.org/ws/2/recording?artist=8b0f05ce-354e-4121-9e0b-8b4732ea844f&fmt=json&inc=artist-credits&limit=100&offset=500"
+    },
+    {
+      "response_sha256": "55192c727933e65351c12eb0a180d1840107203d7762a070f9fc183c0e1e97f6",
+      "retrieved_at_utc": "2026-11-08T04:07:15.025854+00:00",
+      "url": "https://musicbrainz.org/ws/2/artist/151d9c35-43b8-49b9-a69a-5db6525dbcd2?fmt=json"
+    },
+    {
+      "response_sha256": "1fc75f0acd2c3a1ffee096729a3c3d61dcda7cdd4b5ead53b5774214042826bb",
+      "retrieved_at_utc": "2026-11-08T04:07:16.653640+00:00",
+      "url": "https://musicbrainz.org/ws/2/recording?artist=151d9c35-43b8-49b9-a69a-5db6525dbcd2&fmt=json&inc=artist-credits&limit=100&offset=0"
+    },
+    {
+      "response_sha256": "ef67012b10d068c7486f70b6d1271b367cfa44b58f2a7bbbb889a1a62311aee0",
+      "retrieved_at_utc": "2026-11-08T04:07:17.621969+00:00",
+      "url": "https://musicbrainz.org/ws/2/recording?artist=151d9c35-43b8-49b9-a69a-5db6525dbcd2&fmt=json&inc=artist-credits&limit=100&offset=100"
+    },
+    {
+      "response_sha256": "385a79eaf30c11393797092d76ccd1047c5c9de4985f8e9682627513c124b1c4",
+      "retrieved_at_utc": "2026-11-08T04:07:18.297879+00:00",
+      "url": "https://musicbrainz.org/ws/2/artist/d68fda90-ab8d-4799-be56-317ba4ae700f?fmt=json"
+    },
+    {
+      "response_sha256": "b246d781fe1ff30a5fcd044bcbdea987955b3b38a373a8058851b17985a637e3",
+      "retrieved_at_utc": "2026-11-08T04:07:19.900737+00:00",
+      "url": "https://musicbrainz.org/ws/2/recording?artist=d68fda90-ab8d-4799-be56-317ba4ae700f&fmt=json&inc=artist-credits&limit=100&offset=0"
+    },
+    {
+      "response_sha256": "742822e82087ab2c2b8dbf7c9c474abee86ca2917cde8ddec645944f7c437d4f",
+      "retrieved_at_utc": "2026-11-08T04:07:20.875845+00:00",
+      "url": "https://musicbrainz.org/ws/2/recording?artist=d68fda90-ab8d-4799-be56-317ba4ae700f&fmt=json&inc=artist-credits&limit=100&offset=100"
+    },
+    {
+      "response_sha256": "9823e321a237813c8a5ca10f626feaab3593c6528d7742d9b515216fe5bfcb9e",
+      "retrieved_at_utc": "2026-11-08T04:07:24.411679+00:00",
+      "url": "https://musicbrainz.org/ws/2/recording?artist=d68fda90-ab8d-4799-be56-317ba4ae700f&fmt=json&inc=artist-credits&limit=100&offset=200"
+    },
+    {
+      "response_sha256": "4621533dd14e7928619f97bd96b90aa778146733cf7591d903bf066bd8e6aaa6",
+      "retrieved_at_utc": "2026-11-08T04:07:25.405253+00:00",
+      "url": "https://musicbrainz.org/ws/2/recording?artist=d68fda90-ab8d-4799-be56-317ba4ae700f&fmt=json&inc=artist-credits&limit=100&offset=300"
+    },
+    {
+      "response_sha256": "eee29a4cf2a58bb835994e2ef2058833a4a438683f18a6a30fd53ee2ea4b80f5",
+      "retrieved_at_utc": "2026-11-08T04:07:28.581750+00:00",
+      "url": "https://musicbrainz.org/ws/2/recording?artist=d68fda90-ab8d-4799-be56-317ba4ae700f&fmt=json&inc=artist-credits&limit=100&offset=400"
+    },
+    {
+      "response_sha256": "704f6137d3fd66ea0e90c5014ed7b236359b5c3fa67539e9214d11f680721af9",
+      "retrieved_at_utc": "2026-11-08T04:07:31.532625+00:00",
+      "url": "https://musicbrainz.org/ws/2/artist/2ceb4e66-4eaa-4dba-ad3a-30df3b742557?fmt=json"
+    },
+    {
+      "response_sha256": "89f43d28fc7814630a629ccf7ef8e366f787db962bc00f29a040399e84846b6c",
+      "retrieved_at_utc": "2026-11-08T04:07:32.436141+00:00",
+      "url": "https://musicbrainz.org/ws/2/recording?artist=2ceb4e66-4eaa-4dba-ad3a-30df3b742557&fmt=json&inc=artist-credits&limit=100&offset=0"
+    },
+    {
+      "response_sha256": "3b5507d4cf19727f4215cf22b9db807cca40fada262019f854e6d76e1eb581b7",
+      "retrieved_at_utc": "2026-11-08T04:07:33.627105+00:00",
+      "url": "https://musicbrainz.org/ws/2/recording?artist=2ceb4e66-4eaa-4dba-ad3a-30df3b742557&fmt=json&inc=artist-credits&limit=100&offset=100"
+    },
+    {
+      "response_sha256": "65d3348794a8ec2e49aaf6ac1b34d49f191fc154f417fbd8ec54e5daffc08b2f",
+      "retrieved_at_utc": "2026-11-08T04:07:37.103191+00:00",
+      "url": "https://musicbrainz.org/ws/2/recording?artist=2ceb4e66-4eaa-4dba-ad3a-30df3b742557&fmt=json&inc=artist-credits&limit=100&offset=200"
+    },
+    {
+      "response_sha256": "fc5fdc8c3af1bfb8d193311d0b05806cd946828e224e9b4f856a1930974cbffe",
+      "retrieved_at_utc": "2026-11-08T04:07:38.049709+00:00",
+      "url": "https://musicbrainz.org/ws/2/recording?artist=2ceb4e66-4eaa-4dba-ad3a-30df3b742557&fmt=json&inc=artist-credits&limit=100&offset=300"
+    },
+    {
+      "response_sha256": "7fb4914846fc1ec1914597da60340c74897c0c1439813932905fec239eb13125",
+      "retrieved_at_utc": "2026-11-08T04:07:38.768275+00:00",
+      "url": "https://musicbrainz.org/ws/2/recording?artist=2ceb4e66-4eaa-4dba-ad3a-30df3b742557&fmt=json&inc=artist-credits&limit=100&offset=400"
+    },
+    {
+      "response_sha256": "2ee9a9abe6f8d3ab09c95e435bfaf903f323f531ce82a27e978ba6ef30171f23",
+      "retrieved_at_utc": "2026-11-08T04:07:39.916693+00:00",
+      "url": "https://musicbrainz.org/ws/2/artist/ac367c2e-7783-41e5-a184-131da6b0c166?fmt=json"
+    },
+    {
+      "response_sha256": "75a94c03a11f6569112256fd37fb43d371b3bbda82e36bc6abb67357c9f70d57",
+      "retrieved_at_utc": "2026-11-08T04:07:41.516142+00:00",
+      "url": "https://musicbrainz.org/ws/2/recording?artist=ac367c2e-7783-41e5-a184-131da6b0c166&fmt=json&inc=artist-credits&limit=100&offset=0"
+    },
+    {
+      "response_sha256": "25d4c1efce20faf4e603dcb9b6ab2d79208b93b0e405fd577e83ce3590b322b8",
+      "retrieved_at_utc": "2026-11-08T04:07:42.430595+00:00",
+      "url": "https://musicbrainz.org/ws/2/recording?artist=ac367c2e-7783-41e5-a184-131da6b0c166&fmt=json&inc=artist-credits&limit=100&offset=100"
+    },
+    {
+      "response_sha256": "718623f6bc5e2bdc873ea83d1f9ba9c1c3c6ea297107f2eee39a857753b9d179",
+      "retrieved_at_utc": "2026-11-08T04:07:43.758239+00:00",
+      "url": "https://musicbrainz.org/ws/2/recording?artist=ac367c2e-7783-41e5-a184-131da6b0c166&fmt=json&inc=artist-credits&limit=100&offset=200"
+    },
+    {
+      "response_sha256": "a0c3ea316151a8fd3a664e035ce5b9de274d163a3b013ed68f57f33f7d5596bf",
+      "retrieved_at_utc": "2026-11-08T04:07:44.667366+00:00",
+      "url": "https://musicbrainz.org/ws/2/recording?artist=ac367c2e-7783-41e5-a184-131da6b0c166&fmt=json&inc=artist-credits&limit=100&offset=300"
+    },
+    {
+      "response_sha256": "c79898ea1e52d36b3f051a2ba6661949814284c630d0276d4a6071a41dae83c9",
+      "retrieved_at_utc": "2026-11-08T04:07:46.729955+00:00",
+      "url": "https://musicbrainz.org/ws/2/recording?artist=ac367c2e-7783-41e5-a184-131da6b0c166&fmt=json&inc=artist-credits&limit=100&offset=400"
+    },
+    {
+      "response_sha256": "8242872d3ff838a1e6c66035eceee41eea384401bf18f93c4fb6240edd2899ef",
+      "retrieved_at_utc": "2026-11-08T04:07:49.715038+00:00",
+      "url": "https://musicbrainz.org/ws/2/recording?artist=ac367c2e-7783-41e5-a184-131da6b0c166&fmt=json&inc=artist-credits&limit=100&offset=500"
+    }
+  ],
+  "title_language_status": "unknown until human review; sampling_group is not a language label",
+  "tool_sha256": "6a976ced91ce0777ebb278ed76a51e781989a0aed21d388a9c0ddbe141fa6c67",
+  "tool_version": "0.1.0"
+}
