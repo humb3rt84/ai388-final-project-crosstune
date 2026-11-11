@@ -1,0 +1,26 @@
+name: Catalog review QA
+on:
+  pull_request:
+    paths:
+      - 'scripts/reconcile_pilot.py'
+      - 'tests/test_reconcile_pilot.py'
+      - 'data/pilot-review-v1/**'
+      - 'data/curation-v2/catalog_review.csv'
+  workflow_dispatch:
+jobs:
+  review-gates:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Reconcile pilot reviews
+        run: |
+          python scripts/reconcile_pilot.py \
+            --catalog data/curation-v2/catalog_review.csv \
+            --ashka data/pilot-review-v1/ashka.csv \
+            --humberto data/pilot-review-v1/humberto.csv \
+            --out /tmp/crosstune-pilot-qa
+      - name: Run catalog QA tests
+        run: python -m unittest discover -s tests -v
