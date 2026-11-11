@@ -2,8 +2,11 @@ name: Catalog review QA
 on:
   pull_request:
     paths:
+      - '.github/workflows/catalog-review-qa.yml'
+      - 'prepare_data.py'
       - 'scripts/reconcile_pilot.py'
       - 'tests/test_reconcile_pilot.py'
+      - 'tests/test_prepare_data.py'
       - 'data/pilot-review-v1/**'
       - 'data/curation-v2/catalog_review.csv'
   workflow_dispatch:
