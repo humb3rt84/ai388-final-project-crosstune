@@ -341,3 +341,33 @@ Official references consulted for this implementation:
 - [Rate limiting and User-Agent requirements](https://musicbrainz.org/doc/MusicBrainz_API/Rate_Limiting)
 - [Core versus supplementary data](https://musicbrainz.org/doc/MusicBrainz_Database)
 - [Data licenses](https://musicbrainz.org/doc/About/Data_License)
+
+## Lexical retrieval baselines
+
+The exact and fuzzy matchers take a request string and catalog rows with
+`song_id`, `title`, and `primary_artist`. They return ranked song IDs.
+
+```python
+from scripts.retrieval_baselines import rank_exact, rank_fuzzy
+
+catalog = [
+    {"song_id": "demo-1", "title": "Volverás", "primary_artist": "Río Norte"},
+]
+
+rank_exact("Play Volverás by Río Norte", catalog)  # ["demo-1"]
+rank_fuzzy("Pon Volveras de Rio Norte", catalog)   # ["demo-1"]
+```
+
+Exact matching checks for the full title on word boundaries and preserves
+accents. Fuzzy matching folds accents and compares the title with spans of
+the same word count. Its default similarity threshold is 0.75. Both methods
+use the artist name to help rank candidates.
+
+Run the baseline tests from the repository root:
+
+```bash
+python -m unittest discover -s tests -p 'test_retrieval_baselines.py' -v
+```
+
+The tests use a fictional catalog. Benchmark scores require a separate
+evaluation against reviewed queries.
