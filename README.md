@@ -353,5 +353,9 @@ reviewer ID, and review notes.
 The shared Google Sheet remains the source of truth for review decisions.
 The original curated worksheet and pilot exports remain available for
 reproducibility. Pilot reconciliation still requires explicit version
-confirmation from both reviewers. This snapshot records one reviewer's
-decisions and does not establish benchmark readiness.
+confirmation from both reviewers.
+
+The corrected snapshot restores all ten pilot notes, including the three
+unresolved version warnings, and adds notes for the 25 new reviews.
+This snapshot records one reviewer's decisions and does not establish
+benchmark readiness.
