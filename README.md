@@ -363,6 +363,14 @@ accents. Fuzzy matching folds accents and compares the title with spans of
 the same word count. Its default similarity threshold is 0.75. Both methods
 use the artist name to help rank candidates.
 
+Fuzzy ranking favors the highest title similarity. For example,
+`Play Lz de Luna by Mar Azul` ranks `Luna` above `Luz de Luna` when both
+titles are credited to Mar Azul. The exact `Luna` window scores 1.0 and
+outranks the longer title with a typo.
+
+The default threshold of 0.75 is provisional. Choose thresholds and models
+using development data, then evaluate on the locked reviewed queries.
+
 Run the baseline tests from the repository root:
 
 ```bash

@@ -33,3 +33,13 @@ class RetrievalBaselineTests(unittest.TestCase):
         for query, expected in cases:
             with self.subTest(query=query):
                 self.assertEqual(rank_fuzzy(query, CATALOG)[:1], expected)
+
+    def test_fuzzy_short_exact_title_outranks_longer_title_with_typo(self):
+        catalog = [
+            {"song_id": "long", "title": "Luz de Luna", "primary_artist": "Mar Azul"},
+            {"song_id": "short", "title": "Luna", "primary_artist": "Mar Azul"},
+        ]
+        self.assertEqual(
+            rank_fuzzy("Play Lz de Luna by Mar Azul", catalog),
+            ["short", "long"],
+        )
