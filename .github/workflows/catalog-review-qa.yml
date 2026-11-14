@@ -5,6 +5,8 @@ on:
       - '.github/workflows/catalog-review-qa.yml'
       - 'prepare_data.py'
       - 'scripts/reconcile_pilot.py'
+      - 'scripts/retrieval_baselines.py'
+      - 'tests/test_retrieval_baselines.py'
       - 'tests/test_reconcile_pilot.py'
       - 'tests/test_prepare_data.py'
       - 'data/pilot-review-v1/**'
