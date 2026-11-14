@@ -9,6 +9,8 @@ on:
       - 'tests/test_prepare_data.py'
       - 'data/pilot-review-v1/**'
       - 'data/curation-v2/catalog_review.csv'
+      - 'data/curation-v2/catalog_review_*.csv'
+      - 'tests/test_catalog_review_snapshot.py'
   workflow_dispatch:
 jobs:
   review-gates:
