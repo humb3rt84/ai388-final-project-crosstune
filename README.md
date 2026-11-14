@@ -342,6 +342,24 @@ Official references consulted for this implementation:
 - [Core versus supplementary data](https://musicbrainz.org/doc/MusicBrainz_Database)
 - [Data licenses](https://musicbrainz.org/doc/About/Data_License)
 
+## Catalog review snapshot (2026-11-12)
+
+[Ashka's dated review export](data/curation-v2/catalog_review_ashka_2026-11-12.csv) records 36 review-row
+updates: 25 new reviews, 10 additional review updates, and the rejection of
+“Billie on GOLDWING” as commentary. The export retains all 800 song IDs and
+the original schema. Changes are limited to title language, review status,
+reviewer ID, and review notes.
+
+The shared Google Sheet remains the source of truth for review decisions.
+The original curated worksheet and pilot exports remain available for
+reproducibility. Pilot reconciliation still requires explicit version
+confirmation from both reviewers.
+
+The corrected snapshot restores all ten pilot notes, including the three
+unresolved version warnings, and adds notes for the 25 new reviews.
+This snapshot records one reviewer's decisions and does not establish
+benchmark readiness.
+
 ## Lexical retrieval baselines
 
 The exact and fuzzy matchers take a request string and catalog rows with
