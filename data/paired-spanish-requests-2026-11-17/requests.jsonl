@@ -1,0 +1,20 @@
+{"example_id":"harias_es_20261117_01_en","query_text":"Play A tu merced from Bad Bunny","accepted_song_ids":["CT-a39181a94e4753d8906b0fde"],"condition":"EN_cmd_ES_title"}
+{"example_id":"harias_es_20261117_01_es","query_text":"Reproduce A tu merced de Bad Bunny","accepted_song_ids":["CT-a39181a94e4753d8906b0fde"],"condition":"ES_cmd_ES_title"}
+{"example_id":"harias_es_20261117_02_en","query_text":"Let me listen to Ropa cara by Camilo","accepted_song_ids":["CT-3bd909eae738d3e83dfd2f53"],"condition":"EN_cmd_ES_title"}
+{"example_id":"harias_es_20261117_02_es","query_text":"Toca la cancion Ropa Cara de Camilo","accepted_song_ids":["CT-3bd909eae738d3e83dfd2f53"],"condition":"ES_cmd_ES_title"}
+{"example_id":"harias_es_20261117_03_en","query_text":"Play Como mirarte from Sebastian Yatra","accepted_song_ids":["CT-70c4040b20a2226158cb2317"],"condition":"EN_cmd_ES_title"}
+{"example_id":"harias_es_20261117_03_es","query_text":"Suena Como mirarte de Sebastian Yatra","accepted_song_ids":["CT-70c4040b20a2226158cb2317"],"condition":"ES_cmd_ES_title"}
+{"example_id":"harias_es_20261117_04_en","query_text":"Do you have the song Antes de Huir performed by Natalia Lafourcade","accepted_song_ids":["CT-dac5f54b5ddf32e06733977c"],"condition":"EN_cmd_ES_title"}
+{"example_id":"harias_es_20261117_04_es","query_text":"Tienes la cancion Antes de Huir cantada por Natalia Lafourcade","accepted_song_ids":["CT-dac5f54b5ddf32e06733977c"],"condition":"ES_cmd_ES_title"}
+{"example_id":"harias_es_20261117_05_en","query_text":"Aunque es de noche from Rosalia","accepted_song_ids":["CT-c00c448bbe1dfe539e13d179"],"condition":"EN_cmd_ES_title"}
+{"example_id":"harias_es_20261117_05_es","query_text":"Suena Aunque es de noche de Rosalia","accepted_song_ids":["CT-c00c448bbe1dfe539e13d179"],"condition":"ES_cmd_ES_title"}
+{"example_id":"harias_es_20261117_06_en","query_text":"Play Gotas de agua dulce performed by Juanes","accepted_song_ids":["CT-b6f58da6edbfe1347db87b3c"],"condition":"EN_cmd_ES_title"}
+{"example_id":"harias_es_20261117_06_es","query_text":"Reproduce Gotas de Agua Dulce de Juanes","accepted_song_ids":["CT-b6f58da6edbfe1347db87b3c"],"condition":"ES_cmd_ES_title"}
+{"example_id":"harias_es_20261117_07_en","query_text":"Play Dejalos que miren by Karol G","accepted_song_ids":["CT-f5d4ff77259fd7d4c8b63918"],"condition":"EN_cmd_ES_title"}
+{"example_id":"harias_es_20261117_07_es","query_text":"Toca Dejalos que miren de Karol G","accepted_song_ids":["CT-f5d4ff77259fd7d4c8b63918"],"condition":"ES_cmd_ES_title"}
+{"example_id":"harias_es_20261117_08_en","query_text":"Play Dime que no from Luis Fonsi","accepted_song_ids":["CT-069934210fd84bee6949e540"],"condition":"EN_cmd_ES_title"}
+{"example_id":"harias_es_20261117_08_es","query_text":"Dale a la rola Dime que no de Luis Fonsi","accepted_song_ids":["CT-069934210fd84bee6949e540"],"condition":"ES_cmd_ES_title"}
+{"example_id":"harias_es_20261117_09_en","query_text":"Play Shakira's Soltera","accepted_song_ids":["CT-e28e87c92d2108efea3f4e4a"],"condition":"EN_cmd_ES_title"}
+{"example_id":"harias_es_20261117_09_es","query_text":"Reproduce Soltera de Shakira","accepted_song_ids":["CT-e28e87c92d2108efea3f4e4a"],"condition":"ES_cmd_ES_title"}
+{"example_id":"harias_es_20261117_10_en","query_text":"Play Devuelveme el corazon from Sebastian Yatra ","accepted_song_ids":["CT-6062ad52a75f0c4c6c738e15"],"condition":"EN_cmd_ES_title"}
+{"example_id":"harias_es_20261117_10_es","query_text":"Toca Devuelveme el corazon de Sebastian Yatra","accepted_song_ids":["CT-6062ad52a75f0c4c6c738e15"],"condition":"ES_cmd_ES_title"}
