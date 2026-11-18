@@ -16,7 +16,7 @@ reviewer export, source manifest, or shared Google Sheet was overwritten.
 | HOY COBRE - Bad Bunny | `confirmed` | Explicit confirmation in guided source review; original accented title is preserved in the CSV. |
 | Grenade - Bruno Mars | `confirmed` | Explicit confirmation in guided source review. |
 | Vida de rico - Camilo | `confirmed` | Explicit confirmation; human-observed 3:05 and API duration 3:07.407 are both retained. |
-| La noche - Juanes | `confirmed` | The final free-text response identified the song, artist, album and 2:56 duration after clarification; interpreted as metadata confirmation, not an audio comparison. |
+| La noche - Juanes | `confirmed` | Explicit same-version decision recorded on November 15 after checking both linked entries; the earlier free-text answer (album and 2:56 duration) is retained. Not an audio comparison. |
 | Aunque Estes Con El - Luis Fonsi, album recording | `confirmed` | Explicit confirmation plus the user's title-spelling observation; original spelling and ID remain unchanged. |
 | Easy on Me - Adele | `pending` | Linked MusicBrainz record appears on a 2023 concert bootleg, while Apple lists the studio album 30. Need matching source evidence. |
 | Hometown Glory (High Contrast remix) - Adele | `pending` | Source durations 350253 ms versus 396920 ms; edition evidence remains unresolved. |
@@ -32,9 +32,11 @@ Fonsi entries. This table is explanatory, not an identity-normalization rule.
 - This is an **assistant-transcribed guided human review**, not an unaltered
   Google Sheet export or a blind annotation study. Notes distinguish human
   answers from automated source checks and preserve duration/title corrections.
-- Four confirmations were explicit selections or affirmative responses. The
-  fifth, La noche by Juanes, is a recorded interpretation of the final free-text
-  metadata answer; its exact context is retained in the row for review.
+- All five confirmations are explicit selections or affirmative responses. La
+  noche by Juanes was first recorded from a free-text metadata answer; after
+  Ashka's review, Humberto explicitly confirmed on November 15 that the two
+  linked entries identify the same version. The earlier answer is retained in
+  the row.
 - Pending values mean missing confirmation or unresolved evidence. They are
   **not five new human rejection votes**. The ten original `approved` votes
   remain unchanged.
