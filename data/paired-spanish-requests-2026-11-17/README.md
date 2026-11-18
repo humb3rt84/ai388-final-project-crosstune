@@ -12,6 +12,8 @@ per song. It is separate from the earlier work reviewing catalog metadata.
 - [requests.jsonl](requests.jsonl): **20 requests, one JSON object per line**.
 - [catalog_selection.csv](catalog_selection.csv): ten original song IDs, titles,
   artists, suggested song-family groups and source links.
+- [selection_review.csv](selection_review.csv): the ten matching rows from
+  Humberto's 2026-11-15 Spanish-title review, copied unchanged.
 - [authoring_provenance.json](authoring_provenance.json): original human
   submissions, the user-authored revision, and approved copyedit explanations.
 
@@ -30,21 +32,28 @@ condition, 10 songs and 9 artists.
 
 The songs were selected from Humberto's prior twenty-entry guided Spanish-title
 review. All selected rows had an explicit confirmation and no recorded
-`source_caution` in that review sheet. The full twenty-entry review is a separate
-artifact, not a prerequisite for opening this packet: [catalog_selection.csv](catalog_selection.csv)
+`source_caution` in that review sheet. [selection_review.csv](selection_review.csv)
+contains those ten rows unchanged, each with `title_language=es`,
+`review_status=approved` and `version_status=confirmed`. The other ten reviewed
+songs are not part of this packet. The shared `catalog_review.csv` was not
+updated here and still lists these songs as pending. [catalog_selection.csv](catalog_selection.csv)
 includes the ten selected IDs, canonical metadata and both source links, and
 the IDs belong to the existing [catalog](../collection-v1/catalog_candidates.csv).
-The original IDs and metadata were not rewritten. This selection criterion is
-not proof of infallible recording identity or population representativeness.
+No other catalog row has the same title as a selected song, ignoring case and
+accents. The original IDs and metadata were not rewritten. This selection
+criterion is not proof of infallible recording identity or population
+representativeness.
 
 Humberto wrote the requests in two guided forms. The assistant supplied song
 names and formatting instructions, not a batch of generated utterances to be
 misrepresented as human-authored. The user then explicitly approved limited
 edits: two English artist connectors, Natalia Lafourcade's surname, the swapped
-English/Spanish Soltera fields, and `del` to `el` in the Spanish Devuelveme title.
-The user also rewrote one Spanish request to match an English availability
-question. Six final records differ from their first field submission; all
-originals and the intermediate replies are preserved in the provenance file.
+English/Spanish Soltera fields, `del` to `el` in the Spanish Devuelveme title,
+and, on 2026-11-18, adding `Play` to the English Rosalia request because it had
+no English command verb. The user also rewrote one Spanish request to match an
+English availability question. Seven final records differ from their first field
+submission; all originals and the intermediate replies are preserved in the
+provenance file.
 
 This is **human-authored with assistant guidance and approved copyediting**,
 not blind or unaided annotation. Some casing and omitted diacritics are retained
@@ -83,7 +92,8 @@ queries, singleton string-ID arrays, 10 entries per condition, and exactly one
 English/Spanish pair sharing one accepted ID for each song. A separate
 case/diacritic-insensitive text-presence check found the intended title and artist
 in all twenty requests; it did not alter the stored text or replace semantic
-review.
+review. On 2026-11-18 these checks were repeated with the Rosalia edit, together
+with a check that every accepted ID matches a row in `selection_review.csv`.
 
 No ranking scores have been generated. No popularity/familiarity values were
 invented. The command-line evaluator and repository test suite have not been

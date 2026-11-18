@@ -6,7 +6,7 @@
 {"example_id":"harias_es_20261117_03_es","query_text":"Suena Como mirarte de Sebastian Yatra","accepted_song_ids":["CT-70c4040b20a2226158cb2317"],"condition":"ES_cmd_ES_title"}
 {"example_id":"harias_es_20261117_04_en","query_text":"Do you have the song Antes de Huir performed by Natalia Lafourcade","accepted_song_ids":["CT-dac5f54b5ddf32e06733977c"],"condition":"EN_cmd_ES_title"}
 {"example_id":"harias_es_20261117_04_es","query_text":"Tienes la cancion Antes de Huir cantada por Natalia Lafourcade","accepted_song_ids":["CT-dac5f54b5ddf32e06733977c"],"condition":"ES_cmd_ES_title"}
-{"example_id":"harias_es_20261117_05_en","query_text":"Aunque es de noche from Rosalia","accepted_song_ids":["CT-c00c448bbe1dfe539e13d179"],"condition":"EN_cmd_ES_title"}
+{"example_id":"harias_es_20261117_05_en","query_text":"Play Aunque es de noche from Rosalia","accepted_song_ids":["CT-c00c448bbe1dfe539e13d179"],"condition":"EN_cmd_ES_title"}
 {"example_id":"harias_es_20261117_05_es","query_text":"Suena Aunque es de noche de Rosalia","accepted_song_ids":["CT-c00c448bbe1dfe539e13d179"],"condition":"ES_cmd_ES_title"}
 {"example_id":"harias_es_20261117_06_en","query_text":"Play Gotas de agua dulce performed by Juanes","accepted_song_ids":["CT-b6f58da6edbfe1347db87b3c"],"condition":"EN_cmd_ES_title"}
 {"example_id":"harias_es_20261117_06_es","query_text":"Reproduce Gotas de Agua Dulce de Juanes","accepted_song_ids":["CT-b6f58da6edbfe1347db87b3c"],"condition":"ES_cmd_ES_title"}
