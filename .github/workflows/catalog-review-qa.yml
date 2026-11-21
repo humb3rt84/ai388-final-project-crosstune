@@ -10,6 +10,8 @@ on:
       - 'tests/test_reconcile_pilot.py'
       - 'tests/test_prepare_data.py'
       - 'data/pilot-review-v1/**'
+      - 'data/pilot-review-followup-2026-11-14/**'
+      - 'tests/test_pilot_review_followup.py'
       - 'data/curation-v2/catalog_review.csv'
       - 'data/curation-v2/catalog_review_*.csv'
       - 'tests/test_catalog_review_snapshot.py'
