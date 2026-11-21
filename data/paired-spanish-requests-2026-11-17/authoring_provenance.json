@@ -1,0 +1,33 @@
+{
+  "authoring_session_date_local": "2026-11-17",
+  "author_id": "harias",
+  "authoring_method": "human-authored requests with assistant guidance, formatting, and explicitly user-approved copyedits",
+  "cross_review_status": "pending",
+  "scoring_status": "not_run",
+  "intended_role": "paired evaluation pilot; final holdout status is not established",
+  "copyedits_explicitly_approved": true,
+  "records_changed_from_first_submission": 7,
+  "original_field_semantics": "original_query_text is the first text entered in that example's language slot. For Soltera, the English and Spanish slot contents were swapped verbatim with user approval.",
+  "records": [
+    {"example_id":"harias_es_20261117_01_en","original_query_text":"Play A tu merced from Bad Bunny","submitted_revision_text":null,"authoring_note":"User-authored in guided form; no assistant-generated request text."},
+    {"example_id":"harias_es_20261117_01_es","original_query_text":"Reproduce A tu merced de Bad Bunny","submitted_revision_text":null,"authoring_note":"User-authored in guided form; no assistant-generated request text."},
+    {"example_id":"harias_es_20261117_02_en","original_query_text":"Let me listen to Ropa cara de Camilo","submitted_revision_text":"si, esto esta corrrecto","authoring_note":"Human-authored original; assistant proposed de-to-by connector correction and the user explicitly approved it."},
+    {"example_id":"harias_es_20261117_02_es","original_query_text":"Toca la cancion Ropa Cara de Camilo","submitted_revision_text":null,"authoring_note":"User-authored in guided form; no assistant-generated request text."},
+    {"example_id":"harias_es_20261117_03_en","original_query_text":"Play Como mirarte from Sebastian Yatra","submitted_revision_text":null,"authoring_note":"User-authored in guided form; no assistant-generated request text."},
+    {"example_id":"harias_es_20261117_03_es","original_query_text":"Suena Como mirarte de Sebastian Yatra","submitted_revision_text":null,"authoring_note":"User-authored in guided form; no assistant-generated request text."},
+    {"example_id":"harias_es_20261117_04_en","original_query_text":"Do you have the song Antes de Huir performed by Natalia Lafourcade","submitted_revision_text":null,"authoring_note":"User-authored in guided form; no assistant-generated request text."},
+    {"example_id":"harias_es_20261117_04_es","original_query_text":"Dale play a Antes de Huir de Natalia Lafourcade","submitted_revision_text":"Tienes la cancion Antes de Huir cantada por Natalia Lafaourcade","authoring_note":"User rewrote the Spanish request to match the English availability question. Assistant corrected Lafaourcade to Lafourcade with explicit user approval; both earlier texts are retained."},
+    {"example_id":"harias_es_20261117_05_en","original_query_text":"Aunque es de noche from Rosalia","submitted_revision_text":null,"authoring_note":"Human-authored original had no English command verb. On 2026-11-18, after a validation pass, the assistant proposed adding Play and the user explicitly approved it."},
+    {"example_id":"harias_es_20261117_05_es","original_query_text":"Suena Aunque es de noche de Rosalia","submitted_revision_text":null,"authoring_note":"User-authored in guided form; no assistant-generated request text."},
+    {"example_id":"harias_es_20261117_06_en","original_query_text":"Play Gotas de agua dulce performed by Juanes","submitted_revision_text":null,"authoring_note":"User-authored in guided form; no assistant-generated request text."},
+    {"example_id":"harias_es_20261117_06_es","original_query_text":"Reproduce Gotas de Agua Dulce de Juanes","submitted_revision_text":null,"authoring_note":"User-authored in guided form; no assistant-generated request text."},
+    {"example_id":"harias_es_20261117_07_en","original_query_text":"Play Dejalos que miren de Karol G","submitted_revision_text":null,"authoring_note":"Human-authored original; assistant proposed de-to-by connector correction and the user explicitly approved it."},
+    {"example_id":"harias_es_20261117_07_es","original_query_text":"Toca Dejalos que miren de Karol G","submitted_revision_text":null,"authoring_note":"User-authored in guided form; no assistant-generated request text."},
+    {"example_id":"harias_es_20261117_08_en","original_query_text":"Play Dime que no from Luis Fonsi","submitted_revision_text":null,"authoring_note":"User-authored in guided form; no assistant-generated request text."},
+    {"example_id":"harias_es_20261117_08_es","original_query_text":"Dale a la rola Dime que no de Luis Fonsi","submitted_revision_text":null,"authoring_note":"User-authored in guided form; no assistant-generated request text."},
+    {"example_id":"harias_es_20261117_09_en","original_query_text":"Reproduce Soltera de Shakira","submitted_revision_text":null,"authoring_note":"User entered the English sentence in the Spanish field. Reassigned verbatim to the English condition with explicit user approval; no sentence was generated."},
+    {"example_id":"harias_es_20261117_09_es","original_query_text":"Play Shakira's Soltera","submitted_revision_text":null,"authoring_note":"User entered the Spanish sentence in the English field. Reassigned verbatim to the Spanish condition with explicit user approval; no sentence was generated."},
+    {"example_id":"harias_es_20261117_10_en","original_query_text":"Play Devuelveme el corazon from Sebastian Yatra ","submitted_revision_text":null,"authoring_note":"User-authored in guided form; no assistant-generated request text."},
+    {"example_id":"harias_es_20261117_10_es","original_query_text":"Toca Devuelveme del corazon de Sebastian Yatra","submitted_revision_text":null,"authoring_note":"Human-authored original; assistant corrected del to el in the requested title with explicit user approval. Diacritic omissions remain unchanged."}
+  ]
+}
