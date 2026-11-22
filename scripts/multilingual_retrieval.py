@@ -217,6 +217,7 @@ def main(argv=None):
         rankings = encode_rankings(encoder, catalog, prompts, config)
         producer_config = {
             **config,
+            "producer_sha256": data.digest(Path(__file__).read_bytes()),
             "backend": "torch",
             "execution_device": args.device,
             "libraries": {

@@ -8,6 +8,7 @@ on:
       - 'scripts/retrieval_baselines.py'
       - 'tests/test_multilingual_retrieval.py'
       - 'scripts/multilingual_retrieval.py'
+      - 'docs/multilingual-retrieval.md'
       - 'configs/multilingual_minilm.json'
       - 'tests/test_retrieval_baselines.py'
       - 'tests/test_reconcile_pilot.py'
