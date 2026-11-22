@@ -3,20 +3,36 @@ on:
   pull_request:
     paths:
       - '.github/workflows/catalog-review-qa.yml'
+      - 'scripts/audit_pilot_inputs.py'
+      - 'tests/test_pilot_input_audit.py'
+      - 'scripts/figure_pilot_coverage.py'
+      - 'tests/test_pilot_figure.py'
       - 'prepare_data.py'
+      - 'scripts/adaptation_freeze.py'
+      - 'scripts/few_shot_adaptation.py'
+      - 'tests/test_few_shot_adaptation.py'
       - 'scripts/reconcile_pilot.py'
       - 'scripts/retrieval_baselines.py'
       - 'tests/test_evaluate_retrieval.py'
-      - 'scripts/evaluate_retrieval.py'
+      - 'scripts/analyze_frozen_retrieval.py'
+      - 'tests/test_analyze_frozen_retrieval.py'
+      - 'docs/retrieval-evaluation.md'
+      - 'scripts/evaluate_retrieval.py'  # Exercise the writer round trip when both tools are present.
       - 'tests/test_retrieval_baselines.py'
       - 'tests/test_reconcile_pilot.py'
       - 'tests/test_prepare_data.py'
+      - 'scripts/listenbrainz_client.py'
+      - 'scripts/listenbrainz_popularity.py'
+      - 'tests/test_listenbrainz_popularity.py'
+      - 'data/listenbrainz-popularity-v1/**'
       - 'data/pilot-review-v1/**'
       - 'data/pilot-review-followup-2026-11-14/**'
       - 'tests/test_pilot_review_followup.py'
       - 'data/curation-v2/catalog_review.csv'
       - 'data/curation-v2/catalog_review_*.csv'
       - 'tests/test_catalog_review_snapshot.py'
+      - 'data/english-title-requests-2026-11-22/**'
+      - 'tests/test_english_title_requests.py'
       - 'data/pilot-review-followup-2026-11-18/**'
       - 'tests/test_ashka_review_followup.py'
   workflow_dispatch:
@@ -37,3 +53,5 @@ jobs:
             --out /tmp/crosstune-pilot-qa
       - name: Run catalog QA tests
         run: python -m unittest discover -s tests -v
+      - name: Verify frozen popularity join (offline)
+        run: python scripts/listenbrainz_popularity.py verify
