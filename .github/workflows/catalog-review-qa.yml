@@ -15,6 +15,8 @@ on:
       - 'data/curation-v2/catalog_review.csv'
       - 'data/curation-v2/catalog_review_*.csv'
       - 'tests/test_catalog_review_snapshot.py'
+      - 'data/pilot-review-followup-2026-11-18/**'
+      - 'tests/test_ashka_review_followup.py'
   workflow_dispatch:
 jobs:
   review-gates:
