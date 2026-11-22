@@ -407,3 +407,23 @@ python -m unittest discover -s tests -p 'test_retrieval_baselines.py' -v
 
 The tests use a fictional catalog. Benchmark scores require a separate
 evaluation against reviewed queries.
+
+## Ashka review follow-up (2026-11-18)
+
+The [dated catalog snapshot](data/curation-v2/catalog_review_ashka_2026-11-18.csv)
+preserves all 800 unique song IDs and the existing catalog schema.
+Relative to Ashka's November 12 snapshot, four review statuses and five
+review notes changed. Counts are 31 approved, one rejected, and 768 pending.
+All ten original pilot notes remain preserved verbatim.
+
+The [dated pilot follow-up](data/pilot-review-followup-2026-11-18/ashka.csv)
+records Ashka's ten pilot rows with explicit version decisions for five:
+one confirmed, three incompatible, and one pending. The remaining five
+version statuses are blank and remain unconfirmed. The single version of
+Hometown Glory is confirmed; the High Contrast remix remains unresolved.
+The incompatible source pairings concern intro (end of the world),
+the bachata entry for Aunque estés con él, and Easy on Me.
+
+These are one reviewer's decisions. No new two-reviewer reconciliation
+result or benchmark-readiness claim is established by these snapshots.
+Historical exports remain unchanged.

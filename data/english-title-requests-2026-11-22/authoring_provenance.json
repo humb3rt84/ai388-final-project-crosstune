@@ -12,5 +12,8 @@
     }
   ],
   "author_id": "ashka",
-  "cross_review_status": "pending"
+  "cross_review_status": "approved",
+  "reviewer_id": "humberto",
+  "reviewed_commit": "56f3d58",
+  "review_url": "https://github.com/humb3rt84/ai388-final-project-crosstune/pull/7"
 }

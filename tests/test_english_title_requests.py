@@ -20,10 +20,15 @@ class EnglishTitleRequestTests(unittest.TestCase):
         ]
         selection = read_csv(BATCH / "catalog_selection.csv")
         selected = {row["example_id"]: row for row in selection}
-        catalog = {
-            row["song_id"]: row
-            for row in read_csv(ROOT / "data/collection-v1/catalog_candidates.csv")
-        }
+        provenance = json.loads(
+            (BATCH / "authoring_provenance.json").read_text(encoding="utf-8")
+        )
+        catalog_path = ROOT / provenance["catalog_path"]
+        self.assertTrue(catalog_path.is_file(), str(catalog_path))
+        catalog_rows = read_csv(catalog_path)
+        catalog = {row["song_id"]: row for row in catalog_rows}
+        self.assertEqual(len(catalog_rows), 800)
+        self.assertEqual(len(catalog), 800)
 
         self.assertEqual(len(requests), 10)
         self.assertEqual(len(selection), 10)
@@ -39,5 +44,14 @@ class EnglishTitleRequestTests(unittest.TestCase):
                 self.assertEqual(q["condition"], "EN_cmd_EN_title")
                 self.assertEqual(q["accepted_song_ids"], [song["song_id"]])
                 self.assertIn(song["song_id"], catalog)
-                for field in ("title", "primary_artist"):
-                    self.assertEqual(song[field], catalog[song["song_id"]][field])
+                catalog_song = catalog[song["song_id"]]
+                for field in (
+                    "title",
+                    "primary_artist",
+                    "split_group_id",
+                    "metadata_source_url",
+                    "apple_track_url",
+                ):
+                    self.assertEqual(song[field], catalog_song[field])
+                self.assertEqual(catalog_song["review_status"], "approved")
+                self.assertEqual(catalog_song["title_language"], "en")

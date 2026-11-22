@@ -17,6 +17,8 @@ on:
       - 'tests/test_catalog_review_snapshot.py'
       - 'data/english-title-requests-2026-11-22/**'
       - 'tests/test_english_title_requests.py'
+      - 'data/pilot-review-followup-2026-11-18/**'
+      - 'tests/test_ashka_review_followup.py'
   workflow_dispatch:
 jobs:
   review-gates:
