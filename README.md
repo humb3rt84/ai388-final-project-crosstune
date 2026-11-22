@@ -372,6 +372,9 @@ is not yet research-ready.
 
 ## Lexical retrieval baselines
 
+See [Comparing frozen retrieval runs](docs/retrieval-evaluation.md) for the
+evaluation CLI, family-split checks, matched predictions and report outputs.
+
 The exact and fuzzy matchers take a request string and catalog rows with
 `song_id`, `title`, and `primary_artist`. They return ranked song IDs.
 
