@@ -6,6 +6,10 @@ on:
       - 'prepare_data.py'
       - 'scripts/reconcile_pilot.py'
       - 'scripts/retrieval_baselines.py'
+      - 'scripts/analyze_frozen_retrieval.py'
+      - 'tests/test_analyze_frozen_retrieval.py'
+      - 'docs/retrieval-evaluation.md'
+      - 'scripts/evaluate_retrieval.py'  # Exercise the writer round trip when both tools are present.
       - 'tests/test_retrieval_baselines.py'
       - 'tests/test_reconcile_pilot.py'
       - 'tests/test_prepare_data.py'
