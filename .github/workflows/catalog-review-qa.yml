@@ -21,6 +21,10 @@ on:
       - 'tests/test_retrieval_baselines.py'
       - 'tests/test_reconcile_pilot.py'
       - 'tests/test_prepare_data.py'
+      - 'scripts/listenbrainz_client.py'
+      - 'scripts/listenbrainz_popularity.py'
+      - 'tests/test_listenbrainz_popularity.py'
+      - 'data/listenbrainz-popularity-v1/**'
       - 'data/pilot-review-v1/**'
       - 'data/pilot-review-followup-2026-11-14/**'
       - 'tests/test_pilot_review_followup.py'
@@ -51,3 +55,5 @@ jobs:
         run: python -m pip install "numpy>=2.1,<3"
       - name: Run catalog QA tests
         run: python -m unittest discover -s tests -v
+      - name: Verify frozen popularity join (offline)
+        run: python scripts/listenbrainz_popularity.py verify
