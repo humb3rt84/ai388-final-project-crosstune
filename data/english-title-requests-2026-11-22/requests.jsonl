@@ -1,0 +1,10 @@
+{"example_id": "ashka_en_20261122_01", "query_text": "Can you play I Miss You by Adele?", "accepted_song_ids": ["CT-2d3b16654db9d4d1ed2b428b"], "condition": "EN_cmd_EN_title"}
+{"example_id": "ashka_en_20261122_02", "query_text": "Can you play melt my heart to stone by adele?", "accepted_song_ids": ["CT-1e4848fca0af18807bbacde5"], "condition": "EN_cmd_EN_title"}
+{"example_id": "ashka_en_20261122_03", "query_text": "can you play water under the bridge by adele?", "accepted_song_ids": ["CT-37578293bea380363f3cca92"], "condition": "EN_cmd_EN_title"}
+{"example_id": "ashka_en_20261122_04", "query_text": "can you play into you by ariana grande?", "accepted_song_ids": ["CT-8985322a465b0495932dbc29"], "condition": "EN_cmd_EN_title"}
+{"example_id": "ashka_en_20261122_05", "query_text": "can you play tattooed heart by ariana grande?", "accepted_song_ids": ["CT-9eabfd6227ddb14456232925"], "condition": "EN_cmd_EN_title"}
+{"example_id": "ashka_en_20261122_06", "query_text": "can you play ghostin by ariana grande?", "accepted_song_ids": ["CT-6448508537f6ca089e5ad26a"], "condition": "EN_cmd_EN_title"}
+{"example_id": "ashka_en_20261122_07", "query_text": "can you play halley's comet by billie eilish?", "accepted_song_ids": ["CT-181a609f966788b892a6b4fe"], "condition": "EN_cmd_EN_title"}
+{"example_id": "ashka_en_20261122_08", "query_text": "can you play the 30th by billie eilish?", "accepted_song_ids": ["CT-c1e69cc146239d022b18941a"], "condition": "EN_cmd_EN_title"}
+{"example_id": "ashka_en_20261122_09", "query_text": "can you play gorilla by bruno mars?", "accepted_song_ids": ["CT-9badca3ab213511f70363752"], "condition": "EN_cmd_EN_title"}
+{"example_id": "ashka_en_20261122_10", "query_text": "can you play grenade by bruno mars?", "accepted_song_ids": ["CT-dc09fa4a4d9192717f1767e7"], "condition": "EN_cmd_EN_title"}
