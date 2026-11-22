@@ -62,11 +62,17 @@ internal IDs. This is not proof that other aliases or mistaken groups are absent
   places each submitted prompt beside its recording links and possible siblings.
   Write decisions in a new dated copy; all human decision columns in the
   generated file are deliberately empty. Never import suggestions as accepted IDs.
-- Read [the PR #7 review](https://github.com/humb3rt84/ai388-final-project-crosstune/pull/7#pullrequestreview-6014176786).
-  For generic *Into You*, *Gorilla* and *Grenade*, inspect the 2, 2 and 3 other
-  candidate variants. In particular, *Grenade (Michael Meds mix)* also has an
-  approved vote in Ashka's export. Decide whether the words imply original-only
-  or permit particular other IDs. Automatic family matching is **not** relevance.
+- The [initial PR #7 technical review](https://github.com/humb3rt84/ai388-final-project-crosstune/pull/7#pullrequestreview-6014176786)
+  identified 2, 2 and 3 alternative variants for *Into You*, *Gorilla* and
+  *Grenade*, including the approved *Grenade (Michael Meds mix)* entry.
+  The subsequent [human cross-review at `56f3d58`](https://github.com/humb3rt84/ai388-final-project-crosstune/pull/7#pullrequestreview-6014386953)
+  retained only `CT-8985322a465b0495932dbc29`, `CT-9badca3ab213511f70363752`
+  and `CT-dc09fa4a4d9192717f1767e7`, respectively. Other versions were not
+  accepted for those specific prompts; their eligibility for other requests
+  is unchanged. The pinned audit, original ambiguity queue and blank form
+  remain unchanged as historical evidence. Automatic family matching is
+  **not** relevance, and this review does not assign split roles or authorize
+  final-benchmark scoring.
 - The two dated pilot-version exports reconcile to **0 provisional passes,
   10 holds and 790 outside**. `confirmed` from one reviewer is not a second vote.
 - Keep both queries for every Spanish title on the same side of every split.
