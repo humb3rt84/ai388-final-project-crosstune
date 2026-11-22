@@ -1,0 +1,376 @@
+{
+  "artists_with_both_low_and_high_in_pool": 16,
+  "batch_size": 100,
+  "batches": [
+    {
+      "http_status": 200,
+      "request_sha256": "c1ac6604b047f2245ef6a0d9e1016d5804e714fb7498a31dd7fc47f6b11ad99b",
+      "requested": 100,
+      "response_sha256": "6f8e4c8d18086f38f6d106b7f67f9d71853551493cd31edc32c1ed5b6fd1461a",
+      "retrieved_at_utc": "2026-11-22T20:00:53+00:00",
+      "returned": 100
+    },
+    {
+      "http_status": 200,
+      "request_sha256": "63caf62ba9e31c78a3f24ec365511aacbe6acd03776ab943d90347304d929ed3",
+      "requested": 100,
+      "response_sha256": "f229845fb300e9a23dc72398df21861c94091e35f17fda460c75d5918a2392fe",
+      "retrieved_at_utc": "2026-11-22T20:00:54+00:00",
+      "returned": 100
+    },
+    {
+      "http_status": 200,
+      "request_sha256": "e462a74a5dc1ab886863efc14264f3ec3d244bd419047e7e2daf46a821df312c",
+      "requested": 100,
+      "response_sha256": "34fd33c091b99376a37fce3ae362e5156e0e581e9bd21cf671071849cfe45f26",
+      "retrieved_at_utc": "2026-11-22T20:00:55+00:00",
+      "returned": 100
+    },
+    {
+      "http_status": 200,
+      "request_sha256": "3e27b1dd7a67af84a9e5beb83032b45615a7db3f199916b7838c938e84af1215",
+      "requested": 100,
+      "response_sha256": "fa64846a71735bedb8cbcd281d098b561d626d737b7a07eca4c13857df28eedf",
+      "retrieved_at_utc": "2026-11-22T20:00:56+00:00",
+      "returned": 100
+    },
+    {
+      "http_status": 200,
+      "request_sha256": "ae3ecc5455d1dc41ccd7cc76bae3b5ccef28789060c31d27472c8ccf6fa34c25",
+      "requested": 100,
+      "response_sha256": "6f4f55fefe7015ff42520c1e7f6699894488821b08f936e8dc72d62750354afd",
+      "retrieved_at_utc": "2026-11-22T20:00:57+00:00",
+      "returned": 100
+    },
+    {
+      "http_status": 200,
+      "request_sha256": "888c670536a93af822ffe1564fdfbfe5c8c410768e248bb7656e614622065609",
+      "requested": 100,
+      "response_sha256": "38b20018263a12a6fb1c73a927ac470fd4e5621179d2ad0d1dec8c7c898544c7",
+      "retrieved_at_utc": "2026-11-22T20:00:58+00:00",
+      "returned": 100
+    },
+    {
+      "http_status": 200,
+      "request_sha256": "0fec758f2e9a11b9fb57c6a332b10a1fcd6fe6419273ce5c92ce7f8673c805e2",
+      "requested": 100,
+      "response_sha256": "3a5d738c5954d0693725e98dd4cabd3c3dbe77ba5f5f2bf52b6a3c1d42a73d79",
+      "retrieved_at_utc": "2026-11-22T20:00:59+00:00",
+      "returned": 100
+    },
+    {
+      "http_status": 200,
+      "request_sha256": "fe31474efb3845003a246afee312fe837053257b1aaa782081afab5dbba65ca0",
+      "requested": 100,
+      "response_sha256": "028b5b17577ac8472ac8e915d805afa70af95da935faadd2ffcecd7ad4476f3a",
+      "retrieved_at_utc": "2026-11-22T20:01:00+00:00",
+      "returned": 100
+    }
+  ],
+  "by_primary_artist": {
+    "Adele": {
+      "catalog_rows": 40,
+      "catalog_with_listener_count": 25,
+      "pool_groups": {
+        "high": 6,
+        "low": 0,
+        "missing": 2,
+        "unclassified": 0
+      },
+      "pool_rows": 8,
+      "pool_with_listener_count": 6
+    },
+    "Ariana Grande": {
+      "catalog_rows": 40,
+      "catalog_with_listener_count": 18,
+      "pool_groups": {
+        "high": 2,
+        "low": 2,
+        "missing": 5,
+        "unclassified": 0
+      },
+      "pool_rows": 9,
+      "pool_with_listener_count": 4
+    },
+    "Bad Bunny": {
+      "catalog_rows": 40,
+      "catalog_with_listener_count": 26,
+      "pool_groups": {
+        "high": 8,
+        "low": 2,
+        "missing": 1,
+        "unclassified": 0
+      },
+      "pool_rows": 11,
+      "pool_with_listener_count": 10
+    },
+    "Billie Eilish": {
+      "catalog_rows": 40,
+      "catalog_with_listener_count": 26,
+      "pool_groups": {
+        "high": 5,
+        "low": 1,
+        "missing": 3,
+        "unclassified": 0
+      },
+      "pool_rows": 9,
+      "pool_with_listener_count": 6
+    },
+    "Bruno Mars": {
+      "catalog_rows": 40,
+      "catalog_with_listener_count": 18,
+      "pool_groups": {
+        "high": 5,
+        "low": 3,
+        "missing": 5,
+        "unclassified": 0
+      },
+      "pool_rows": 13,
+      "pool_with_listener_count": 8
+    },
+    "Camilo": {
+      "catalog_rows": 40,
+      "catalog_with_listener_count": 35,
+      "pool_groups": {
+        "high": 5,
+        "low": 16,
+        "missing": 4,
+        "unclassified": 0
+      },
+      "pool_rows": 25,
+      "pool_with_listener_count": 21
+    },
+    "Carlos Vives": {
+      "catalog_rows": 40,
+      "catalog_with_listener_count": 28,
+      "pool_groups": {
+        "high": 8,
+        "low": 11,
+        "missing": 2,
+        "unclassified": 0
+      },
+      "pool_rows": 21,
+      "pool_with_listener_count": 19
+    },
+    "Coldplay": {
+      "catalog_rows": 40,
+      "catalog_with_listener_count": 21,
+      "pool_groups": {
+        "high": 3,
+        "low": 0,
+        "missing": 6,
+        "unclassified": 0
+      },
+      "pool_rows": 9,
+      "pool_with_listener_count": 3
+    },
+    "Dua Lipa": {
+      "catalog_rows": 40,
+      "catalog_with_listener_count": 28,
+      "pool_groups": {
+        "high": 6,
+        "low": 8,
+        "missing": 3,
+        "unclassified": 0
+      },
+      "pool_rows": 17,
+      "pool_with_listener_count": 14
+    },
+    "Ed Sheeran": {
+      "catalog_rows": 40,
+      "catalog_with_listener_count": 27,
+      "pool_groups": {
+        "high": 2,
+        "low": 11,
+        "missing": 9,
+        "unclassified": 0
+      },
+      "pool_rows": 22,
+      "pool_with_listener_count": 13
+    },
+    "Imagine Dragons": {
+      "catalog_rows": 40,
+      "catalog_with_listener_count": 26,
+      "pool_groups": {
+        "high": 10,
+        "low": 3,
+        "missing": 4,
+        "unclassified": 0
+      },
+      "pool_rows": 17,
+      "pool_with_listener_count": 13
+    },
+    "Juanes": {
+      "catalog_rows": 40,
+      "catalog_with_listener_count": 31,
+      "pool_groups": {
+        "high": 9,
+        "low": 14,
+        "missing": 3,
+        "unclassified": 0
+      },
+      "pool_rows": 26,
+      "pool_with_listener_count": 23
+    },
+    "KAROL G": {
+      "catalog_rows": 40,
+      "catalog_with_listener_count": 32,
+      "pool_groups": {
+        "high": 11,
+        "low": 13,
+        "missing": 5,
+        "unclassified": 0
+      },
+      "pool_rows": 29,
+      "pool_with_listener_count": 24
+    },
+    "Luis Fonsi": {
+      "catalog_rows": 40,
+      "catalog_with_listener_count": 32,
+      "pool_groups": {
+        "high": 9,
+        "low": 14,
+        "missing": 4,
+        "unclassified": 0
+      },
+      "pool_rows": 27,
+      "pool_with_listener_count": 23
+    },
+    "Natalia Lafourcade": {
+      "catalog_rows": 40,
+      "catalog_with_listener_count": 31,
+      "pool_groups": {
+        "high": 8,
+        "low": 10,
+        "missing": 3,
+        "unclassified": 0
+      },
+      "pool_rows": 21,
+      "pool_with_listener_count": 18
+    },
+    "ROSALÍA": {
+      "catalog_rows": 40,
+      "catalog_with_listener_count": 35,
+      "pool_groups": {
+        "high": 18,
+        "low": 1,
+        "missing": 0,
+        "unclassified": 0
+      },
+      "pool_rows": 19,
+      "pool_with_listener_count": 19
+    },
+    "Sebastián Yatra": {
+      "catalog_rows": 40,
+      "catalog_with_listener_count": 37,
+      "pool_groups": {
+        "high": 2,
+        "low": 18,
+        "missing": 1,
+        "unclassified": 0
+      },
+      "pool_rows": 21,
+      "pool_with_listener_count": 20
+    },
+    "Shakira": {
+      "catalog_rows": 40,
+      "catalog_with_listener_count": 27,
+      "pool_groups": {
+        "high": 6,
+        "low": 0,
+        "missing": 3,
+        "unclassified": 0
+      },
+      "pool_rows": 9,
+      "pool_with_listener_count": 6
+    },
+    "Taylor Swift": {
+      "catalog_rows": 40,
+      "catalog_with_listener_count": 29,
+      "pool_groups": {
+        "high": 4,
+        "low": 2,
+        "missing": 4,
+        "unclassified": 0
+      },
+      "pool_rows": 10,
+      "pool_with_listener_count": 6
+    },
+    "The Weeknd": {
+      "catalog_rows": 40,
+      "catalog_with_listener_count": 16,
+      "pool_groups": {
+        "high": 2,
+        "low": 0,
+        "missing": 3,
+        "unclassified": 0
+      },
+      "pool_rows": 5,
+      "pool_with_listener_count": 2
+    }
+  },
+  "catalog": {
+    "grouping_reasons": {
+      "above_median": 129,
+      "below_median": 129,
+      "no_listener_count": 252,
+      "outside_pool": 290
+    },
+    "groups": {
+      "high": 129,
+      "low": 129,
+      "missing": 252,
+      "unclassified": 290
+    },
+    "listen_count_missing": 252,
+    "listener_count_missing": 252,
+    "listener_count_present": 548,
+    "returned_zero_listeners": 0,
+    "returned_zero_listens": 0,
+    "rows": 800,
+    "source_status": {
+      "returned_counts": 548,
+      "returned_null": 252
+    }
+  },
+  "catalog_commit": "2c692aeaafaf9f984fab64aa0456d9338eb57fc9",
+  "grouping_pool": "data/curation-v2/research_candidates.csv",
+  "inputs_sha256": {
+    "data/collection-v1/catalog_candidates.csv": "1fcf93d44410de7647b50cb14afdc37063da1be33910e1b48106a6548c22a168",
+    "data/curation-v2/research_candidates.csv": "f84636147aff9b3de85976d4ca7f3ec8a3cea744f3b5372cd8b4bf13705075e9"
+  },
+  "method_id": "listenbrainz-anchor-eligible-median-v1",
+  "pool": {
+    "grouping_reasons": {
+      "above_median": 129,
+      "below_median": 129,
+      "no_listener_count": 70
+    },
+    "groups": {
+      "high": 129,
+      "low": 129,
+      "missing": 70,
+      "unclassified": 0
+    },
+    "listen_count_missing": 70,
+    "listener_count_missing": 70,
+    "listener_count_present": 258,
+    "returned_zero_listeners": 0,
+    "returned_zero_listens": 0,
+    "rows": 328,
+    "source_status": {
+      "returned_counts": 258,
+      "returned_null": 70
+    }
+  },
+  "pool_distinct_listener_counts": 210,
+  "pool_listener_median": 198.0,
+  "pool_rows_sharing_a_listener_count": 82,
+  "pool_rows_tied_at_median": 0,
+  "popularity_csv_sha256": "1b1e6c1c6a39abc01405f067897305b195ff868b7a12ad46350c072a521f0248",
+  "primary_metric": "total_user_count",
+  "recording_selection": "metadata_source_url, checked against recording_candidates_json",
+  "source_url": "https://api.listenbrainz.org/1/popularity/recording",
+  "threshold_rule": "strictly below/above observed pool median; ties unclassified",
+  "unique_recordings_requested": 800
+}
