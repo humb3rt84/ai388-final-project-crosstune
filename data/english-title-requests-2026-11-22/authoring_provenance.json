@@ -1,0 +1,16 @@
+{
+  "date": "2026-11-22",
+  "catalog_commit": "60a6134b9f8d4c25827a23185ed2170b3f29e40d",
+  "catalog_path": "data/curation-v2/catalog_review_ashka_2026-11-18.csv",
+  "authoring_method": "Ashka wrote all 10 requests using an assistant-guided song list and entry format.",
+  "corrections": [
+    {
+      "example_id": "ashka_en_20261122_07",
+      "original": "can you plan halley's comet by billie eilish?",
+      "final": "can you play halley's comet by billie eilish?",
+      "reason": "Ashka confirmed that 'plan' was an accidental typo for 'play'."
+    }
+  ],
+  "author_id": "ashka",
+  "cross_review_status": "pending"
+}
