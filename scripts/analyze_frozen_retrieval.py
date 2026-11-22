@@ -1,4 +1,4 @@
-"""Rank with CrossTune's lexical baselines or score frozen, matched prediction files."""
+"""Analyze frozen, matched retrieval runs or replay CrossTune's lexical baselines."""
 
 from __future__ import annotations
 
@@ -73,15 +73,44 @@ def checked_ids(values, allowed, field, *, allow_empty=False):
     return values
 
 
+def baseline_export(path, method, queries, candidates):
+    """Project one method from write_predictions JSONL; source labels are not inputs."""
+    if any(row.keys() != {"example_id", "query_text"} for row in queries.values()):
+        raise data.DataError("Export replay needs a separate ID/text-only prompt file")
+    raw = path.read_bytes()
+    rankings = {}
+    for n, line in enumerate(raw.split(b"\n"), 1):
+        if not line.strip():
+            continue
+        where = f"{path}:{n}"
+        row = data.object_value(data.parse_json(line.decode("utf-8"), where), where)
+        if data.text_value(row.get("method"), f"{where}: method") != method:
+            continue
+        i = data.text_value(row.get("example_id"), f"{where}: example_id")
+        if i in rankings or i not in queries or row.get("query_text") != queries[i]["query_text"]:
+            raise data.DataError(f"{method}/{i}: duplicate, extra or changed prompt in export")
+        rankings[i] = checked_ids(row.get("ranked_song_ids"), candidates, where, allow_empty=True)
+    if rankings.keys() != queries.keys():
+        raise data.DataError(f"{method}: missing exported predictions; use [] for an abstention")
+    return rankings, data.digest(raw)
+
+
 def lexical(args):
     candidates, queries = catalog(args.catalog), prompts(args.queries)
     if not 0 <= args.threshold <= 1:
         raise data.DataError("fuzzy threshold must be in [0,1]")
+    exported = None
+    provenance = {}
+    if args.verify_export is not None:
+        exported, digest = baseline_export(args.verify_export, args.method, queries, candidates)
+        provenance = {"baseline_export_sha256": digest, "data_kind": "unattested_export"}
     start = perf_counter()
     rows = []
     for i, q in sorted(queries.items()):
         ranking = (rank_exact(q["query_text"], candidates.values()) if args.method == "exact"
                    else rank_fuzzy(q["query_text"], candidates.values(), args.threshold))
+        if exported is not None and ranking != exported[i]:
+            raise data.DataError(f"{args.method}/{i}: exported ranking differs from frozen replay")
         rows.append({"example_id": i, "ranked_song_ids": ranking})
     text = data.jsonl_text(rows)
     data.save_bundle(args.out, {"predictions.jsonl": text}, {
@@ -91,7 +120,7 @@ def lexical(args):
         "runtime_seconds": perf_counter() - start, "fuzzy_threshold": (
             args.threshold if args.method == "fuzzy" else None),
         "ranker_sha256": sha(Path(__file__).with_name("retrieval_baselines.py")),
-        "evaluation_tool_sha256": sha(Path(__file__)), "training": "none",
+        "evaluation_tool_sha256": sha(Path(__file__)), "training": "none", **provenance,
     })
 
 
@@ -194,7 +223,7 @@ class Outcome:
             return int(self.rank is not None and self.rank <= 5)
         if name == "recall5":
             return self.recall5
-        if name == "mrr":
+        if name == "mrr_submitted":
             return 0.0 if self.rank is None else 1.0 / self.rank
         raise ValueError(f"Unknown metric {name}")
 
@@ -231,7 +260,7 @@ def metric_table(method, outcomes, baseline, reps, seed):
             strata[axis, level].append(i)
     for (axis, level), ids in sorted(strata.items()):
         n_families = len({family for i in ids for family in outcomes[i].accepted_families})
-        for metric in ("top1", "hit5", "recall5", "mrr"):
+        for metric in ("top1", "hit5", "recall5", "mrr_submitted"):
             clusters = defaultdict(list)
             for i in ids:
                 difference = outcomes[i].metric(metric) - (baseline[i].metric(metric) if baseline else 0)
@@ -303,6 +332,8 @@ def score(args):
         outcomes = {}
         for i, q in sorted(queries.items()):
             ids = q["accepted_song_ids"]
+            if pred[i].keys() != {"example_id", "ranked_song_ids"}:
+                raise data.DataError(f"{name}/{i}: prediction rows must contain only example_id and ranked_song_ids")
             ranked = checked_ids(pred[i].get("ranked_song_ids"), candidates, f"{name}/{i}", allow_empty=True)
             rank = first_rank(ranked, set(ids))
             target_families = sorted({families[s]["split_group_id"] for s in ids})
@@ -326,7 +357,10 @@ def score(args):
                               {"accepted_families": json.dumps(target_families), "top1_song_id": ranked[0] if ranked else "",
                                "accepted_song_ids": json.dumps(ids), "first_accepted_rank": rank})
         reports[name] = outcomes
-        inputs[name] = {"manifest_sha256": sha(path), "predictions_sha256": sha(predictions)}
+        depths = [len(row["ranked_song_ids"]) for row in pred.values()]
+        inputs[name] = {"manifest_sha256": sha(path), "predictions_sha256": sha(predictions),
+                        "min_depth": min(depths), "max_depth": max(depths),
+                        "full_catalog_rankings": depths.count(len(candidates)), "n_queries": len(depths)}
     if args.baseline and args.baseline not in reports:
         raise data.DataError("Comparison baseline must be one of the supplied method labels")
     table = [row for name, obs in reports.items() for row in metric_table(name, obs, None, args.bootstrap, args.seed)]
@@ -362,6 +396,8 @@ def main(argv=None):
     rank.add_argument("--queries", type=Path, required=True)
     rank.add_argument("--method", choices=("exact", "fuzzy"), required=True)
     rank.add_argument("--threshold", type=float, default=.75)
+    rank.add_argument("--verify-export", type=Path, metavar="JSONL",
+                      help="Verify this method's saved baseline rows by replay on ID/text-only prompts (smoke only)")
     evaluate = sub.add_parser("score")
     evaluate.add_argument("--gold", type=Path, required=True)
     evaluate.add_argument("--families", type=Path, required=True)
@@ -378,7 +414,7 @@ def main(argv=None):
     args = parser.parse_args(argv)
     try:
         (lexical if args.command == "lexical" else score)(args)
-    except (data.DataError, OSError, csv.Error) as exc:
+    except (data.DataError, OSError, csv.Error, UnicodeDecodeError) as exc:
         logging.error("%s", exc)
         return 2
     return 0

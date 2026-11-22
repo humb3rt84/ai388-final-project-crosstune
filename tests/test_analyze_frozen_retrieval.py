@@ -3,10 +3,11 @@ import csv
 import json
 import tempfile
 import unittest
+from importlib import import_module
 from pathlib import Path
 from xml.etree import ElementTree
 
-from scripts import evaluate_retrieval as ev
+from scripts import analyze_frozen_retrieval as ev
 
 
 class MetricsTests(unittest.TestCase):
@@ -17,7 +18,7 @@ class MetricsTests(unittest.TestCase):
             out = ev.Outcome("q", ("f",), "EN_cmd_EN_title", "missing", ev.first_rank(ids, accepted))
             self.assertEqual(out.metric("top1"), int(rank == 1))
             self.assertEqual(out.metric("hit5"), int(rank is not None and rank <= 5))
-            self.assertEqual(out.metric("mrr"), 0 if rank is None else 1/rank)
+            self.assertEqual(out.metric("mrr_submitted"), 0 if rank is None else 1/rank)
 
     def test_queries_weighted_families_clustered(self):
         clusters = {"a": [1, 1], "b": [0]}
@@ -67,6 +68,78 @@ class EvaluationFlow(unittest.TestCase):
                         "--gold", str(self.queries), "--scope", scope, "--split", "dev",
                         "--run", str(self.root / run / "manifest.json"), "--bootstrap", "100",
                         "--out", str(self.root / "report"), *extra])
+
+    def verify_export(self, path, method="exact", prompts=None):
+        blind = self.jsonl("prompts.jsonl", [{k: q[k] for k in ("example_id", "query_text")}
+                                             for q in reversed(self.gold)])
+        return ev.main(["lexical", "--method", method, "--queries", str(prompts or blind),
+                        "--catalog", str(self.catalog), "--verify-export", str(path),
+                        "--out", str(self.root / method)])
+
+    def export_rows(self):
+        # Stale derived fields: only the submitted ID order may cross the boundary.
+        return [dict(q, method="exact", accepted_song_ids=["c"], first_accepted_rank=9,
+                     ranked_song_ids=ids) for q, ids in zip(self.gold, (["a"], ["a"], []))]
+
+    def test_export_replay_drops_source_gold_binds_bytes_and_reports_observed_depth(self):
+        rows = self.export_rows()
+        raw = self.jsonl("mixed.jsonl", [dict(rows[0], method="fuzzy"), *reversed(rows)])
+        self.assertEqual(self.verify_export(raw), 0)
+        bundle = self.root / "exact"
+        expected = [{k: row[k] for k in ("example_id", "ranked_song_ids")} for row in rows]
+        self.assertEqual(ev.data.read_jsonl(bundle / "predictions.jsonl"), expected)
+        manifest = ev.data.read_json(bundle / "manifest.json")
+        self.assertEqual(manifest["baseline_export_sha256"], ev.sha(raw))
+        self.assertEqual(manifest["predictions_sha256"], ev.sha(bundle / "predictions.jsonl"))
+        self.assertEqual(manifest["data_kind"], "unattested_export")
+        for q in self.gold:
+            q.update(writer_id="fixture-writer", reviewer_id="fixture-reviewer",
+                     review_status="approved", source_type="human_authored_declared")
+        self.jsonl("gold.jsonl", self.gold)
+        self.assertEqual(self.score(scope="reviewed"), 2)
+        self.assertEqual(self.score(), 0)
+        report = self.root / "report"
+        run = ev.data.read_json(report / "manifest.json")["runs"]["exact"]
+        self.assertEqual((run["min_depth"], run["max_depth"], run["full_catalog_rankings"]), (0, 1, 0))
+        with (report / "metrics.csv").open() as f:
+            metrics = {r["metric"]: float(r["estimate"]) for r in csv.DictReader(f) if r["axis"] == "overall"}
+        self.assertEqual(metrics, {"top1": 1/3, "hit5": 1/3, "recall5": 1/6, "mrr_submitted": 1/3})
+
+    def test_export_rejects_missing_extra_duplicate_changed_or_unverifiable_rows(self):
+        first, *rest = self.export_rows()
+        for bad in (rest, [first, first, *rest], [first, *rest, dict(first, example_id="extra")],
+                    [dict(first, query_text=first["query_text"] + " "), *rest],
+                    [{k: v for k, v in first.items() if k != "ranked_song_ids"}, *rest],
+                    [dict(first, ranked_song_ids=["a", "a"]), *rest],
+                    [dict(first, ranked_song_ids=["outside"]), *rest],
+                    [dict(first, ranked_song_ids=[]), *rest],  # Saved prefix is not the replayed list.
+                    [dict(first, ranked_song_ids=["b"]), *rest]):
+            with self.subTest(bad=bad):
+                self.assertEqual(self.verify_export(self.jsonl("bad.jsonl", bad)), 2)
+                self.assertFalse((self.root / "exact").exists())
+        raw = self.jsonl("rich.jsonl", [first, *rest])
+        self.assertEqual(self.verify_export(raw, prompts=self.queries), 2)
+
+    @unittest.skipUnless(Path(ev.__file__).with_name("evaluate_retrieval.py").is_file(),
+                         "optional baseline writer is not in this checkout")
+    def test_real_baseline_writer_round_trip(self):
+        writer = import_module("scripts.evaluate_retrieval")
+        rows = writer.evaluate_requests(list(ev.catalog(self.catalog).values()), self.gold)
+        path = self.root / "writer.jsonl"
+        writer.write_predictions(path, rows)
+        for method in ("exact", "fuzzy"):
+            self.assertEqual(self.verify_export(path, method), 0)
+            saved = ev.data.read_jsonl(self.root / method / "predictions.jsonl")
+            self.assertEqual(saved, sorted(
+                ({k: r[k] for k in ("example_id", "ranked_song_ids")} for r in rows if r["method"] == method),
+                key=lambda r: r["example_id"]))
+        self.assertEqual(self.score("--run", str(self.root / "fuzzy/manifest.json"), "--baseline", "exact"), 0)
+        with (self.root / "report/metrics.csv").open() as f:
+            actual = {(r["method"], r["level"], r["metric"]): float(r["estimate"])
+                      for r in csv.DictReader(f) if r["axis"] == "condition"}
+        for r in writer.summarize_predictions(rows):
+            self.assertEqual(actual[r["method"], r["condition"], "top1"], r["top1_accuracy"])
+            self.assertEqual(actual[r["method"], r["condition"], "hit5"], r["hit_at_5"])
 
     def test_end_to_end_genuine_lexical_predictions_and_paired_gains(self):
         self.rank("exact")
@@ -168,6 +241,7 @@ class EvaluationFlow(unittest.TestCase):
         predictions = path.parent / "predictions.jsonl"
         good = ev.data.read_jsonl(predictions)
         for rows in (good[:-1], [*good, good[0]],
+                     [dict(good[0], accepted_song_ids=["a"]), *good[1:]],
                      [dict(good[0], ranked_song_ids=["a", "a"]), *good[1:]],
                      [dict(good[0], ranked_song_ids=["z"]), *good[1:]]):
             predictions.write_text(ev.data.jsonl_text(rows))

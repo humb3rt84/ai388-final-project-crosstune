@@ -2,8 +2,8 @@
 
 The unit is a **request**. The resampling unit is a **song family**: an English
 and a Spanish request for the same title are not two independent songs. This
-evaluator accepts saved predictions from any ranker, including the repository's
-exact and fuzzy baselines. It does not choose thresholds, split the pilot, fit a
+analysis CLI (`scripts/analyze_frozen_retrieval.py`) accepts one saved prediction
+bundle per method, including the repository's exact and fuzzy baselines. It does not choose thresholds, split the pilot, fit a
 model, or turn source metadata into gold.
 
 ## Inputs to freeze before scoring
@@ -36,11 +36,11 @@ model, or turn source metadata into gold.
    Never stratify by the popularity of the model's prediction.
 
 ```bash
-python scripts/evaluate_retrieval.py lexical --method exact \
+python scripts/analyze_frozen_retrieval.py lexical --method exact \
   --catalog "$CATALOG" --queries "$PROMPTS" --out runs/exact
-python scripts/evaluate_retrieval.py lexical --method fuzzy --threshold 0.75 \
+python scripts/analyze_frozen_retrieval.py lexical --method fuzzy --threshold 0.75 \
   --catalog "$CATALOG" --queries "$PROMPTS" --out runs/fuzzy
-python scripts/evaluate_retrieval.py score --scope reviewed --split test \
+python scripts/analyze_frozen_retrieval.py score --scope reviewed --split test \
   --catalog "$CATALOG" --families "$FAMILY_SPLITS" --gold "$LOCKED_GOLD" \
   --run runs/exact/manifest.json --run runs/fuzzy/manifest.json --baseline exact \
   --bootstrap 2000 --seed 388 --out reports/locked-01
@@ -67,27 +67,68 @@ with Path("freeze/catalog.csv").open(encoding="utf-8-sig", newline="") as src, \
     writer.writerows(csv.DictReader(src))
 ```
 
-Keep the role ledger and gold separate from inference. Pass each prediction
-directory's `manifest.json` to the scorer. A declared role that differs from
-the evaluation split, or a fictional run submitted as reviewed, is rejected.
+Keep the role ledger and gold separate from inference. Pass each `predict`
+directory's `manifest.json` **unchanged** to `score --run`; no adapter is needed
+for #11. A declared role that differs from the evaluation split, or a fictional
+run submitted as reviewed, is rejected. The reverse direction is not implied:
+the few-shot trainer's optional `--base-ranks` requires its own frozen backbone
+configuration (`config_sha256`); a baseline evaluation export is not that input.
 
 **Prediction contract.** Each run supplies a unique string `method` and
 `catalog_sha256`, `predictions_sha256`, `query_set_sha256` in a JSON manifest
 next to `predictions.jsonl`. SHA-256 is over the exact bytes of the corresponding
 file, except the query fingerprint, which ignores gold and input row order:
 `sha256(json.dumps(sorted([(id, text), ...]), ensure_ascii=False, separators=(',', ':')).encode())`.
-Each JSONL row has `example_id,ranked_song_ids`. An explicit empty ranking is
+Each JSONL row has exactly `example_id,ranked_song_ids` and no labels. An explicit empty ranking is
 an abstention; a missing query, repeated candidate, extra query, unknown ID or
 fingerprint mismatch is an error. The same observed rankings can be rescored
 after a documented label correction without rerunning inference; the report
 records the exact gold hash. Hash agreement is not proof of fair model training.
 
+## Replaying a baseline writer's export
+
+The separate [baseline evaluator at `a6c80eb`](https://github.com/humb3rt84/ai388-final-project-crosstune/blob/a6c80eb1faaeac2f006788b70d0a40d0fd9fef43/scripts/evaluate_retrieval.py)
+has a Python interface: `evaluate_requests(catalog_rows, requests)` returns
+rows for `exact` and `fuzzy`; `write_predictions(path, rows)` writes them together
+as UTF-8 JSONL. Each row includes `method`, `example_id`, `query_text`,
+`ranked_song_ids`, `condition`, `accepted_song_ids`, and `first_accepted_rank`.
+Its `summarize_predictions` output is a table of Top-1 and any-hit-at-5 counts
+and rates by method and condition, **not** rankings and **not** set Recall@5.
+
+To check a **fictional** export against an independently frozen candidate CSV and
+ID/text-only prompts, run once per method with a new output directory:
+
+```bash
+for method in exact fuzzy; do
+  python scripts/analyze_frozen_retrieval.py lexical --method "$method" \
+    --catalog "$CATALOG" --queries "$BLIND_PROMPTS" --verify-export "$WRITER_JSONL" \
+    --out "runs/replay-$method"
+done
+```
+
+Replay requires one row for every prompt for the selected method, identical
+prompt text, and exactly the same ordered IDs as the frozen ranker returns
+(including `[]`). It never fills a prefix, accepts a rank without IDs, or
+uses the writer's labels or first-rank field. The resulting label-free bundle
+binds the export bytes, replay code, ranker, catalog, prompt set and
+predictions. Keep the source export for audit, separate from training.
+Matching a replay does **not** recover the original catalog fingerprint, role
+or review provenance: the writer does not emit them. Its verified bundles
+are marked `unattested_export` and can be compared only with `--scope smoke`.
+For a reviewed run, generate a fresh native manifest on the assigned blind
+prompts and use independently reviewed, family-disjoint gold. Do not run
+either path on unassigned pilots.
+
 ## Reading the outputs
 
 `metrics.csv` reports counts, Top-1, Hit@5 (any accepted ID), set Recall@5
 (fraction of all accepted IDs returned), and reciprocal rank of the first
-accepted ID. MRR is over the **submitted list**, zero for unreturned gold;
-do not compare truncated and full rankings without reporting depth.
+accepted ID. The metric key `mrr_submitted` (formerly `mrr`) is over the
+**submitted list**, zero for unreturned gold. The report manifest records the
+minimum and maximum list length and how many queries ranked the entire catalog
+for each method. Only a complete catalog order for every query supports calling
+this full-rank MRR. A paired difference across depths is a difference between
+the systems' returned lists, not an estimate of unobserved ranks.
 `paired_deltas.csv` reports **method minus baseline** on the same queries, in
 fraction units (multiply by 100 for percentage points). Groups include overall,
 each observed language condition and each observed popularity stratum; an absent
@@ -106,4 +147,6 @@ For example, an unaccepted same-family ID is not assumed to be a valid version.
 links input and output hashes, code and seed. A smoke figure is never a paper
 result. No pilot benchmark scores accompany this implementation.
 
-Run the regression suite with `python -m unittest discover -s tests -p 'test_evaluate_retrieval.py'`.
+Run `python -m unittest discover -s tests -p 'test_analyze_frozen_retrieval.py' -v`.
+The fictional writer round trip runs when the separate baseline module is
+present; the analysis CLI and the other contract tests do not import it.
