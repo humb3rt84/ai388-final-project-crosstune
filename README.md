@@ -407,3 +407,32 @@ python -m unittest discover -s tests -p 'test_retrieval_baselines.py' -v
 
 The tests use a fictional catalog. Benchmark scores require a separate
 evaluation against reviewed queries.
+
+## Baseline prediction writer
+
+`scripts/evaluate_retrieval.py` provides three evaluation helpers:
+
+- `evaluate_requests(catalog, requests)` runs exact and fuzzy retrieval.
+  Supply catalog rows and requests as lists. Each request includes
+  `example_id`, `query_text`, `condition`, and `accepted_song_ids`.
+- `write_predictions(path, predictions)` writes UTF-8 JSONL records containing
+  the method, request, accepted IDs, ranked IDs, and first accepted rank.
+  It replaces an existing output file at the supplied path.
+- `summarize_predictions(predictions)` reports request counts, top-1 accuracy,
+  and Hit@5 separately for each method and language condition. Misses remain
+  in the denominator.
+
+The writer output contains gold labels and should be handled as an evaluation
+artifact. For integration with PR #8's analysis tool, its `lexical
+--verify-export` command replays each method against separate ID/text-only
+prompts and produces a prediction bundle for smoke verification.
+
+The writer uses the matchers' existing defaults, including the provisional
+fuzzy threshold of 0.75. Callers supply validated catalog and request data.
+
+Run the metric tests from the repository root:
+
+```bash
+python -m unittest discover -s tests -p 'test_evaluate_retrieval.py' -v
+Current validation uses fictional fixtures. Scientific evaluation requires
+the agreed catalog, reviewed requests, and frozen evaluation roles.

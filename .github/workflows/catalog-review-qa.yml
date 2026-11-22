@@ -6,6 +6,8 @@ on:
       - 'prepare_data.py'
       - 'scripts/reconcile_pilot.py'
       - 'scripts/retrieval_baselines.py'
+      - 'tests/test_evaluate_retrieval.py'
+      - 'scripts/evaluate_retrieval.py'
       - 'tests/test_retrieval_baselines.py'
       - 'tests/test_reconcile_pilot.py'
       - 'tests/test_prepare_data.py'
