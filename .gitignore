@@ -13,4 +13,9 @@ data/*
 !data/association-audit-v2/
 !data/curation-v2/
 !data/title-language-proposals-v1.json
+
+# Ashka's dated pilot review follow-up.
+!data/pilot-review-followup-2026-11-18/
+data/pilot-review-followup-2026-11-18/*
+!data/pilot-review-followup-2026-11-18/ashka.csv
 !data/pilot-review-followup-2026-11-14/
