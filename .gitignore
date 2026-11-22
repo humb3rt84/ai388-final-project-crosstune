@@ -19,3 +19,11 @@ data/*
 data/pilot-review-followup-2026-11-18/*
 !data/pilot-review-followup-2026-11-18/ashka.csv
 !data/pilot-review-followup-2026-11-14/
+
+# English-title pilot request packet.
+!data/english-title-requests-2026-11-22/
+data/english-title-requests-2026-11-22/*
+!data/english-title-requests-2026-11-22/README.md
+!data/english-title-requests-2026-11-22/authoring_provenance.json
+!data/english-title-requests-2026-11-22/catalog_selection.csv
+!data/english-title-requests-2026-11-22/requests.jsonl

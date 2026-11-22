@@ -372,6 +372,13 @@ is not yet research-ready.
 
 ## Lexical retrieval baselines
 
+For matched comparisons, use [`scripts/analyze_frozen_retrieval.py`](scripts/analyze_frozen_retrieval.py).
+It scores one prediction manifest per method against separately held gold. A
+baseline evaluator's mixed-method JSONL is **not** such a manifest. See
+[Comparing frozen retrieval runs](docs/retrieval-evaluation.md) for the verified
+lexical replay, the few-shot prediction contract, and the distinction between
+any-hit and set recall for requests with multiple accepted songs.
+
 The exact and fuzzy matchers take a request string and catalog rows with
 `song_id`, `title`, and `primary_artist`. They return ranked song IDs.
 
