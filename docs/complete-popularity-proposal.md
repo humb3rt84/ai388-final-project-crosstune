@@ -53,6 +53,9 @@ Humberto's subsequent decisions are recorded separately in
 They record his statements made during the assistant-guided chat, not an
 independently verified source check or an Ashka review. The original blank
 queue remains intact. These decisions do not revise pilot requests or splits.
+The `en_es` title-language value records the reviewer's judgment that a title
+is valid in both English and Spanish; a later single-language assignment is
+not implied. Title language is not vocal language.
 
 The new table does **not** contain high/low groups. The threshold and groups
 from #10 are tied to the old candidate pool and must not be copied to the

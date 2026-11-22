@@ -85,7 +85,7 @@ class CompletePopularitySnapshotTests(unittest.TestCase):
         for row in decisions:
             self.assertIn(row["removed_song_id"], queue)
             self.assertEqual(row["proposed_song_id"], queue[row["removed_song_id"]]["proposed_song_id"])
-            self.assertIn(row["title_language"], ("en", "es", "other", "pending"))
+            self.assertIn(row["title_language"], ("en", "es", "en_es", "other", "pending"))
             self.assertIn(row["identity_decision"], ("verified", "mismatch", "pending"))
             self.assertIn(row["eligibility_decision"], ("approved", "rejected", "pending"))
             self.assertEqual(row["reviewer"], "humberto")
