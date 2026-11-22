@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="690" height="435" viewBox="0 0 690 435">
+<title>CrossTune: catalog and request-pilot coverage</title>
+<desc>Each panel uses its own denominator. Counts of inputs, not retrieval results.</desc>
+<rect width="690" height="435" fill="white"/>
+<g fill="#182631" font-family="sans-serif">
+<text x="16" y="28" font-size="20">CrossTune: catalog and request-pilot coverage</text>
+<text x="16" y="58" font-size="15" font-weight="bold">Catalog associations (n=800)</text>
+<text x="22" y="82" font-size="14">Exact metadata corroboration</text>
+<rect x="290" y="71" width="280" height="13" fill="#e9eef0"/>
+<rect x="290" y="71" width="131.600" height="13" fill="#286978"/>
+<text x="582" y="82" font-size="14">376 (47.0%)</text>
+<text x="22" y="105" font-size="14">Not corroborated</text>
+<rect x="290" y="94" width="280" height="13" fill="#e9eef0"/>
+<rect x="290" y="94" width="140.000" height="13" fill="#286978"/>
+<text x="582" y="105" font-size="14">400 (50.0%)</text>
+<text x="22" y="128" font-size="14">Flagged non-song candidate</text>
+<rect x="290" y="117" width="280" height="13" fill="#e9eef0"/>
+<rect x="290" y="117" width="8.400" height="13" fill="#286978"/>
+<text x="582" y="128" font-size="14">24 (3.0%)</text>
+<text x="16" y="174" font-size="15" font-weight="bold">Catalog votes (one reviewer) (n=800)</text>
+<text x="22" y="198" font-size="14">Approved</text>
+<rect x="290" y="187" width="280" height="13" fill="#e9eef0"/>
+<rect x="290" y="187" width="10.850" height="13" fill="#286978"/>
+<text x="582" y="198" font-size="14">31 (3.9%)</text>
+<text x="22" y="221" font-size="14">Pending</text>
+<rect x="290" y="210" width="280" height="13" fill="#e9eef0"/>
+<rect x="290" y="210" width="268.800" height="13" fill="#286978"/>
+<text x="582" y="221" font-size="14">768 (96.0%)</text>
+<text x="22" y="244" font-size="14">Rejected</text>
+<rect x="290" y="233" width="280" height="13" fill="#e9eef0"/>
+<rect x="290" y="233" width="0.350" height="13" fill="#286978"/>
+<text x="582" y="244" font-size="14">1 (0.1%)</text>
+<text x="16" y="290" font-size="15" font-weight="bold">Pilot requests (not a test set) (n=30)</text>
+<text x="22" y="314" font-size="14">English command / English title</text>
+<rect x="290" y="303" width="280" height="13" fill="#e9eef0"/>
+<rect x="290" y="303" width="93.333" height="13" fill="#286978"/>
+<text x="582" y="314" font-size="14">10 (33.3%)</text>
+<text x="22" y="337" font-size="14">English command / Spanish title</text>
+<rect x="290" y="326" width="280" height="13" fill="#e9eef0"/>
+<rect x="290" y="326" width="93.333" height="13" fill="#286978"/>
+<text x="582" y="337" font-size="14">10 (33.3%)</text>
+<text x="22" y="360" font-size="14">Spanish command / Spanish title</text>
+<rect x="290" y="349" width="280" height="13" fill="#e9eef0"/>
+<rect x="290" y="349" width="93.333" height="13" fill="#286978"/>
+<text x="582" y="360" font-size="14">10 (33.3%)</text>
+<text x="16" y="398" font-size="13">Each panel has its own denominator. Votes are not joint version confirmations.</text>
+<text x="16" y="419" font-size="13">Spanish-title prompts are paired by song. These bars do not measure model performance.</text>
+</g></svg>

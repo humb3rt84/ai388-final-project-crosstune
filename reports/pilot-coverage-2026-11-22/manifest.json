@@ -1,0 +1,15 @@
+{
+  "artifact_type": "pilot_description_figure",
+  "created_at_utc": "2026-11-22T20:03:59.260227+00:00",
+  "files_sha256": {
+    "counts.csv": "af468f3eff2d336d00498aca4f07015b0a006fda6db1f7f5f90be84eb0cb1231",
+    "coverage.svg": "910c03244dd9c1bb56821c9762060c45e84b0567bfa9eaf00670190e20d30435"
+  },
+  "mutable_files": [],
+  "python_version": "3.13.13 (main, Apr  7 2026, 18:19:01) [Clang 21.0.0 (clang-2100.0.123.102)]",
+  "readiness_sha256": "21cabe54c684e16e38d485b5ecfacb1b714d6c2bc6f8e44601dc603fd7704ff1",
+  "renderer_sha256": "1d0b83ffb230b06ce5e51e5a4f21b02eda2ec139673ad5f351e68ef1bb578968",
+  "schema_version": 1,
+  "tool_sha256": "28c060bc2a6d6fc7a80748e49eb37d6f7a5a79cd34775322ca37f3e339b4bf3e",
+  "tool_version": "0.1.0"
+}
