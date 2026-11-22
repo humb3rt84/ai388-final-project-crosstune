@@ -175,8 +175,9 @@ python3 -m unittest discover -s tests -p 'test_few_shot_adaptation.py' -v
 ```
 
 The [paired Spanish-title packet](../data/paired-spanish-requests-2026-11-17/README.md)
-still requires cross-review and a split decision. It is neither a 20-example target
-training pool nor a locked test. The dated review exports and the English-title pilot
+has completed [cross-review](https://github.com/humb3rt84/ai388-final-project-crosstune/pull/5#pullrequestreview-5964322071),
+but its role and split assignments remain undecided. It is neither a 20-example
+target training pool nor a locked test. The dated review exports and the English-title pilot
 PR do not assign training roles either. The real study still needs the common catalog
 freeze, adjudicated family mapping, role-specific approved English source and target
 labels (at least 50/200 **distinct examples**), disjoint dev/test metadata, and matched
