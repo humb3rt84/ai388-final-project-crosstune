@@ -48,6 +48,12 @@ approval or role to its replacement. All 252 proposed replacements need
 appropriate review, not only these 15. Some entries may be unsuitable, including
 an instrumental and a live-video recording in the 15-item queue.
 
+Humberto's subsequent decisions are recorded separately in
+[manual-review-humberto.csv](../reports/propuesta-800-listenbrainz-2026-11-22/manual-review-humberto.csv).
+They record his statements made during the assistant-guided chat, not an
+independently verified source check or an Ashka review. The original blank
+queue remains intact. These decisions do not revise pilot requests or splits.
+
 The new table does **not** contain high/low groups. The threshold and groups
 from #10 are tied to the old candidate pool and must not be copied to the
 alternative. Agree on and freeze a grouping method separately before analysis.

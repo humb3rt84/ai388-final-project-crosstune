@@ -78,6 +78,20 @@ class CompletePopularitySnapshotTests(unittest.TestCase):
             for key in ("title_language", "identity_decision", "eligibility_decision", "reviewer", "notes"):
                 self.assertEqual(row[key], "")
 
+    def test_recorded_reviews_belong_to_queue(self):
+        queue = {row["removed_song_id"]: row for row in read_csv(BUNDLE / "manual-review-queue.csv")}
+        decisions = read_csv(BUNDLE / "manual-review-humberto.csv")
+        self.assertEqual(len({row["removed_song_id"] for row in decisions}), len(decisions))
+        for row in decisions:
+            self.assertIn(row["removed_song_id"], queue)
+            self.assertEqual(row["proposed_song_id"], queue[row["removed_song_id"]]["proposed_song_id"])
+            self.assertIn(row["title_language"], ("en", "es", "other", "pending"))
+            self.assertIn(row["identity_decision"], ("verified", "mismatch", "pending"))
+            self.assertIn(row["eligibility_decision"], ("approved", "rejected", "pending"))
+            self.assertEqual(row["reviewer"], "humberto")
+            self.assertEqual(row["review_method"], "user_review_in_chat")
+            self.assertTrue(row["review_date"])
+
 
 if __name__ == "__main__":
     unittest.main()
