@@ -1,0 +1,17 @@
+{
+  "artifact_type": "pilot_source_comparison",
+  "caution": "Duration is supporting metadata, not proof of recording identity. Distinct edition/version metadata remains relevant under the unchanged protocol.",
+  "created_at_utc": "2026-11-15T04:50:35.573484+00:00",
+  "files_sha256": {
+    "comparison.jsonl": "e4672dcf0a0a870849ed56e4ab862aa65e2e7d98a3edb6437940b9d722b7b055"
+  },
+  "human_decisions_in_this_bundle": false,
+  "mutable_files": [],
+  "n_records": 10,
+  "original_pilot_sha256": "d6c3f095540b0ff7ce15191d8c9a28aba044cddeedb748b046fc5d2a4e46f8e5",
+  "python_version": "3.13.13 (main, Apr  7 2026, 18:19:01) [Clang 21.0.0 (clang-2100.0.123.102)]",
+  "rights": "MusicBrainz core fields are CC0; Apple evidence does not inherit CC0. Local review assistance, not a public data release.",
+  "schema_version": 1,
+  "tool_sha256": "28c060bc2a6d6fc7a80748e49eb37d6f7a5a79cd34775322ca37f3e339b4bf3e",
+  "tool_version": "0.1.0"
+}

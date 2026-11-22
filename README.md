@@ -360,6 +360,16 @@ unresolved version warnings, and adds notes for the 25 new reviews.
 This snapshot records one reviewer's decisions and does not establish
 benchmark readiness.
 
+## Humberto's pilot follow-up (2026-11-14)
+
+The [guided-review follow-up](data/pilot-review-followup-2026-11-14/README.md)
+preserves the ten original pilot votes and records five version confirmations
+and five pending checks, with human observations kept separate from automated
+source comparisons. It is a new local-review export, not a replacement for
+Ashka's snapshot or an edit to the shared Google Sheet. Joint reconciliation
+still requires both reviewers' explicit version confirmations; the benchmark
+is not yet research-ready.
+
 ## Lexical retrieval baselines
 
 The exact and fuzzy matchers take a request string and catalog rows with
