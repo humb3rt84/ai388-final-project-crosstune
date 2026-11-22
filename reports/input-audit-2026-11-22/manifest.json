@@ -1,8 +1,9 @@
 {
   "artifact_type": "pilot_input_audit",
-  "audit_script_sha256": "924c86afcdf43b096d1b8f6540899902d6f95866af11a62be015281d232bcd56",
-  "created_at_utc": "2026-11-22T20:00:34.609480+00:00",
+  "audit_script_sha256": "454dee04c1b297cc70afaf154fd4c58561e5d845c0baa22ecfad70e60145d7b1",
+  "created_at_utc": "2026-11-22T20:02:07.591366+00:00",
   "files_sha256": {
+    "english_cross_review_blank.csv": "0780931c16dd9e056e06a542d289f7af0015689f51b8d31fab90e74aa0163727",
     "readiness.json": "21cabe54c684e16e38d485b5ecfacb1b714d6c2bc6f8e44601dc603fd7704ff1"
   },
   "mutable_files": [],

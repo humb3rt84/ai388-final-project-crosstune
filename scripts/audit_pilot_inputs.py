@@ -77,7 +77,7 @@ def audit(collection, review, english, spanish):
 
     provenance = data.read_json(english / "authoring_provenance.json")
     source_blob = verify_snapshot(review, provenance)
-    packets, all_ids, queue = {}, set(), {}
+    packets, all_ids, queue, en_form = {}, set(), {}, []
     for label, folder in (("EN", english), ("ES", spanish)):
         selection = data.read_csv(folder/"catalog_selection.csv", IDENTITY)
         by_song = index(selection, "song_id")
@@ -130,12 +130,22 @@ def audit(collection, review, english, spanish):
             options = review_queue(cat, cat[target], accepted)
             if options:
                 queue[i] = options
+            if label == "EN":
+                en_form.append({
+                    "example_id": i, "request_as_submitted": q["query_text"],
+                    "submitted_ids_not_a_new_vote": json.dumps(accepted),
+                    "candidate_siblings_not_gold": json.dumps([x["song_id"] for x in options]),
+                    "source_recording": cat[target]["metadata_source_url"],
+                    "comparison_track": cat[target]["apple_track_url"],
+                    "reviewer_id": "", "review_status": "", "match_policy": "",
+                    "reviewed_accepted_song_ids": "", "review_notes": "",
+                })
         packets[label] = {"requests": len(qs), "selected_songs": len(by_song), "conditions": dict(conditions),
                           "selected_artists": len({r["primary_artist"] for r in selection}),
                           "family_ids": sorted(group_ids)}
         for fn in ("requests.jsonl", "authoring_provenance.json", "catalog_selection.csv"):
             inputs[f"{label}_{fn}"] = folder/fn
-    return {
+    report = {
         "status": "NOT_RESEARCH_READY", "scope": "offline structural audit, not independent human review",
         "catalog_rows": len(cat), "family_ids": len({r["split_group_id"] for r in cat.values()}),
         "review_status": dict(Counter(r["review_status"] for r in cat.values())),
@@ -151,6 +161,7 @@ def audit(collection, review, english, spanish):
         "verified_english_source_catalog_blob": source_blob,
         "sha256": {k:data.digest(p.read_bytes()) for k,p in inputs.items()},
     }
+    return report, en_form
 
 
 def main():
@@ -159,8 +170,11 @@ def main():
         parser.add_argument("--"+key, type=Path, required=True)
     args = parser.parse_args()
     try:
-        report = audit(args.collection, args.review, args.english, args.spanish)
-        data.save_bundle(args.out, {"readiness.json": data.json_text(report)}, {
+        report, form = audit(args.collection, args.review, args.english, args.spanish)
+        if not form:
+            raise data.DataError("No English requests to review")
+        data.save_bundle(args.out, {"readiness.json": data.json_text(report),
+                                    "english_cross_review_blank.csv": data.csv_text(form, list(form[0]))}, {
             "artifact_type": "pilot_input_audit", "audit_script_sha256": data.digest(Path(__file__).read_bytes())})
     except (OSError, ValueError, KeyError) as exc:
         logging.error("Input audit failed: %s", exc)

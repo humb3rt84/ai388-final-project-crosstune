@@ -52,6 +52,10 @@ internal IDs. This is not proof that other aliases or mistaken groups are absent
 
 ## Before using the requests
 
+- A [blank 10-row human cross-review form](../reports/input-audit-2026-11-22/english_cross_review_blank.csv)
+  places each submitted prompt beside its recording links and possible siblings.
+  Write decisions in a new dated copy; all human decision columns in the
+  generated file are deliberately empty. Never import suggestions as accepted IDs.
 - Read [the PR #7 review](https://github.com/humb3rt84/ai388-final-project-crosstune/pull/7#pullrequestreview-6014176786).
   For generic *Into You*, *Gorilla* and *Grenade*, inspect the 2, 2 and 3 other
   candidate variants. In particular, *Grenade (Michael Meds mix)* also has an
