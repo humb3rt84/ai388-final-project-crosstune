@@ -1,0 +1,14 @@
+{
+  "artifact_type": "pilot_input_audit",
+  "audit_script_sha256": "454dee04c1b297cc70afaf154fd4c58561e5d845c0baa22ecfad70e60145d7b1",
+  "created_at_utc": "2026-11-22T20:02:07.591366+00:00",
+  "files_sha256": {
+    "english_cross_review_blank.csv": "0780931c16dd9e056e06a542d289f7af0015689f51b8d31fab90e74aa0163727",
+    "readiness.json": "21cabe54c684e16e38d485b5ecfacb1b714d6c2bc6f8e44601dc603fd7704ff1"
+  },
+  "mutable_files": [],
+  "python_version": "3.13.13 (main, Apr  7 2026, 18:19:01) [Clang 21.0.0 (clang-2100.0.123.102)]",
+  "schema_version": 1,
+  "tool_sha256": "28c060bc2a6d6fc7a80748e49eb37d6f7a5a79cd34775322ca37f3e339b4bf3e",
+  "tool_version": "0.1.0"
+}

@@ -1,0 +1,140 @@
+{
+  "anchor_present": false,
+  "association_status": {
+    "corroborated_exact": 376,
+    "not_checked_non_song_candidate": 24,
+    "not_corroborated": 400
+  },
+  "candidate_alternatives_for_review_not_gold": {
+    "ashka_en_20261122_04": [
+      {
+        "review_status": "pending",
+        "same_family": true,
+        "song_id": "CT-592338ad8ad6d7581853b2bf",
+        "title": "Into You (Steven Redant club mix)"
+      },
+      {
+        "review_status": "pending",
+        "same_family": true,
+        "song_id": "CT-67df23cc4817d09bf110f1d7",
+        "title": "Into You (Baby Zionov Remix)"
+      }
+    ],
+    "ashka_en_20261122_09": [
+      {
+        "review_status": "pending",
+        "same_family": false,
+        "song_id": "CT-6e894e5d00e8562b21697475",
+        "title": "Gorilla (intro clean)"
+      },
+      {
+        "review_status": "pending",
+        "same_family": true,
+        "song_id": "CT-ff2fa542012965d3e40362d8",
+        "title": "Gorilla (Workout mix by G.G.)"
+      }
+    ],
+    "ashka_en_20261122_10": [
+      {
+        "review_status": "approved",
+        "same_family": true,
+        "song_id": "CT-33f0d1de73236a6535932a3b",
+        "title": "Grenade (Michael Meds mix)"
+      },
+      {
+        "review_status": "pending",
+        "same_family": true,
+        "song_id": "CT-8b1383b10b5e05680f812923",
+        "title": "Grenade (The Hooligans remix)"
+      },
+      {
+        "review_status": "pending",
+        "same_family": true,
+        "song_id": "CT-bf58f8561a39d97a0978ff87",
+        "title": "Grenade (Walmart Soundcheck version) (live)"
+      }
+    ]
+  },
+  "catalog_rows": 800,
+  "family_ids": 677,
+  "family_overlap_between_packets": [],
+  "normalized_identity_collisions": [
+    [
+      "CT-241fa10619b0f54732da6389",
+      "CT-b12e063feb5d789c9e7209db"
+    ],
+    [
+      "CT-0d202e4a3aa5affc7796373e",
+      "CT-a39a2046180573771a0addcb"
+    ]
+  ],
+  "packets": {
+    "EN": {
+      "conditions": {
+        "EN_cmd_EN_title": 10
+      },
+      "family_ids": [
+        "GR-4ca37b00bc542b70c75cdab8",
+        "GR-6448508537f6ca089e5ad26a",
+        "GR-6949fc33251032fc6455c00c",
+        "GR-9968e4d30514cf0ec9cb297b",
+        "GR-9badca3ab213511f70363752",
+        "GR-ac39874d7d8c305b66535557",
+        "GR-dc09fa4a4d9192717f1767e7",
+        "GR-e81f71be8f55d231fe4d09ea",
+        "GR-ef6f7c819765a051f26578bf",
+        "GR-fbf44d4a8485dea1f7e351b0"
+      ],
+      "requests": 10,
+      "selected_artists": 4,
+      "selected_songs": 10
+    },
+    "ES": {
+      "conditions": {
+        "EN_cmd_ES_title": 10,
+        "ES_cmd_ES_title": 10
+      },
+      "family_ids": [
+        "GR-0820b164995dc96cef4e1f50",
+        "GR-5fd4d0c52922c426de2830b2",
+        "GR-77a3adef728954f5b7ada1e9",
+        "GR-9238bc3689a9ba5d334623a6",
+        "GR-aa84712c79afb2147f81844c",
+        "GR-d53d123d085fbcaf61d2b0fb",
+        "GR-d69a18810f77c4e8ddf54ecd",
+        "GR-e28e87c92d2108efea3f4e4a",
+        "GR-ed23835e9d17faee1d08c779",
+        "GR-f31a28ebc74aaed0226d01ca"
+      ],
+      "requests": 20,
+      "selected_artists": 9,
+      "selected_songs": 10
+    }
+  },
+  "recording_mbid_shared_by_pair_ids": {},
+  "review_status": {
+    "approved": 31,
+    "pending": 768,
+    "rejected": 1
+  },
+  "scope": "offline structural audit, not independent human review",
+  "sha256": {
+    "EN_authoring_provenance.json": "e23cc662b8e0f4b26bb7ce94d57cec1aceb1c63732087a5e299ba900b3e5e9f0",
+    "EN_catalog_selection.csv": "b460b14e8063fdb588d14f37784a84e3da28ed17522648aebc77ee8bec9245de",
+    "EN_requests.jsonl": "421a5cef93c34e82afdf17ea0193f2fb893c78e1f1254ac53ce573fd51fed6a0",
+    "ES_authoring_provenance.json": "b807ca11c661464b3b6f9c8a2f96831892ad8a030390ef4f1ec4a53e99b10a48",
+    "ES_catalog_selection.csv": "074c753c4836c5801ac1ac7d0e2ba17f5228fd7081f4628b04960f72944a82bc",
+    "ES_requests.jsonl": "6f5d0fc0ba9c38a65a7e12dfe2d27a1e40b851da65ab495654f8f41437bb3276",
+    "ES_selection_review": "60040eae765d52dbc0dd39ec858b68c28fa78753056b78a4117b14d9658f2327",
+    "collection": "1fcf93d44410de7647b50cb14afdc37063da1be33910e1b48106a6548c22a168",
+    "review": "9b6cf0c5792169dc7bc06498a28ad08898bd52c886d2c899cb117faa2cf582c5"
+  },
+  "source_commit_declared_by_english_packet": "60a6134b9f8d4c25827a23185ed2170b3f29e40d",
+  "status": "NOT_RESEARCH_READY",
+  "title_language_in_review_export": {
+    "en": 31,
+    "es": 5,
+    "unknown": 764
+  },
+  "verified_english_source_catalog_blob": "baffd59e687764d57df4515d657cb020f6dafea3"
+}
