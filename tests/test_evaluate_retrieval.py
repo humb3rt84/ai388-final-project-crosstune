@@ -14,7 +14,7 @@ class MetricsTests(unittest.TestCase):
         for rank in (1, 2, 3, 4, 5, 6, None):
             ids = [str(i) for i in range(6)]
             accepted = {"other"} if rank is None else {"other", str(rank-1)}
-            out = ev.Outcome("q", "f", "EN_cmd_EN_title", "missing", ev.first_rank(ids, accepted))
+            out = ev.Outcome("q", ("f",), "EN_cmd_EN_title", "missing", ev.first_rank(ids, accepted))
             self.assertEqual(out.metric("top1"), int(rank == 1))
             self.assertEqual(out.metric("hit5"), int(rank is not None and rank <= 5))
             self.assertEqual(out.metric("mrr"), 0 if rank is None else 1/rank)
@@ -105,6 +105,24 @@ class EvaluationFlow(unittest.TestCase):
             scores = {r["metric"]:float(r["estimate"]) for r in csv.DictReader(f) if r["axis"] == "overall"}
         self.assertEqual(scores["hit5"], 1/3)
         self.assertEqual(scores["recall5"], 1/6)
+
+    def test_cross_family_gold_connects_uncertainty_units_not_relevant_ids(self):
+        rows = {i: {"accepted_song_ids": g} for i, g in enumerate((["a"], ["a","b"], ["b","c"], ["d"]))}
+        families = {s: {"split_group_id": s.upper()} for s in "abcd"}
+        groups = ev.resampling_clusters(rows, families)
+        self.assertEqual(groups, {"A": ("A","B","C"), "B": ("A","B","C"), "C": ("A","B","C"), "D": ("D",)})
+        self.assertIsNone(ev.first_rank(["c"], rows[0]["accepted_song_ids"]))
+
+    def test_mismatched_prediction_role_or_fictional_run_cannot_be_promoted(self):
+        path = self.rank("exact")
+        for q in self.gold:
+            q.update(writer_id="fixture-writer", reviewer_id="fixture-reviewer",
+                     review_status="approved", source_type="human_authored_declared")
+        self.jsonl("gold.jsonl", self.gold)
+        original = json.loads(path.read_text())
+        for changes in ({"role": "test"}, {"data_kind":"fictional_fixture"}):
+            path.write_text(json.dumps(original | changes))
+            self.assertEqual(self.score(scope="reviewed"), 2)
 
     def test_declared_target_and_family_must_match_reviewed_ids(self):
         self.rank("exact")

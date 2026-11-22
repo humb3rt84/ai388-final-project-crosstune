@@ -15,8 +15,9 @@ model, or turn source metadata into gold.
 2. A full CSV of `song_id,split_group_id,split` (or the catalog itself if it has
    these columns). `split` is `train`, `dev`, `test`, or `distractor`. Related IDs
    must stay together; do not treat a suggested family as adjudicated. Every
-   accepted ID must be in the evaluation split. A gold set spanning unadjudicated
-   families fails rather than picking an arbitrary bootstrap unit.
+   accepted ID must be in the evaluation split. For reviewed alternatives in
+   different families, the scorer resamples the connected families together
+   (transitively). This does not make other family members relevant.
 3. Queries have `example_id,query_text,condition,accepted_song_ids`. Inference
    only needs ID and text. For real scoring use `--scope reviewed`, with
    `writer_id`, distinct `reviewer_id`, `review_status=approved` and
@@ -50,6 +51,26 @@ add its predictions and the matched adapted runs at the same seed, and use the
 same catalog and prompts. Compute by seed first; seeds are not independent
 test sets. Freeze model selection on development data before test inference.
 
+With the [few-shot runner](https://github.com/humb3rt84/ai388-final-project-crosstune/pull/11),
+use the same catalog bytes and the same reviewed split decisions. If the frozen
+catalog already includes `split_group_id` and `split`, pass the catalog itself
+to the scorer's `--families`. Project its two family columns for the adaptation
+steward's `--families` input; do **not** independently regenerate family IDs:
+
+```python
+import csv
+from pathlib import Path
+with Path("freeze/catalog.csv").open(encoding="utf-8-sig", newline="") as src, \
+     Path("freeze/families.csv").open("x", encoding="utf-8", newline="") as out:
+    writer = csv.DictWriter(out, fieldnames=["song_id", "split_group_id"], extrasaction="ignore")
+    writer.writeheader()
+    writer.writerows(csv.DictReader(src))
+```
+
+Keep the role ledger and gold separate from inference. Pass each prediction
+directory's `manifest.json` to the scorer. A declared role that differs from
+the evaluation split, or a fictional run submitted as reviewed, is rejected.
+
 **Prediction contract.** Each run supplies a unique string `method` and
 `catalog_sha256`, `predictions_sha256`, `query_set_sha256` in a JSON manifest
 next to `predictions.jsonl`. SHA-256 is over the exact bytes of the corresponding
@@ -71,8 +92,11 @@ do not compare truncated and full rankings without reporting depth.
 fraction units (multiply by 100 for percentage points). Groups include overall,
 each observed language condition and each observed popularity stratum; an absent
 group is unmeasured, not zero. Estimates are query-weighted. The descriptive
-95% percentile interval samples families with replacement, keeping all their
-requests and both methods' outcomes together. One family has no reported interval.
+95% percentile interval samples family clusters with replacement, keeping all their
+requests and both methods' outcomes together. One cluster has no reported interval.
+`n_families` counts the distinct accepted families in the stratum; `n_clusters`
+counts resampling units. `per_query.jsonl` records both the accepted families
+and cluster membership.
 
 `per_query.jsonl` preserves rankings and labels; `errors.csv` lists **all**
 Top-1 errors with a deterministic description, not a claimed linguistic cause.

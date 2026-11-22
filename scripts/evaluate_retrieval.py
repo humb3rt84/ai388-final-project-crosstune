@@ -124,9 +124,9 @@ def gold_rows(queries, candidates, families, scope, split):
             raise data.DataError(f"{i}: declared target must be an accepted catalog ID")
         if any(families[s]["split"] != split for s in ids):
             raise data.DataError(f"{i}: accepted ID outside evaluation split {split}")
-        if len({families[s]["split_group_id"] for s in ids}) != 1:
-            raise data.DataError(f"{i}: resolve cross-family gold before clustered evaluation")
-        if "split_group_id" in q and q["split_group_id"] != families[ids[0]]["split_group_id"]:
+        primary = q.get("song_id")
+        target_families = {families[s]["split_group_id"] for s in ([primary] if primary else ids)}
+        if "split_group_id" in q and q["split_group_id"] not in target_families:
             raise data.DataError(f"{i}: annotated family disagrees with frozen family")
         for s in ids:
             lang = candidates[s].get("title_language")
@@ -155,14 +155,37 @@ def gold_rows(queries, candidates, families, scope, split):
         raise data.DataError("Reviewed final test requires all three conditions")
 
 
+def resampling_clusters(queries, families):
+    """Connect families that share an ambiguous request, without expanding its gold."""
+    parents = {}
+
+    def root(group):
+        parents.setdefault(group, group)
+        while parents[group] != group:
+            parents[group] = parents[parents[group]]
+            group = parents[group]
+        return group
+
+    for q in queries.values():
+        selected = [families[s]["split_group_id"] for s in q["accepted_song_ids"]]
+        for group in selected:
+            a, b = root(selected[0]), root(group)
+            parents[max(a, b)] = min(a, b)
+    members = defaultdict(list)
+    for group in sorted(parents):
+        members[root(group)].append(group)
+    return {group: tuple(members[root(group)]) for group in parents}
+
+
 @dataclass(frozen=True)
 class Outcome:
     example_id: str
-    family: str
+    family: tuple[str, ...]
     condition: str
     popularity: str
     rank: int | None
     recall5: float = 0.
+    accepted_families: tuple[str, ...] = ()
 
     def metric(self, name):
         if name == "top1":
@@ -207,14 +230,15 @@ def metric_table(method, outcomes, baseline, reps, seed):
                             ("popularity", result.popularity)):
             strata[axis, level].append(i)
     for (axis, level), ids in sorted(strata.items()):
+        n_families = len({family for i in ids for family in outcomes[i].accepted_families})
         for metric in ("top1", "hit5", "recall5", "mrr"):
             clusters = defaultdict(list)
             for i in ids:
                 difference = outcomes[i].metric(metric) - (baseline[i].metric(metric) if baseline else 0)
                 clusters[outcomes[i].family].append(difference)
             point, lo, hi = summarize(clusters, reps, seed)
-            yield dict(method=method, axis=axis, level=level, n_queries=len(ids), n_families=len(clusters),
-                       metric=metric, estimate=point, ci_low=lo, ci_high=hi)
+            yield dict(method=method, axis=axis, level=level, n_queries=len(ids), n_families=n_families,
+                       n_clusters=len(clusters), metric=metric, estimate=point, ci_low=lo, ci_high=hi)
 
 
 def chart(table, scope, axis, *, delta=False):
@@ -258,12 +282,17 @@ def score(args):
             raise data.DataError("Popularity file contains unknown catalog IDs")
         groups = {k: data.text_value(r["popularity_group"], "popularity_group") for k, r in rows.items()}
     csha, qsha = sha(args.catalog), query_digest(queries)
+    clusters = resampling_clusters(queries, families)
     reports, events, inputs, errors = {}, [], {}, []
     for path in args.run:
         manifest = data.read_json(path)
         name = data.text_value(manifest.get("method"), "method")
         if name in reports:
             raise data.DataError(f"Duplicate method label: {name}")
+        if manifest.get("role", args.split) != args.split:
+            raise data.DataError(f"{name}: prediction role disagrees with evaluation split")
+        if args.scope == "reviewed" and manifest.get("data_kind", "reviewed") != "reviewed":
+            raise data.DataError(f"{name}: non-reviewed prediction run cannot be reported as reviewed")
         predictions = path.parent / "predictions.jsonl"
         if (manifest.get("catalog_sha256") != csha or manifest.get("query_set_sha256") != qsha
                 or manifest.get("predictions_sha256") != sha(predictions)):
@@ -276,22 +305,25 @@ def score(args):
             ids = q["accepted_song_ids"]
             ranked = checked_ids(pred[i].get("ranked_song_ids"), candidates, f"{name}/{i}", allow_empty=True)
             rank = first_rank(ranked, set(ids))
-            family = families[ids[0]]["split_group_id"]
+            target_families = sorted({families[s]["split_group_id"] for s in ids})
+            family = clusters[target_families[0]]
             pop = stratum(ids, groups)
             recall = len(set(ranked[:5]) & set(ids)) / len(ids)
-            outcomes[i] = Outcome(i, family, q["condition"], pop, rank, recall)
+            outcomes[i] = Outcome(i, family, q["condition"], pop, rank, recall, tuple(target_families))
             error = ("correct" if rank == 1 else "abstained" if not ranked else
-                     "wrong_version_or_family_member" if families[ranked[0]]["split_group_id"] == family else
+                     "wrong_version_or_family_member" if families[ranked[0]]["split_group_id"] in target_families else
                      "wrong_song_same_artist" if candidates[ranked[0]]["primary_artist"] in
                      {candidates[s]["primary_artist"] for s in ids} else "wrong_artist")
             row = dict(example_id=i, method=name, condition=q["condition"], popularity_group=pop,
-                       family=family, query_text=q["query_text"], accepted_song_ids=ids,
+                       family=target_families[0] if len(target_families) == 1 else None,
+                       accepted_families=target_families, resampling_cluster=list(family),
+                       query_text=q["query_text"], accepted_song_ids=ids,
                        ranked_song_ids=ranked, first_accepted_rank=rank, error_category=error)
             events.append(row)
             if error != "correct":
-                errors.append({k: row[k] for k in ("example_id", "method", "condition", "family",
+                errors.append({k: row[k] for k in ("example_id", "method", "condition",
                                                   "query_text", "error_category")} |
-                              {"top1_song_id": ranked[0] if ranked else "",
+                              {"accepted_families": json.dumps(target_families), "top1_song_id": ranked[0] if ranked else "",
                                "accepted_song_ids": json.dumps(ids), "first_accepted_rank": rank})
         reports[name] = outcomes
         inputs[name] = {"manifest_sha256": sha(path), "predictions_sha256": sha(predictions)}
@@ -301,7 +333,7 @@ def score(args):
     gains = [row for name, obs in reports.items() if args.baseline and name != args.baseline
              for row in metric_table(name, obs, reports[args.baseline], args.bootstrap, args.seed)]
     cols = list(table[0])
-    errcols = ("example_id", "method", "condition", "family", "query_text", "error_category",
+    errcols = ("example_id", "method", "condition", "accepted_families", "query_text", "error_category",
                "top1_song_id", "accepted_song_ids", "first_accepted_rank")
     scope_label = f"{args.scope} / {args.split}"
     charts = {"condition_top1.svg": chart(table, scope_label, "condition")}
@@ -316,7 +348,8 @@ def score(args):
             "scope": args.scope, "split": args.split, "catalog_sha256": csha, "catalog_size": len(candidates),
             "families_sha256": sha(args.families), "gold_sha256": sha(args.gold), "query_set_sha256": qsha,
             "popularity_sha256": sha(args.popularity) if args.popularity else None,
-            "runs": inputs, "paired_reference": args.baseline, "bootstrap_unit": "song family",
+            "runs": inputs, "paired_reference": args.baseline,
+            "bootstrap_unit": "song family; families linked by a shared accepted set are resampled together",
             "bootstrap_repetitions": args.bootstrap, "bootstrap_seed": args.seed,
             "human_review": "Declarations only; never inferred by this program.",
         })
