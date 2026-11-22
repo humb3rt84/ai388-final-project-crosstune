@@ -31,6 +31,12 @@ scores are computed. The checks intentionally understand the IDs/paired format
 of these two dated packets. They do not claim to validate every future authoring
 format or identify a song by listening.
 
+The [vector figure](../reports/pilot-coverage-2026-11-22/coverage.svg) and its
+[counts and denominators](../reports/pilot-coverage-2026-11-22/counts.csv) are
+descriptive material for the dataset section or slides, **not model results**.
+Regenerate from the verified audit with `python scripts/figure_pilot_coverage.py
+--bundle reports/input-audit-2026-11-22 --out /tmp/crosstune-coverage-new`.
+
 | Unit | Observed | Interpretation |
 | --- | ---: | --- |
 | Catalog artist-title IDs / proposed families | 800 / 677 | Families are not all human-adjudicated. |

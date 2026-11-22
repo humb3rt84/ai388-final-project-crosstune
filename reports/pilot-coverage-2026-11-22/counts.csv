@@ -1,0 +1,10 @@
+panel,category,n,denominator
+Catalog associations,corroborated_exact,376,800
+Catalog associations,not_corroborated,400,800
+Catalog associations,not_checked_non_song_candidate,24,800
+Catalog votes (one reviewer),approved,31,800
+Catalog votes (one reviewer),pending,768,800
+Catalog votes (one reviewer),rejected,1,800
+Pilot requests (not a test set),EN_cmd_EN_title,10,30
+Pilot requests (not a test set),EN_cmd_ES_title,10,30
+Pilot requests (not a test set),ES_cmd_ES_title,10,30
