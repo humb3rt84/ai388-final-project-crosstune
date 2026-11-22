@@ -5,7 +5,35 @@ Use [popularity.csv](../data/listenbrainz-popularity-v1/popularity.csv) as a
 row per artist–title ID, including unknown counts. The primary quantity is
 `total_user_count`: the number of distinct ListenBrainz users reported for
 one recording. `total_listen_count` counts plays instead; it is not a fallback
-for a missing listener count. Neither measure is a model score.
+for a missing listener count. Counting each listener once reduces the influence
+of repeat plays. Neither measure is a model score.
+
+## Measured snapshot: 2026-11-22 UTC
+
+The grouping procedure was committed in `a1b386b` before the full collection.
+Eight anonymous POSTs of 100 IDs each returned HTTP 200, with 100 distinct
+recording rows per batch, from 20:00:53 to 20:01:00 UTC. All 800 IDs were
+returned. **Returning an ID did not guarantee a count.**
+
+| Population | Listener count present | Low | High | Missing | Unclassified |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Frozen catalog (800) | 548/800 (68.5%) | 129 | 129 | 252 | 290 |
+| Grouping pool (328) | 258/328 (78.7%) | 129 | 129 | 70 | 0 |
+
+The two middle pool values were 197 and 199 listeners, giving a cutoff of
+**198**; no recording tied at the cutoff. Elsewhere in the observed pool, 82
+rows shared their count with another row (210 distinct values among 258 rows).
+All 252 missing catalog rows had two explicit nulls, not zero, and no count
+of zero was returned. All 290 catalog rows marked `unclassified` had counts
+but were outside the predefined pool. Ninety-three of the missing anchors
+had multiple candidate recordings; this is not evidence that all versions
+are unlistened-to.
+
+Only 16/20 primary artists have observed pool recordings on both sides of the
+cutoff. All six observed Adele anchors were high (six of eight eligible had
+counts); Sebastián Yatra had 18 low and two high (20 of 21 had counts). The
+complete per-artist denominators are in `summary.json`. This imbalance limits
+within-artist comparisons even before any held-out requests are selected.
 
 ## Frozen population and rule (v1)
 
@@ -35,8 +63,9 @@ Use the frozen `popularity_group` labels unchanged across methods, language
 conditions and query subsets. Do not refit on accepted answers, switch measures
 after seeing results, or infer which of several accepted songs the user meant.
 A request whose accepted IDs span different groups is not a fifth song group;
-the evaluator must handle that case separately. A changed catalog or pool
-requires a separately named freeze before scoring.
+the evaluator must handle that case separately. A song ID absent from this
+sidecar indicates a join/version error, not a returned null. A changed catalog
+or pool requires a separately named freeze before scoring.
 
 ## What is in the files?
 
@@ -77,7 +106,11 @@ python3 -m unittest discover -s tests -p 'test_listenbrainz_popularity.py' -v
 
 `verify` checks internal reproducibility, not a third-party signature. Only a
 collector with the private cache can verify the raw response hashes directly.
-A new live collection may legitimately return different counts.
+A new live collection may legitimately return different counts. The collection
+above used Python 3.13.13, `--out data/listenbrainz-popularity-v1` and
+`--cache data/cache/listenbrainz-popularity-v1.sqlite3`. Replaying those cached
+responses with `--offline` reproduced both published files byte for byte. CSV
+SHA-256: `1b1e6c1c6a39abc01405f067897305b195ff868b7a12ad46350c072a521f0248`.
 
 The [recording popularity API](https://listenbrainz.readthedocs.io/en/latest/users/api/popularity.html#post--1-popularity-recording)
 accepts `POST https://api.listenbrainz.org/1/popularity/recording` with a JSON

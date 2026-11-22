@@ -2,6 +2,7 @@ import io
 import json
 import shutil
 import sqlite3
+import statistics
 import unittest
 from contextlib import closing
 from unittest.mock import Mock, patch
@@ -226,3 +227,26 @@ class GroupingTests(unittest.TestCase):
             self.assertEqual(row[k], "")
         with self.assertRaisesRegex(ValueError, "incomplete"):
             pop.snapshot_bytes([pop.Song("s", "artist", mid(1), 1, True)], {})
+
+
+class FrozenSnapshotTests(LocalFiles):
+    def test_v1_join_hash_cutoff_and_published_summary_without_cache(self):
+        with patch.object(lb, "Client", side_effect=AssertionError("no network")):
+            pop.verify(pop.SNAPSHOT)
+        raw = (pop.SNAPSHOT / "popularity.csv").read_bytes()
+        self.assertEqual(lb.sha256(raw), "1b1e6c1c6a39abc01405f067897305b195ff868b7a12ad46350c072a521f0248")
+        rows = pop.csv_rows(raw)
+        self.assertEqual(len(rows), len({r["song_id"] for r in rows}))
+        self.assertEqual(len(rows), 800)
+        eligible = [r for r in rows if r["in_grouping_pool"] == "1"]
+        observed = [int(r["total_user_count"]) for r in eligible if r["total_user_count"] != ""]
+        self.assertEqual((len(eligible), len(observed), statistics.median(observed)), (328, 258, 198))
+
+    def test_relabelled_csv_is_rejected_not_refitted(self):
+        raw = (pop.SNAPSHOT / "popularity.csv").read_bytes()
+        changed = raw.replace(b",high,above_median", b",low,below_median", 1)
+        self.assertNotEqual(raw, changed)
+        (self.dir / "popularity.csv").write_bytes(changed)
+        shutil.copyfile(pop.SNAPSHOT / "summary.json", self.dir / "summary.json")
+        with self.assertRaisesRegex(ValueError, "do not match"):
+            pop.verify(self.dir)
