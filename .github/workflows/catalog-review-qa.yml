@@ -13,6 +13,7 @@ on:
       - 'tests/test_few_shot_adaptation.py'
       - 'scripts/reconcile_pilot.py'
       - 'scripts/retrieval_baselines.py'
+      - 'tests/test_evaluate_retrieval.py'
       - 'scripts/analyze_frozen_retrieval.py'
       - 'tests/test_analyze_frozen_retrieval.py'
       - 'docs/retrieval-evaluation.md'
