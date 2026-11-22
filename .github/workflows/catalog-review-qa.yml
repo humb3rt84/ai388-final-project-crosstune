@@ -4,6 +4,9 @@ on:
     paths:
       - '.github/workflows/catalog-review-qa.yml'
       - 'prepare_data.py'
+      - 'scripts/adaptation_freeze.py'
+      - 'scripts/few_shot_adaptation.py'
+      - 'tests/test_few_shot_adaptation.py'
       - 'scripts/reconcile_pilot.py'
       - 'scripts/retrieval_baselines.py'
       - 'tests/test_retrieval_baselines.py'
