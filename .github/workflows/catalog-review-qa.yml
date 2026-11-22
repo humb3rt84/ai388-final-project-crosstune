@@ -24,6 +24,8 @@ on:
       - 'scripts/listenbrainz_popularity.py'
       - 'tests/test_listenbrainz_popularity.py'
       - 'data/listenbrainz-popularity-v1/**'
+      - 'reports/propuesta-800-listenbrainz-2026-11-22/**'
+      - 'tests/test_complete_popularity_snapshot.py'
       - 'data/pilot-review-v1/**'
       - 'data/pilot-review-followup-2026-11-14/**'
       - 'tests/test_pilot_review_followup.py'
