@@ -94,6 +94,26 @@ class EvaluationFlow(unittest.TestCase):
         self.assertEqual(self.score(scope="reviewed"), 2)
         self.assertFalse((self.root / "report").exists())
 
+    def test_positive_reviewed_path_and_multiple_relevant_items(self):
+        self.rank("exact")
+        for q in self.gold:
+            q.update(writer_id="fixture-writer", reviewer_id="fixture-reviewer",
+                     review_status="approved", source_type="human_authored_declared")
+        self.jsonl("gold.jsonl", self.gold)
+        self.assertEqual(self.score(scope="reviewed"), 0)
+        with (self.root/"report/metrics.csv").open() as f:
+            scores = {r["metric"]:float(r["estimate"]) for r in csv.DictReader(f) if r["axis"] == "overall"}
+        self.assertEqual(scores["hit5"], 1/3)
+        self.assertEqual(scores["recall5"], 1/6)
+
+    def test_declared_target_and_family_must_match_reviewed_ids(self):
+        self.rank("exact")
+        for field, wrong in (("song_id","c"), ("split_group_id","luz")):
+            self.gold[1][field] = wrong
+            self.jsonl("gold.jsonl", self.gold)
+            self.assertEqual(self.score(), 2)
+            del self.gold[1][field]
+
     def test_specific_version_never_accepts_siblings_by_default(self):
         self.rank("exact")
         self.gold[1]["accepted_song_ids"] = ["a", "b"]

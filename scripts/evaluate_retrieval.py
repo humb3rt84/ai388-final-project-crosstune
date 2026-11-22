@@ -120,10 +120,14 @@ def gold_rows(queries, candidates, families, scope, split):
         if not isinstance(condition, str) or condition not in data.CONDITIONS:
             raise data.DataError(f"{i}: unknown condition")
         ids = checked_ids(q.get("accepted_song_ids"), candidates, f"{i}: accepted_song_ids")
+        if "song_id" in q and q["song_id"] not in ids:
+            raise data.DataError(f"{i}: declared target must be an accepted catalog ID")
         if any(families[s]["split"] != split for s in ids):
             raise data.DataError(f"{i}: accepted ID outside evaluation split {split}")
         if len({families[s]["split_group_id"] for s in ids}) != 1:
             raise data.DataError(f"{i}: resolve cross-family gold before clustered evaluation")
+        if "split_group_id" in q and q["split_group_id"] != families[ids[0]]["split_group_id"]:
+            raise data.DataError(f"{i}: annotated family disagrees with frozen family")
         for s in ids:
             lang = candidates[s].get("title_language")
             if lang and lang != data.CONDITIONS[condition][1]:
