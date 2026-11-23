@@ -1,0 +1,13 @@
+{
+  "model_id": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+  "model_revision": "e8f8c211226b894fcb81acc59f3b34ba3efd5f42",
+  "max_seq_length": 128,
+  "normalize_embeddings": true,
+  "embedding_precision": "float32",
+  "catalog_text_template": "{title} by {primary_artist}",
+  "query_text_processing": "preserve submitted text",
+  "similarity": "dot_product_of_normalized_embeddings",
+  "ranking_depth": "full_catalog",
+  "tie_break": "ascending song_id",
+  "batch_size": 32
+}
