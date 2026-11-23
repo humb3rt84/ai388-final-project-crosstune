@@ -1,0 +1,22 @@
+{
+  "artifact_type": "complete_popularity_proposal",
+  "base_popularity_sha256": "1b1e6c1c6a39abc01405f067897305b195ff868b7a12ad46350c072a521f0248",
+  "catalog_sha256": "1fcf93d44410de7647b50cb14afdc37063da1be33910e1b48106a6548c22a168",
+  "created_at_utc": "2026-11-22T21:50:41.787781+00:00",
+  "files_sha256": {
+    "manual-review-humberto.csv": "abe7fb5bfad743bdab243ed7adf6e406980df7cb575191f408cd8d8e5b8426e4",
+    "manual-review-queue.csv": "7f06b21dc08d78485e3bfbb600a0a13bde7c1755cc6108510a7e99b1930ca9cd",
+    "popularidad_800_sin_vacios.csv": "d19689894b9bb9ab7b972c41c98ce476dfd7ec0010803039888867780030b29a",
+    "reconsulta.csv": "2457380a72cb5f8f115038c0912c251f846d2074bf51351e42b56b7f72606629",
+    "resumen.json": "6813cf0536b13fdd1e72aafa9fdb69bc72be290b0f4dbbdda0c5f32f1f06996f",
+    "sustituciones.csv": "12ccfd32e8fd0c7638f6c02e48a6ae3e630ae3ff850a4e46b4c31a9caa16ff83"
+  },
+  "mutable_files": [],
+  "provider": "ListenBrainz",
+  "python_version": "3.13.13 (main, Apr  7 2026, 18:19:01) [Clang 21.0.0 (clang-2100.0.123.102)]",
+  "schema_version": 1,
+  "script_sha256": "36daacf7a239d0dcd449bbfbd4cf4773412d89406fce2204e83eed76337af202",
+  "seed": "CrossTune-local-800-v1",
+  "tool_sha256": "28c060bc2a6d6fc7a80748e49eb37d6f7a5a79cd34775322ca37f3e339b4bf3e",
+  "tool_version": "0.1.0"
+}
