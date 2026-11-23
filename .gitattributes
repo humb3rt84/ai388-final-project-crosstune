@@ -1,3 +1,4 @@
 # Dataset manifests hash exact bytes; disable checkout line-ending conversion.
 data/** -text
 reports/propuesta-800-listenbrainz-2026-11-22/** -text
+scripts/propose_complete_popularity.py -text

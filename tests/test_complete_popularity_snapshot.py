@@ -17,6 +17,15 @@ def read_csv(path):
 class CompletePopularitySnapshotTests(unittest.TestCase):
     def test_hashes_and_exact_input_snapshots(self):
         manifest = json.loads((BUNDLE / "manifest.json").read_text(encoding="utf-8"))
+        self.assertEqual(set(manifest["files_sha256"]), {
+            "popularidad_800_sin_vacios.csv", "sustituciones.csv", "reconsulta.csv",
+            "resumen.json", "manual-review-queue.csv", "manual-review-humberto.csv",
+        })
+        self.assertEqual(manifest["mutable_files"], [])
+        self.assertEqual(
+            hashlib.sha256((ROOT / "scripts/propose_complete_popularity.py").read_bytes()).hexdigest(),
+            manifest["script_sha256"],
+        )
         for name, digest in manifest["files_sha256"].items():
             with self.subTest(name=name):
                 self.assertEqual(hashlib.sha256((BUNDLE / name).read_bytes()).hexdigest(), digest)
@@ -48,6 +57,8 @@ class CompletePopularitySnapshotTests(unittest.TestCase):
         self.assertEqual({row["song_id"] for row in rechecks}, missing)
         self.assertEqual(len(rechecks), 252)
         self.assertTrue(all(row["check_status"] == "returned_null" for row in rechecks))
+        for item in rechecks:
+            self.assertEqual(item["recording_mbid"], base[item["song_id"]]["recording_mbid"])
         for sid in set(catalog) - missing:
             row, original = proposed[sid], base[sid]
             self.assertEqual(row["popularity"], original["total_user_count"])
@@ -58,6 +69,9 @@ class CompletePopularitySnapshotTests(unittest.TestCase):
         for item in ledger:
             row = proposed[item["proposed_song_id"]]
             old = catalog[item["removed_song_id"]]
+            self.assertEqual(item["removed_title"], old["title"])
+            self.assertEqual(item["primary_artist"], old["primary_artist"])
+            self.assertEqual(item["removed_recording_mbid"], base[item["removed_song_id"]]["recording_mbid"])
             self.assertEqual(row["primary_artist_mbid"], old["primary_artist_mbid"])
             self.assertEqual(row["recording_mbid"], item["proposed_recording_mbid"])
             self.assertEqual(row["title"], item["proposed_title"])

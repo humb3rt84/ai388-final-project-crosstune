@@ -27,10 +27,67 @@ archived MusicBrainz identity pages, in deterministic hash order, with the
 prespecified Callaíta recording as an exception. Numeric counts come from the
 ListenBrainz recording endpoint. Choosing only recordings with counts introduces
 selection bias; a count does not establish song eligibility or identity.
-The private response and metadata caches and the original local generation
-script are not included. The author verified the snapshot against those caches
-locally; the repository tests verify published bytes and internal relationships,
-not independent authenticity of the underlying API responses.
+The original [generator](../scripts/propose_complete_popularity.py) is included;
+the private response and metadata caches are not. The repository tests verify
+published bytes and internal relationships, not independent authenticity of
+the underlying API responses.
+
+## Reproducing the original proposal
+
+The original generator is preserved byte-for-byte, and its SHA-256 is recorded
+as `script_sha256` in the proposal manifest. It requires the following inputs:
+
+* The tracked collection manifest and catalog: `data/collection-v1/manifest.json`
+  (SHA-256 `443c438731cb4331d447e40211025af8cc6e7064cbd8215920f33fc590407ac9`)
+  and `catalog_candidates.csv` (SHA-256 in the proposal manifest). The collection
+  manifest identifies the sampled MusicBrainz page URLs, artists, offsets,
+  retrieval times and response hashes. `resumen.json` records the receipts used
+  for each artist. These archived page responses must be supplied separately.
+* The tracked frozen `data/listenbrainz-popularity-v1` snapshot and
+  `data/curation-v2/research_candidates.csv`, checked by the existing verifier.
+  Supply the archived ListenBrainz caches
+  `lb-exact-missing-recheck-20261122-2126.sqlite3` and
+  `complete-proposal-v1-candidates.sqlite3` separately.
+* The original `reports/popularity-design-2026-11-22` support bundle, whose
+  manifest SHA-256 is `bd19c7a59e04a1a21037a246114393647900d9e1aa55142abb0e483775d3e44c`,
+  and `reports/listenbrainz-callaita-2026-11-22`, whose manifest SHA-256 is
+  `a88978ce14bca260ad448e36fefeea3cdfe2f6ba25c1b062eb1bc35d806b552e`.
+  These separate local bundles are not included. The generator verifies their
+  contents against their manifests; the first supplies pilot target IDs and the
+  second supplies the Callaíta identity.
+
+In a separate checkout, place those two complete support bundles at the
+specified report paths and supply the two cache directories:
+
+```sh
+python3 scripts/propose_complete_popularity.py --offline \
+  --cache /path/to/listenbrainz-cache \
+  --metadata-cache /path/to/archived-musicbrainz-pages \
+  --out /path/to/new-proposal
+python3 scripts/propose_complete_popularity.py --verify \
+  --cache /path/to/listenbrainz-cache --out /path/to/new-proposal
+```
+
+`--offline` requires the original cached observations, not current live
+responses. The generated four core files match this snapshot when the original
+inputs are available; the generated manifest has a new creation timestamp and
+does not include the two later manual-review files. Those were added after
+generation and are hashed by this proposal's current manifest. Without the
+external bundles and caches a fresh clone alone cannot reproduce the snapshot.
+
+For each artist, the generator excludes video-flagged records, records whose
+first artist credit differs, titles flagged by its non-song filters, original
+IDs and recording candidates, and existing family suggestions. Ambiguous
+metadata for an MBID is excluded. It orders eligible candidates by
+SHA-256 of UTF-8 `CrossTune-local-800-v1|artist_mbid|recording_mbid`, then
+MBID; the specified Bad Bunny/Callaíta MBID takes precedence if eligible.
+Candidates are accepted only with an observed nonnegative listener count and
+unique proposed ID, MBID and family. Vacancies are paired with selections in
+old-song-ID order within each artist. A proposed song ID is `CT-` plus the first
+24 hex characters of SHA-256 over Python's UTF-8 JSON serialization
+(`ensure_ascii=False`) of `[artist_mbid, normalized_title]`; normalization is
+NFC, casefolding, and whitespace collapsing. Family suggestions are not
+reviewed families and do not establish recording identity.
 
 ## Human review required
 
@@ -55,11 +112,21 @@ independently verified source check or an Ashka review. The original blank
 queue remains intact. These decisions do not revise pilot requests or splits.
 The `en_es` title-language value records the reviewer's judgment that a title
 is valid in both English and Spanish; a later single-language assignment is
-not implied. Title language is not vocal language.
+not implied. The current EN/ES pipeline requires a single matching language
+for an accepted song and does not accept `en_es` as an experiment language.
+Keep this judgment in the review record and exclude the ambiguous entry from
+role assignment until both reviewers agree on a single experiment label or
+approve a separately tested change to the protocol. Do not duplicate the song
+across conditions or roles automatically. Title language is not vocal language.
 
 The new table does **not** contain high/low groups. The threshold and groups
 from #10 are tied to the old candidate pool and must not be copied to the
 alternative. Agree on and freeze a grouping method separately before analysis.
+Before adoption, the team must also agree on eligibility rules and review the
+remaining 237 replacements (including potentially spoken, instrumental,
+interlude and live/video material), adjudicate version identity and families,
+and decide what to do with the three affected pilot requests. No replacement
+inherits a request, label, split or approval from a removed song.
 
 ```sh
 python3 -m unittest discover -s tests -p 'test_complete_popularity_snapshot.py' -v

@@ -4,6 +4,8 @@
   "catalog_sha256": "1fcf93d44410de7647b50cb14afdc37063da1be33910e1b48106a6548c22a168",
   "created_at_utc": "2026-11-22T21:50:41.787781+00:00",
   "files_sha256": {
+    "manual-review-humberto.csv": "abe7fb5bfad743bdab243ed7adf6e406980df7cb575191f408cd8d8e5b8426e4",
+    "manual-review-queue.csv": "7f06b21dc08d78485e3bfbb600a0a13bde7c1755cc6108510a7e99b1930ca9cd",
     "popularidad_800_sin_vacios.csv": "d19689894b9bb9ab7b972c41c98ce476dfd7ec0010803039888867780030b29a",
     "reconsulta.csv": "2457380a72cb5f8f115038c0912c251f846d2074bf51351e42b56b7f72606629",
     "resumen.json": "6813cf0536b13fdd1e72aafa9fdb69bc72be290b0f4dbbdda0c5f32f1f06996f",
