@@ -1,0 +1,9 @@
+{
+  "author": "humberto",
+  "authoring_date_local": "2026-11-22",
+  "authoring_method": "Human-authored in chat with assistant-provided song list and language instructions; texts transcribed verbatim.",
+  "intended_use": "candidate target training requests",
+  "status": "provisional",
+  "review": "The author approved the three proposed catalog entries in a prior guided review. Independent request review, alternative acceptable IDs, catalog adoption, family and split assignments remain pending.",
+  "notes": "The requests do not include artist names; ambiguity and acceptable alternatives require review. The specified song IDs express the intended songs and are not independently adjudicated complete gold sets. Training and evaluation have not been performed."
+}

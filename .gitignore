@@ -27,3 +27,16 @@ data/english-title-requests-2026-11-22/*
 !data/english-title-requests-2026-11-22/authoring_provenance.json
 !data/english-title-requests-2026-11-22/catalog_selection.csv
 !data/english-title-requests-2026-11-22/requests.jsonl
+
+# Candidate intake only; do not include local reviewer notes or caches.
+!data/target-request-candidates-2026-11-22/
+data/target-request-candidates-2026-11-22/**
+!data/target-request-candidates-2026-11-22/README.md
+!data/target-request-candidates-2026-11-22/pares-para-revision.csv
+!data/target-request-candidates-2026-11-22/procedencia.json
+!data/target-request-candidates-2026-11-22/solicitudes-candidatas.jsonl
+!data/target-request-candidates-2026-11-22/sources/
+!data/target-request-candidates-2026-11-22/sources/entrega-22-pares.txt
+!data/target-request-candidates-2026-11-22/sources/plantilla-22-canciones.csv
+!data/target-request-candidates-2026-11-22/sources/target-requests-humberto-2026-11-22-batch-01.jsonl
+!data/target-request-candidates-2026-11-22/sources/target-requests-humberto-2026-11-22-batch-01-provenance.json
