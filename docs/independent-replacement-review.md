@@ -8,6 +8,41 @@ are unchanged. The queue's `review_sources` are provenance for the **removed**
 entries, not independent evidence about the proposed replacements; three source
 records are local and not included in the repository.
 
+## Proposed experiment catalog
+
+We propose using the **specific 800-row alternative in #14** as the candidate
+catalog for the experiment, subject to team agreement and the reviews below.
+The [complete candidate table](../reports/propuesta-800-listenbrainz-2026-11-22/popularidad_800_sin_vacios.csv)
+includes IDs, titles, artists, recording MBIDs, listener counts, row origin and
+source-response hashes. Its SHA-256 is
+`d19689894b9bb9ab7b972c41c98ce476dfd7ec0010803039888867780030b29a`.
+It contains 548 original entries and 252 different proposed recordings, with
+800/800 observed ListenBrainz distinct-listener counts. This is a proposed
+candidate pool, not 800 verified eligible songs or a final frozen benchmark.
+Selecting only entries with observed counts can bias the sample.
+
+Our proposed next steps are:
+
+1. Ashka independently reviews the 15 overlapping replacements, starting with
+   the three below; reconcile her decisions with Humberto's afterward.
+2. Audit the other 237 replacements and retained candidates under the agreed
+   eligibility and identity rules; resolve unsuitable records and `Piano`
+   before freezing any final catalog. Changes would create a new version and
+   could change 800/800 coverage.
+3. If this exact candidate pool is retained, preserve the original three
+   English pilot requests unchanged but **exclude them from runs using this
+   pool**, because their accepted IDs are absent. Do not assign their labels
+   to different songs. New replacement requests, if desired, need new
+   authorship and review. All 20 Spanish-pilot accepted IDs and the other
+   seven English-pilot accepted IDs appear in this candidate table; that
+   presence alone does not establish their eligibility or split.
+4. Agree on and freeze a full catalog, reviewed song families, separate
+   train/dev/test roles, and popularity grouping before evaluation. Do not
+   reuse the old catalog's popularity cutoffs without a new decision.
+
+This proposes a starting point for agreement, not a unilateral decision or
+authorization to score; the held-out evaluation remains untouched.
+
 ## Start with the three English pilot targets
 
 The proposed recordings below are different songs, not alternate IDs for the
