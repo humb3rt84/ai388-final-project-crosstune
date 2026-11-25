@@ -1,0 +1,50 @@
+{"example_id":"harias_target_20261122_01_es","query_text":"Reproduce 5 para las doce","condition":"ES_cmd_ES_title","intended_song_id":"CT-6c50cd90f51033a4f47f9b62"}
+{"example_id":"harias_target_20261122_01_en","query_text":"Play 5 pa' las 12","condition":"EN_cmd_ES_title","intended_song_id":"CT-6c50cd90f51033a4f47f9b62"}
+{"example_id":"harias_target_20261122_02_en","query_text":"Let me hear the song anos luz","condition":"EN_cmd_ES_title","intended_song_id":"CT-4bda8c3c18868771995da5f7"}
+{"example_id":"harias_target_20261122_02_es","query_text":"Tocame Años luz","condition":"ES_cmd_ES_title","intended_song_id":"CT-4bda8c3c18868771995da5f7"}
+{"example_id":"harias_target_20261122_03_en","query_text":"Play Es tarde","condition":"EN_cmd_ES_title","intended_song_id":"CT-a127b5cee9193337866a8705"}
+{"example_id":"harias_target_20261122_03_es","query_text":"Toca Es tarde","condition":"ES_cmd_ES_title","intended_song_id":"CT-a127b5cee9193337866a8705"}
+{"example_id":"harias_target_20261122_04_es","query_text":"Oye, ponme \"HOY COBRÉ\" de Bad Bunny.","condition":"ES_cmd_ES_title","intended_song_id":"CT-6e3a10ff5fb530ad22986e81"}
+{"example_id":"harias_target_20261122_04_en","query_text":"Hey, put on \"HOY COBRÉ\" by Bad Bunny.","condition":"EN_cmd_ES_title","intended_song_id":"CT-6e3a10ff5fb530ad22986e81"}
+{"example_id":"harias_target_20261122_05_es","query_text":"Quiero escuchar \"El mismo aire\".","condition":"ES_cmd_ES_title","intended_song_id":"CT-387a6f7dd0bbb8fc35917ee0"}
+{"example_id":"harias_target_20261122_05_en","query_text":"I want to hear \"El mismo aire.\"","condition":"EN_cmd_ES_title","intended_song_id":"CT-387a6f7dd0bbb8fc35917ee0"}
+{"example_id":"harias_target_20261122_06_es","query_text":"Reproduce \"Corazón profundo\" de Carlos Vives, por favor.","condition":"ES_cmd_ES_title","intended_song_id":"CT-09d89d6cbdbc71b5ef87d1ff"}
+{"example_id":"harias_target_20261122_06_en","query_text":"Can you play \"Corazón profundo\" by Carlos Vives?","condition":"EN_cmd_ES_title","intended_song_id":"CT-09d89d6cbdbc71b5ef87d1ff"}
+{"example_id":"harias_target_20261122_07_es","query_text":"Pon la de Juanes que se llama \"Para tu amor\".","condition":"ES_cmd_ES_title","intended_song_id":"CT-cf198baeb179cf761e30877a"}
+{"example_id":"harias_target_20261122_07_en","query_text":"Play that Juanes song called \"Para tu amor.\"","condition":"EN_cmd_ES_title","intended_song_id":"CT-cf198baeb179cf761e30877a"}
+{"example_id":"harias_target_20261122_08_es","query_text":"Ponme \"MI EX TENÍA RAZÓN\".","condition":"ES_cmd_ES_title","intended_song_id":"CT-bb82965b2f299f5a3f2e851a"}
+{"example_id":"harias_target_20261122_08_en","query_text":"Queue up \"MI EX TENÍA RAZÓN.\"","condition":"EN_cmd_ES_title","intended_song_id":"CT-bb82965b2f299f5a3f2e851a"}
+{"example_id":"harias_target_20261122_09_es","query_text":"Busca \"Me lo dijo el silencio\" de Luis Fonsi y ponla.","condition":"ES_cmd_ES_title","intended_song_id":"CT-aa1d6ec73581c0432cfff512"}
+{"example_id":"harias_target_20261122_09_en","query_text":"Find \"Me lo dijo el silencio\" by Luis Fonsi and play it.","condition":"EN_cmd_ES_title","intended_song_id":"CT-aa1d6ec73581c0432cfff512"}
+{"example_id":"harias_target_20261122_10_es","query_text":"¿Me pones \"La cigarra\" de Natalia Lafourcade?","condition":"ES_cmd_ES_title","intended_song_id":"CT-7c5d13da2239535175b43cdd"}
+{"example_id":"harias_target_20261122_10_en","query_text":"Could you put on Natalia Lafourcade's \"La cigarra\"?","condition":"EN_cmd_ES_title","intended_song_id":"CT-7c5d13da2239535175b43cdd"}
+{"example_id":"harias_target_20261122_11_es","query_text":"Reproduce \"DELIRIO DE GRANDEZA\".","condition":"ES_cmd_ES_title","intended_song_id":"CT-0dfaaed36232a2314c362036"}
+{"example_id":"harias_target_20261122_11_en","query_text":"Start playing \"DELIRIO DE GRANDEZA.\"","condition":"EN_cmd_ES_title","intended_song_id":"CT-0dfaaed36232a2314c362036"}
+{"example_id":"harias_target_20261122_12_es","query_text":"Pon \"Modo avión\" de Sebastián Yatra.","condition":"ES_cmd_ES_title","intended_song_id":"CT-672b0cffcea3fdeb0280b74a"}
+{"example_id":"harias_target_20261122_12_en","query_text":"Play Sebastián Yatra's \"Modo avión.\"","condition":"EN_cmd_ES_title","intended_song_id":"CT-672b0cffcea3fdeb0280b74a"}
+{"example_id":"harias_target_20261122_13_es","query_text":"Tengo ganas de oír \"Antes de las seis\".","condition":"ES_cmd_ES_title","intended_song_id":"CT-b899cd8545fff08de1e10193"}
+{"example_id":"harias_target_20261122_13_en","query_text":"I'm in the mood for \"Antes de las seis.\"","condition":"EN_cmd_ES_title","intended_song_id":"CT-b899cd8545fff08de1e10193"}
+{"example_id":"harias_target_20261122_14_es","query_text":"Dale play a \"¿Quién tú eres?\" de Bad Bunny.","condition":"ES_cmd_ES_title","intended_song_id":"CT-913b01608d79f6634fea0465"}
+{"example_id":"harias_target_20261122_14_en","query_text":"Hit play on \"¿Quién tú eres?\" by Bad Bunny.","condition":"EN_cmd_ES_title","intended_song_id":"CT-913b01608d79f6634fea0465"}
+{"example_id":"harias_target_20261122_15_es","query_text":"Ponme \"No te vayas\", la de Camilo.","condition":"ES_cmd_ES_title","intended_song_id":"CT-aa3bbed11a220caea1d43d85"}
+{"example_id":"harias_target_20261122_15_en","query_text":"Put on \"No te vayas,\" the Camilo one.","condition":"EN_cmd_ES_title","intended_song_id":"CT-aa3bbed11a220caea1d43d85"}
+{"example_id":"harias_target_20261122_16_es","query_text":"Reproduce \"Volví a nacer\".","condition":"ES_cmd_ES_title","intended_song_id":"CT-7f28de33371e6feb30505abc"}
+{"example_id":"harias_target_20261122_16_en","query_text":"Play \"Volví a nacer\" for me.","condition":"EN_cmd_ES_title","intended_song_id":"CT-7f28de33371e6feb30505abc"}
+{"example_id":"harias_target_20261122_17_es","query_text":"¿Puedes poner \"La historia de Juan\"?","condition":"ES_cmd_ES_title","intended_song_id":"CT-086565401d7718345450e829"}
+{"example_id":"harias_target_20261122_17_en","query_text":"Can you put on \"La historia de Juan\"?","condition":"EN_cmd_ES_title","intended_song_id":"CT-086565401d7718345450e829"}
+{"example_id":"harias_target_20261122_18_es","query_text":"Pon \"La vida es una\" de KAROL G.","condition":"ES_cmd_ES_title","intended_song_id":"CT-8d9c13261b61abca54ee8aad"}
+{"example_id":"harias_target_20261122_18_en","query_text":"Play \"La vida es una\" by KAROL G.","condition":"EN_cmd_ES_title","intended_song_id":"CT-8d9c13261b61abca54ee8aad"}
+{"example_id":"harias_target_20261122_19_es","query_text":"Quiero escuchar \"Explícame\" de Luis Fonsi.","condition":"ES_cmd_ES_title","intended_song_id":"CT-a749230fc573ec89dff18ba4"}
+{"example_id":"harias_target_20261122_19_en","query_text":"I want to listen to \"Explícame\" by Luis Fonsi.","condition":"EN_cmd_ES_title","intended_song_id":"CT-a749230fc573ec89dff18ba4"}
+{"example_id":"harias_target_20261122_20_es","query_text":"Ponme \"Mi lugar favorito\".","condition":"ES_cmd_ES_title","intended_song_id":"CT-58b16eab2be583113d542d38"}
+{"example_id":"harias_target_20261122_20_en","query_text":"Put on \"Mi lugar favorito.\"","condition":"EN_cmd_ES_title","intended_song_id":"CT-58b16eab2be583113d542d38"}
+{"example_id":"harias_target_20261122_21_es","query_text":"Reproduce \"Juro que\" de ROSALÍA.","condition":"ES_cmd_ES_title","intended_song_id":"CT-32a183a6fab0f5759083bda4"}
+{"example_id":"harias_target_20261122_21_en","query_text":"Play ROSALÍA's \"Juro que.\"","condition":"EN_cmd_ES_title","intended_song_id":"CT-32a183a6fab0f5759083bda4"}
+{"example_id":"harias_target_20261122_22_es","query_text":"Pon \"Melancólicos anónimos\", porfa.","condition":"ES_cmd_ES_title","intended_song_id":"CT-27b53e6f557be62f3f1beaea"}
+{"example_id":"harias_target_20261122_22_en","query_text":"Play \"Melancólicos anónimos,\" please.","condition":"EN_cmd_ES_title","intended_song_id":"CT-27b53e6f557be62f3f1beaea"}
+{"example_id":"harias_target_20261122_23_es","query_text":"¿Me pones \"Sombra de ti\" de Shakira?","condition":"ES_cmd_ES_title","intended_song_id":"CT-55f115b827620b551916beab"}
+{"example_id":"harias_target_20261122_23_en","query_text":"Can I get \"Sombra de ti\" by Shakira?","condition":"EN_cmd_ES_title","intended_song_id":"CT-55f115b827620b551916beab"}
+{"example_id":"harias_target_20261122_24_es","query_text":"Busca \"Maleta de sueños\" de Carlos Vives.","condition":"ES_cmd_ES_title","intended_song_id":"CT-3da527585f135e50b46a3ea1"}
+{"example_id":"harias_target_20261122_24_en","query_text":"Look up \"Maleta de sueños\" by Carlos Vives.","condition":"EN_cmd_ES_title","intended_song_id":"CT-3da527585f135e50b46a3ea1"}
+{"example_id":"harias_target_20261122_25_es","query_text":"Quiero oír \"Clase de amor\".","condition":"ES_cmd_ES_title","intended_song_id":"CT-ad166ed69eb35597177e85f3"}
+{"example_id":"harias_target_20261122_25_en","query_text":"Let me hear \"Clase de amor.\"","condition":"EN_cmd_ES_title","intended_song_id":"CT-ad166ed69eb35597177e85f3"}

@@ -1,0 +1,6 @@
+{"example_id":"harias_target_20261122_01_es","query_text":"Reproduce 5 para las doce","accepted_song_ids":["CT-6c50cd90f51033a4f47f9b62"],"condition":"ES_cmd_ES_title"}
+{"example_id":"harias_target_20261122_01_en","query_text":"Play 5 pa' las 12","accepted_song_ids":["CT-6c50cd90f51033a4f47f9b62"],"condition":"EN_cmd_ES_title"}
+{"example_id":"harias_target_20261122_02_en","query_text":"Let me hear the song anos luz","accepted_song_ids":["CT-4bda8c3c18868771995da5f7"],"condition":"EN_cmd_ES_title"}
+{"example_id":"harias_target_20261122_02_es","query_text":"Tocame Años luz","accepted_song_ids":["CT-4bda8c3c18868771995da5f7"],"condition":"ES_cmd_ES_title"}
+{"example_id":"harias_target_20261122_03_en","query_text":"Play Es tarde","accepted_song_ids":["CT-a127b5cee9193337866a8705"],"condition":"EN_cmd_ES_title"}
+{"example_id":"harias_target_20261122_03_es","query_text":"Toca Es tarde","accepted_song_ids":["CT-a127b5cee9193337866a8705"],"condition":"ES_cmd_ES_title"}

@@ -1,0 +1,50 @@
+{
+  "status": "provisional_candidate_intake_only",
+  "role": null,
+  "date_local": "2026-11-22",
+  "submitted_by": "Humberto",
+  "catalog": {
+    "proposal_url": "https://github.com/humb3rt84/ai388-final-project-crosstune/pull/14",
+    "file": "../../reports/propuesta-800-listenbrainz-2026-11-22/popularidad_800_sin_vacios.csv",
+    "sha256": "d19689894b9bb9ab7b972c41c98ce476dfd7ec0010803039888867780030b29a",
+    "adoption": "pending_team_agreement"
+  },
+  "inputs": [
+    {
+      "batch": "01",
+      "n_requests": 6,
+      "source": "sources/target-requests-humberto-2026-11-22-batch-01.jsonl",
+      "sha256": "2b0b5dce77810450bf8566bae602297d25679284fa603b179db61ba07b558ec7",
+      "existing_provenance": "sources/target-requests-humberto-2026-11-22-batch-01-provenance.json",
+      "example_ids": "originals preserved",
+      "existing_provenance_sha256": "427e46d8f1c64b1cbbb819e651defbf6c7652d90049e09653820b35b8568dd3c"
+    },
+    {
+      "batch": "02",
+      "n_requests": 44,
+      "source": "sources/entrega-22-pares.txt",
+      "sha256": "1a498c7b667eb05ee541dd5681b899681705a802cbd627da149545aa9d9547e8",
+      "selection": "sources/plantilla-22-canciones.csv",
+      "selection_sha256": "1fa716c10e225a8c600c0f0425d3321c56d0a2fea3bea1795a2c4181efd49d74",
+      "submission": "Humberto supplied 22 ES/EN pairs in response to an assistant-provided song list and instructions. The wording is preserved verbatim. No separate declaration about drafting outside this chat was supplied; external authorship or AI use is not inferred.",
+      "example_ids": "source numbers 01–22 map in order to pair IDs 04–25"
+    }
+  ],
+  "checks": {
+    "requests": 50,
+    "distinct_intended_song_ids": 25,
+    "conditions": {
+      "ES_cmd_ES_title": 25,
+      "EN_cmd_ES_title": 25
+    },
+    "distinct_exact_requests": 50,
+    "distinct_normalized_requests": 50,
+    "normalizer": "scripts.retrieval_baselines.normalize",
+    "exact_id_overlap_with_existing_request_pilots": 0
+  },
+  "outputs": {
+    "solicitudes-candidatas.jsonl": "c87470bcb51109cecc2c5eaf25aeec41a64f4158120a45a0e88b714fc60039cb",
+    "pares-para-revision.csv": "3411e81819e427abb28482cedec5dc7323fb00b898e6b408fd0cb1599935d609"
+  },
+  "review": "Intended IDs identify the prompted recordings only; eligible alternatives, language and task criteria, independent review and role-specific acceptance are not adjudicated. Blank reviewer decisions are intentional. Same-song pairs and related editions must stay together. Pilot and held-out sets are not included. No split was assigned, no model was trained, and no evaluation was run."
+}
