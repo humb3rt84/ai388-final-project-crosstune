@@ -42,6 +42,9 @@ on:
       - 'tests/test_english_title_requests.py'
       - 'data/target-request-candidates-2026-11-22/**'
       - 'tests/test_target_request_candidates.py'
+      - 'data/english-source-candidates-2026-11-24/**'
+      - 'scripts/build_english_source_candidates.py'
+      - 'tests/test_english_source_candidates.py'
       - 'data/pilot-review-followup-2026-11-18/**'
       - 'tests/test_ashka_review_followup.py'
   workflow_dispatch:

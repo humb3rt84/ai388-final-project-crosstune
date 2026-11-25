@@ -40,3 +40,11 @@ data/target-request-candidates-2026-11-22/**
 !data/target-request-candidates-2026-11-22/sources/plantilla-22-canciones.csv
 !data/target-request-candidates-2026-11-22/sources/target-requests-humberto-2026-11-22-batch-01.jsonl
 !data/target-request-candidates-2026-11-22/sources/target-requests-humberto-2026-11-22-batch-01-provenance.json
+
+# English-source intake; keep local decisions and experimental outputs untracked.
+!data/english-source-candidates-2026-11-24/
+data/english-source-candidates-2026-11-24/**
+!data/english-source-candidates-2026-11-24/README.md
+!data/english-source-candidates-2026-11-24/english-source-candidates.jsonl
+!data/english-source-candidates-2026-11-24/english-source-review.csv
+!data/english-source-candidates-2026-11-24/provenance.json

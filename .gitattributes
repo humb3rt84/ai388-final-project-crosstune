@@ -2,3 +2,4 @@
 data/** -text
 reports/propuesta-800-listenbrainz-2026-11-22/** -text
 scripts/propose_complete_popularity.py -text
+scripts/build_english_source_candidates.py -text
