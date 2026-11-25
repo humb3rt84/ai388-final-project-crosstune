@@ -29,10 +29,8 @@ def write_csv(path, rows):
 
 
 def read_jsonl(path):
-    return [
-        json.loads(line)
-        for line in path.read_text(encoding="utf-8").splitlines()
-    ]
+    with path.open(encoding="utf-8") as stream:
+        return [json.loads(line) for line in stream]
 
 
 class ExportTests(unittest.TestCase):
@@ -174,6 +172,24 @@ class ExportTests(unittest.TestCase):
             self.assertCountEqual(
                 row["ranked_song_ids"], [song[0] for song in self.songs]
             )
+
+    def test_unicode_separators_in_request_text_round_trip(self):
+        query = f"Find{chr(0x85)}the{chr(0x2028)}Copper Kite  "
+        self.add("source_train", "source-unicode", query, ["s"], EN)
+        self.export()
+
+        source = read_jsonl(self.out / "training/source_train.jsonl")
+        text = next(
+            r["query_text"] for r in source
+            if r["example_id"] == "source-unicode"
+        )
+        self.assertEqual(text, query)
+
+        lock = json.loads((self.out / "lock.json").read_bytes())
+        hashes = lock["partitions"]["source_train"]["source-unicode"]
+        self.assertEqual(
+            f.sha(text.encode("utf-8")), hashes["query_sha256"]
+        )
 
     def test_hashes_copies_and_deterministic_exports(self):
         self.export()

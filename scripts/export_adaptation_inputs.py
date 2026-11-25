@@ -55,10 +55,8 @@ def export_inputs(
 
     requests = {}
     candidates = set(catalog.rows)
-    for number, line in enumerate(
-        requests_data.decode("utf-8").splitlines(), 1
-    ):
-        row = json.loads(line)
+    for number, raw_line in enumerate(requests_data.splitlines(), 1):
+        row = json.loads(raw_line.decode("utf-8"))
         if not isinstance(row, dict) or row.keys() != freeze.GOLD:
             raise ValueError(
                 f"request line {number}: expected exactly four gold fields"

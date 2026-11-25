@@ -14,7 +14,8 @@ It does not choose a catalog, assign families or roles, or grant approval.
 
 The ledger must already contain exact and normalized query hashes.
 The exporter verifies text, conditions, and accepted IDs against that ledger.
-Query strings are preserved, including accents and trailing spaces.
+Query strings are preserved, including accents and trailing spaces. Unicode
+separators such as U+0085 and U+2028 inside a query do not start a new record.
 
 Pair acceptance is not role-specific approval. A review CSV such as
 `ashka.csv` cannot be supplied directly to this command.
