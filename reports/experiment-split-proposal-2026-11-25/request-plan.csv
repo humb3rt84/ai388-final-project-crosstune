@@ -1,0 +1,131 @@
+example_id,packet,condition,query_text,candidate_answer_ids,missing_catalog_ids,proposed_role,role_approval,family_approval
+ashka_en_20261122_01,English pilot,EN_cmd_EN_title,Can you play I Miss You by Adele?,"[""CT-2d3b16654db9d4d1ed2b428b""]",[],dev,pending,pending
+ashka_en_20261122_02,English pilot,EN_cmd_EN_title,Can you play melt my heart to stone by adele?,"[""CT-1e4848fca0af18807bbacde5""]",[],dev,pending,pending
+ashka_en_20261122_03,English pilot,EN_cmd_EN_title,can you play water under the bridge by adele?,"[""CT-37578293bea380363f3cca92""]","[""CT-37578293bea380363f3cca92""]",dev,pending,pending
+ashka_en_20261122_04,English pilot,EN_cmd_EN_title,can you play into you by ariana grande?,"[""CT-8985322a465b0495932dbc29""]","[""CT-8985322a465b0495932dbc29""]",dev,pending,pending
+ashka_en_20261122_05,English pilot,EN_cmd_EN_title,can you play tattooed heart by ariana grande?,"[""CT-9eabfd6227ddb14456232925""]",[],dev,pending,pending
+ashka_en_20261122_06,English pilot,EN_cmd_EN_title,can you play ghostin by ariana grande?,"[""CT-6448508537f6ca089e5ad26a""]",[],dev,pending,pending
+ashka_en_20261122_07,English pilot,EN_cmd_EN_title,can you play halley's comet by billie eilish?,"[""CT-181a609f966788b892a6b4fe""]","[""CT-181a609f966788b892a6b4fe""]",dev,pending,pending
+ashka_en_20261122_08,English pilot,EN_cmd_EN_title,can you play the 30th by billie eilish?,"[""CT-c1e69cc146239d022b18941a""]",[],dev,pending,pending
+ashka_en_20261122_09,English pilot,EN_cmd_EN_title,can you play gorilla by bruno mars?,"[""CT-9badca3ab213511f70363752""]",[],dev,pending,pending
+ashka_en_20261122_10,English pilot,EN_cmd_EN_title,can you play grenade by bruno mars?,"[""CT-dc09fa4a4d9192717f1767e7""]",[],dev,pending,pending
+harias_es_20261117_01_en,Spanish/mixed pilot,EN_cmd_ES_title,Play A tu merced from Bad Bunny,"[""CT-a39181a94e4753d8906b0fde""]",[],dev,pending,pending
+harias_es_20261117_01_es,Spanish/mixed pilot,ES_cmd_ES_title,Reproduce A tu merced de Bad Bunny,"[""CT-a39181a94e4753d8906b0fde""]",[],dev,pending,pending
+harias_es_20261117_02_en,Spanish/mixed pilot,EN_cmd_ES_title,Let me listen to Ropa cara by Camilo,"[""CT-3bd909eae738d3e83dfd2f53""]",[],dev,pending,pending
+harias_es_20261117_02_es,Spanish/mixed pilot,ES_cmd_ES_title,Toca la cancion Ropa Cara de Camilo,"[""CT-3bd909eae738d3e83dfd2f53""]",[],dev,pending,pending
+harias_es_20261117_03_en,Spanish/mixed pilot,EN_cmd_ES_title,Play Como mirarte from Sebastian Yatra,"[""CT-70c4040b20a2226158cb2317""]",[],dev,pending,pending
+harias_es_20261117_03_es,Spanish/mixed pilot,ES_cmd_ES_title,Suena Como mirarte de Sebastian Yatra,"[""CT-70c4040b20a2226158cb2317""]",[],dev,pending,pending
+harias_es_20261117_04_en,Spanish/mixed pilot,EN_cmd_ES_title,Do you have the song Antes de Huir performed by Natalia Lafourcade,"[""CT-dac5f54b5ddf32e06733977c""]",[],dev,pending,pending
+harias_es_20261117_04_es,Spanish/mixed pilot,ES_cmd_ES_title,Tienes la cancion Antes de Huir cantada por Natalia Lafourcade,"[""CT-dac5f54b5ddf32e06733977c""]",[],dev,pending,pending
+harias_es_20261117_05_en,Spanish/mixed pilot,EN_cmd_ES_title,Play Aunque es de noche from Rosalia,"[""CT-c00c448bbe1dfe539e13d179""]",[],dev,pending,pending
+harias_es_20261117_05_es,Spanish/mixed pilot,ES_cmd_ES_title,Suena Aunque es de noche de Rosalia,"[""CT-c00c448bbe1dfe539e13d179""]",[],dev,pending,pending
+harias_es_20261117_06_en,Spanish/mixed pilot,EN_cmd_ES_title,Play Gotas de agua dulce performed by Juanes,"[""CT-b6f58da6edbfe1347db87b3c""]",[],dev,pending,pending
+harias_es_20261117_06_es,Spanish/mixed pilot,ES_cmd_ES_title,Reproduce Gotas de Agua Dulce de Juanes,"[""CT-b6f58da6edbfe1347db87b3c""]",[],dev,pending,pending
+harias_es_20261117_07_en,Spanish/mixed pilot,EN_cmd_ES_title,Play Dejalos que miren by Karol G,"[""CT-f5d4ff77259fd7d4c8b63918""]",[],dev,pending,pending
+harias_es_20261117_07_es,Spanish/mixed pilot,ES_cmd_ES_title,Toca Dejalos que miren de Karol G,"[""CT-f5d4ff77259fd7d4c8b63918""]",[],dev,pending,pending
+harias_es_20261117_08_en,Spanish/mixed pilot,EN_cmd_ES_title,Play Dime que no from Luis Fonsi,"[""CT-069934210fd84bee6949e540""]",[],dev,pending,pending
+harias_es_20261117_08_es,Spanish/mixed pilot,ES_cmd_ES_title,Dale a la rola Dime que no de Luis Fonsi,"[""CT-069934210fd84bee6949e540""]",[],dev,pending,pending
+harias_es_20261117_09_en,Spanish/mixed pilot,EN_cmd_ES_title,Play Shakira's Soltera,"[""CT-e28e87c92d2108efea3f4e4a""]",[],dev,pending,pending
+harias_es_20261117_09_es,Spanish/mixed pilot,ES_cmd_ES_title,Reproduce Soltera de Shakira,"[""CT-e28e87c92d2108efea3f4e4a""]",[],dev,pending,pending
+harias_es_20261117_10_en,Spanish/mixed pilot,EN_cmd_ES_title,Play Devuelveme el corazon from Sebastian Yatra ,"[""CT-6062ad52a75f0c4c6c738e15""]",[],dev,pending,pending
+harias_es_20261117_10_es,Spanish/mixed pilot,ES_cmd_ES_title,Toca Devuelveme el corazon de Sebastian Yatra,"[""CT-6062ad52a75f0c4c6c738e15""]",[],dev,pending,pending
+harias_target_20261122_01_es,Target candidates,ES_cmd_ES_title,Reproduce 5 para las doce,"[""CT-6c50cd90f51033a4f47f9b62""]",[],target_train,pending,pending
+harias_target_20261122_01_en,Target candidates,EN_cmd_ES_title,Play 5 pa' las 12,"[""CT-6c50cd90f51033a4f47f9b62""]",[],target_train,pending,pending
+harias_target_20261122_02_en,Target candidates,EN_cmd_ES_title,Let me hear the song anos luz,"[""CT-4bda8c3c18868771995da5f7""]",[],target_train,pending,pending
+harias_target_20261122_02_es,Target candidates,ES_cmd_ES_title,Tocame Años luz,"[""CT-4bda8c3c18868771995da5f7""]",[],target_train,pending,pending
+harias_target_20261122_03_en,Target candidates,EN_cmd_ES_title,Play Es tarde,"[""CT-a127b5cee9193337866a8705""]",[],target_train,pending,pending
+harias_target_20261122_03_es,Target candidates,ES_cmd_ES_title,Toca Es tarde,"[""CT-a127b5cee9193337866a8705""]",[],target_train,pending,pending
+harias_target_20261122_04_es,Target candidates,ES_cmd_ES_title,"Oye, ponme ""HOY COBRÉ"" de Bad Bunny.","[""CT-6e3a10ff5fb530ad22986e81""]",[],target_train,pending,pending
+harias_target_20261122_04_en,Target candidates,EN_cmd_ES_title,"Hey, put on ""HOY COBRÉ"" by Bad Bunny.","[""CT-6e3a10ff5fb530ad22986e81""]",[],target_train,pending,pending
+harias_target_20261122_05_es,Target candidates,ES_cmd_ES_title,"Quiero escuchar ""El mismo aire"".","[""CT-387a6f7dd0bbb8fc35917ee0""]",[],target_train,pending,pending
+harias_target_20261122_05_en,Target candidates,EN_cmd_ES_title,"I want to hear ""El mismo aire.""","[""CT-387a6f7dd0bbb8fc35917ee0""]",[],target_train,pending,pending
+harias_target_20261122_06_es,Target candidates,ES_cmd_ES_title,"Reproduce ""Corazón profundo"" de Carlos Vives, por favor.","[""CT-09d89d6cbdbc71b5ef87d1ff""]",[],target_train,pending,pending
+harias_target_20261122_06_en,Target candidates,EN_cmd_ES_title,"Can you play ""Corazón profundo"" by Carlos Vives?","[""CT-09d89d6cbdbc71b5ef87d1ff""]",[],target_train,pending,pending
+harias_target_20261122_07_es,Target candidates,ES_cmd_ES_title,"Pon la de Juanes que se llama ""Para tu amor"".","[""CT-cf198baeb179cf761e30877a""]",[],target_train,pending,pending
+harias_target_20261122_07_en,Target candidates,EN_cmd_ES_title,"Play that Juanes song called ""Para tu amor.""","[""CT-cf198baeb179cf761e30877a""]",[],target_train,pending,pending
+harias_target_20261122_08_es,Target candidates,ES_cmd_ES_title,"Ponme ""MI EX TENÍA RAZÓN"".","[""CT-bb82965b2f299f5a3f2e851a""]",[],target_train,pending,pending
+harias_target_20261122_08_en,Target candidates,EN_cmd_ES_title,"Queue up ""MI EX TENÍA RAZÓN.""","[""CT-bb82965b2f299f5a3f2e851a""]",[],target_train,pending,pending
+harias_target_20261122_09_es,Target candidates,ES_cmd_ES_title,"Busca ""Me lo dijo el silencio"" de Luis Fonsi y ponla.","[""CT-aa1d6ec73581c0432cfff512""]",[],target_train,pending,pending
+harias_target_20261122_09_en,Target candidates,EN_cmd_ES_title,"Find ""Me lo dijo el silencio"" by Luis Fonsi and play it.","[""CT-aa1d6ec73581c0432cfff512""]",[],target_train,pending,pending
+harias_target_20261122_10_es,Target candidates,ES_cmd_ES_title,"¿Me pones ""La cigarra"" de Natalia Lafourcade?","[""CT-7c5d13da2239535175b43cdd""]",[],target_train,pending,pending
+harias_target_20261122_10_en,Target candidates,EN_cmd_ES_title,"Could you put on Natalia Lafourcade's ""La cigarra""?","[""CT-7c5d13da2239535175b43cdd""]",[],target_train,pending,pending
+harias_target_20261122_11_es,Target candidates,ES_cmd_ES_title,"Reproduce ""DELIRIO DE GRANDEZA"".","[""CT-0dfaaed36232a2314c362036""]",[],target_train,pending,pending
+harias_target_20261122_11_en,Target candidates,EN_cmd_ES_title,"Start playing ""DELIRIO DE GRANDEZA.""","[""CT-0dfaaed36232a2314c362036""]",[],target_train,pending,pending
+harias_target_20261122_12_es,Target candidates,ES_cmd_ES_title,"Pon ""Modo avión"" de Sebastián Yatra.","[""CT-672b0cffcea3fdeb0280b74a""]",[],target_train,pending,pending
+harias_target_20261122_12_en,Target candidates,EN_cmd_ES_title,"Play Sebastián Yatra's ""Modo avión.""","[""CT-672b0cffcea3fdeb0280b74a""]",[],target_train,pending,pending
+harias_target_20261122_13_es,Target candidates,ES_cmd_ES_title,"Tengo ganas de oír ""Antes de las seis"".","[""CT-b899cd8545fff08de1e10193""]",[],target_train,pending,pending
+harias_target_20261122_13_en,Target candidates,EN_cmd_ES_title,"I'm in the mood for ""Antes de las seis.""","[""CT-b899cd8545fff08de1e10193""]",[],target_train,pending,pending
+harias_target_20261122_14_es,Target candidates,ES_cmd_ES_title,"Dale play a ""¿Quién tú eres?"" de Bad Bunny.","[""CT-913b01608d79f6634fea0465""]",[],target_train,pending,pending
+harias_target_20261122_14_en,Target candidates,EN_cmd_ES_title,"Hit play on ""¿Quién tú eres?"" by Bad Bunny.","[""CT-913b01608d79f6634fea0465""]",[],target_train,pending,pending
+harias_target_20261122_15_es,Target candidates,ES_cmd_ES_title,"Ponme ""No te vayas"", la de Camilo.","[""CT-aa3bbed11a220caea1d43d85""]",[],target_train,pending,pending
+harias_target_20261122_15_en,Target candidates,EN_cmd_ES_title,"Put on ""No te vayas,"" the Camilo one.","[""CT-aa3bbed11a220caea1d43d85""]",[],target_train,pending,pending
+harias_target_20261122_16_es,Target candidates,ES_cmd_ES_title,"Reproduce ""Volví a nacer"".","[""CT-7f28de33371e6feb30505abc""]",[],target_train,pending,pending
+harias_target_20261122_16_en,Target candidates,EN_cmd_ES_title,"Play ""Volví a nacer"" for me.","[""CT-7f28de33371e6feb30505abc""]",[],target_train,pending,pending
+harias_target_20261122_17_es,Target candidates,ES_cmd_ES_title,"¿Puedes poner ""La historia de Juan""?","[""CT-086565401d7718345450e829""]",[],target_train,pending,pending
+harias_target_20261122_17_en,Target candidates,EN_cmd_ES_title,"Can you put on ""La historia de Juan""?","[""CT-086565401d7718345450e829""]",[],target_train,pending,pending
+harias_target_20261122_18_es,Target candidates,ES_cmd_ES_title,"Pon ""La vida es una"" de KAROL G.","[""CT-8d9c13261b61abca54ee8aad""]",[],target_train,pending,pending
+harias_target_20261122_18_en,Target candidates,EN_cmd_ES_title,"Play ""La vida es una"" by KAROL G.","[""CT-8d9c13261b61abca54ee8aad""]",[],target_train,pending,pending
+harias_target_20261122_19_es,Target candidates,ES_cmd_ES_title,"Quiero escuchar ""Explícame"" de Luis Fonsi.","[""CT-a749230fc573ec89dff18ba4""]",[],target_train,pending,pending
+harias_target_20261122_19_en,Target candidates,EN_cmd_ES_title,"I want to listen to ""Explícame"" by Luis Fonsi.","[""CT-a749230fc573ec89dff18ba4""]",[],target_train,pending,pending
+harias_target_20261122_20_es,Target candidates,ES_cmd_ES_title,"Ponme ""Mi lugar favorito"".","[""CT-58b16eab2be583113d542d38""]",[],target_train,pending,pending
+harias_target_20261122_20_en,Target candidates,EN_cmd_ES_title,"Put on ""Mi lugar favorito.""","[""CT-58b16eab2be583113d542d38""]",[],target_train,pending,pending
+harias_target_20261122_21_es,Target candidates,ES_cmd_ES_title,"Reproduce ""Juro que"" de ROSALÍA.","[""CT-32a183a6fab0f5759083bda4""]",[],target_train,pending,pending
+harias_target_20261122_21_en,Target candidates,EN_cmd_ES_title,"Play ROSALÍA's ""Juro que.""","[""CT-32a183a6fab0f5759083bda4""]",[],target_train,pending,pending
+harias_target_20261122_22_es,Target candidates,ES_cmd_ES_title,"Pon ""Melancólicos anónimos"", porfa.","[""CT-27b53e6f557be62f3f1beaea""]",[],target_train,pending,pending
+harias_target_20261122_22_en,Target candidates,EN_cmd_ES_title,"Play ""Melancólicos anónimos,"" please.","[""CT-27b53e6f557be62f3f1beaea""]",[],target_train,pending,pending
+harias_target_20261122_23_es,Target candidates,ES_cmd_ES_title,"¿Me pones ""Sombra de ti"" de Shakira?","[""CT-55f115b827620b551916beab""]",[],target_train,pending,pending
+harias_target_20261122_23_en,Target candidates,EN_cmd_ES_title,"Can I get ""Sombra de ti"" by Shakira?","[""CT-55f115b827620b551916beab""]",[],target_train,pending,pending
+harias_target_20261122_24_es,Target candidates,ES_cmd_ES_title,"Busca ""Maleta de sueños"" de Carlos Vives.","[""CT-3da527585f135e50b46a3ea1""]",[],target_train,pending,pending
+harias_target_20261122_24_en,Target candidates,EN_cmd_ES_title,"Look up ""Maleta de sueños"" by Carlos Vives.","[""CT-3da527585f135e50b46a3ea1""]",[],target_train,pending,pending
+harias_target_20261122_25_es,Target candidates,ES_cmd_ES_title,"Quiero oír ""Clase de amor"".","[""CT-ad166ed69eb35597177e85f3""]",[],target_train,pending,pending
+harias_target_20261122_25_en,Target candidates,EN_cmd_ES_title,"Let me hear ""Clase de amor.""","[""CT-ad166ed69eb35597177e85f3""]",[],target_train,pending,pending
+ENPREP-8ccbf4e86d5976e90e12dcd4,English-source candidates,EN_cmd_EN_title,Find Love Is a Game by Adele.,"[""CT-12f330d6a63686ef89f1d637""]",[],source_train,pending,pending
+ENPREP-d1d7743c199b655ddd4ba379,English-source candidates,EN_cmd_EN_title,"Find the Adele song with ""is a game"" in the title.","[""CT-12f330d6a63686ef89f1d637""]",[],source_train,pending,pending
+ENPREP-bf80ee2174e18e78961f36c4,English-source candidates,EN_cmd_EN_title,Could you play hostage by Billie Eilish?,"[""CT-9ada32a234176b68ec833a5e""]",[],source_train,pending,pending
+ENPREP-4d15835badb79cb406d08dc0,English-source candidates,EN_cmd_EN_title,"Can you put on ""hostage""?","[""CT-9ada32a234176b68ec833a5e""]",[],source_train,pending,pending
+ENPREP-77ae7f20cb3e4a474432c120,English-source candidates,EN_cmd_EN_title,I'd like to hear bellyache (Marian Hill remix) by Billie Eilish.,"[""CT-3b9948308f192df10831f343""]",[],source_train,pending,pending
+ENPREP-f47713da874f884a1c4a6f4e,English-source candidates,EN_cmd_EN_title,"Play ""bellyache (Marian Hill remix)"".","[""CT-3b9948308f192df10831f343""]",[],source_train,pending,pending
+ENPREP-e681cab6854e9bc0c6746126,English-source candidates,EN_cmd_EN_title,Put on Six Feet Under (Gazzo remix) by Billie Eilish.,"[""CT-ab5a8b56aae282492e46fc90""]",[],source_train,pending,pending
+ENPREP-a5bda9ac4f5d68a4093e1fae,English-source candidates,EN_cmd_EN_title,"Can you put on ""Six Feet Under (Gazzo remix)""?","[""CT-ab5a8b56aae282492e46fc90""]",[],source_train,pending,pending
+ENPREP-cdb463e3e3e41ce0e5926bd3,English-source candidates,EN_cmd_EN_title,Put on Just the Way You Are (Steve Smart & Westfunk club mix) by Bruno Mars.,"[""CT-4d6d15235fef138103518789""]",[],withhold_pending_evaluation_reservation,pending,pending
+ENPREP-cb240c49de4ce301257d229c,English-source candidates,EN_cmd_EN_title,"Play ""Just the Way You Are (Steve Smart & Westfunk club mix)"".","[""CT-4d6d15235fef138103518789""]",[],withhold_pending_evaluation_reservation,pending,pending
+ENPREP-4803e956a91e8becf11b69e7,English-source candidates,EN_cmd_EN_title,Put on Somewhere in Brooklyn by Bruno Mars.,"[""CT-ccc4c0abdec05650e54a85b2""]",[],source_train,pending,pending
+ENPREP-e3446edc0c903cd7221c118d,English-source candidates,EN_cmd_EN_title,"Find the Bruno Mars song with ""in Brooklyn"" in the title.","[""CT-ccc4c0abdec05650e54a85b2""]",[],source_train,pending,pending
+ENPREP-a8dc18d760addf4ff2c37de5,English-source candidates,EN_cmd_EN_title,Find Moonshine by Bruno Mars.,"[""CT-eb43548a940706bed9f74eb5""]",[],source_train,pending,pending
+ENPREP-67b4316775c7c4a968d17451,English-source candidates,EN_cmd_EN_title,"I want to hear ""Moonshine"".","[""CT-eb43548a940706bed9f74eb5""]",[],source_train,pending,pending
+ENPREP-c03b8356290ae76501d539d7,English-source candidates,EN_cmd_EN_title,Play Garden by Dua Lipa.,"[""CT-15e63bb86ba0abdb7e26fccb""]",[],source_train,pending,pending
+ENPREP-3ccad5079e206f3114300d97,English-source candidates,EN_cmd_EN_title,"Play ""Garden"".","[""CT-15e63bb86ba0abdb7e26fccb""]",[],source_train,pending,pending
+ENPREP-e18d20793cb6efa92c2e832c,English-source candidates,EN_cmd_EN_title,Could you play All of the Stars by Ed Sheeran?,"[""CT-bf7b8fcbc40ad4282c9231fc""]",[],source_train,pending,pending
+ENPREP-34a76c139429bcdf2663ab98,English-source candidates,EN_cmd_EN_title,"Find the Ed Sheeran song with ""the stars"" in the title.","[""CT-bf7b8fcbc40ad4282c9231fc""]",[],source_train,pending,pending
+ENPREP-57aa8fc5b2d2ed4954e25ac7,English-source candidates,EN_cmd_EN_title,Find Save Myself by Ed Sheeran.,"[""CT-f767f3ba7fb11a1bfe2c30bc""]",[],source_train,pending,pending
+ENPREP-15ddf2f6a55ca17815786f2f,English-source candidates,EN_cmd_EN_title,"I want to hear ""Save Myself"".","[""CT-f767f3ba7fb11a1bfe2c30bc""]",[],source_train,pending,pending
+ENPREP-1fc5926d4df553e7d1932ce6,English-source candidates,EN_cmd_EN_title,Could you play Touch and Go by Ed Sheeran?,"[""CT-bc989123eed6610b5ff4a2af""]",[],source_train,pending,pending
+ENPREP-3afb78075008c238abfdfafe,English-source candidates,EN_cmd_EN_title,"I want to hear ""Touch and Go"".","[""CT-bc989123eed6610b5ff4a2af""]",[],source_train,pending,pending
+ENPREP-c5d9fa8fa881bd2a263de301,English-source candidates,EN_cmd_EN_title,Play Every Night by Imagine Dragons.,"[""CT-14f185253831fd000a1d38bd""]",[],source_train,pending,pending
+ENPREP-1e0b78f00e79d42b2d5c59c9,English-source candidates,EN_cmd_EN_title,"Can you put on ""Every Night""?","[""CT-14f185253831fd000a1d38bd""]",[],source_train,pending,pending
+ENPREP-4b793577cc04837fc1643715,English-source candidates,EN_cmd_EN_title,Could you play Second Chances by Imagine Dragons?,"[""CT-2b9b710e5faae2eecbfce4ae""]",[],source_train,pending,pending
+ENPREP-5d97a7b026656487c917590a,English-source candidates,EN_cmd_EN_title,"Can you put on ""Second Chances""?","[""CT-2b9b710e5faae2eecbfce4ae""]",[],source_train,pending,pending
+ENPREP-b14e6fe889f5a33347d0daa0,English-source candidates,EN_cmd_EN_title,Put on Who We Are by Imagine Dragons.,"[""CT-f5775a993900802857d0d83a""]",[],source_train,pending,pending
+ENPREP-8359549fcc51a08e707d281d,English-source candidates,EN_cmd_EN_title,"I want to hear ""Who We Are"".","[""CT-f5775a993900802857d0d83a""]",[],source_train,pending,pending
+ENPREP-eb5f21dbd129e258316c7553,English-source candidates,EN_cmd_EN_title,I'd like to hear Lay Your Head on Me by Juanes.,"[""CT-8f6ef6a0af37a34b51327933""]",[],source_train,pending,pending
+ENPREP-5e1f4610aaeb54a0df5df27f,English-source candidates,EN_cmd_EN_title,"Find the Juanes song with ""lay your head"" in the title.","[""CT-8f6ef6a0af37a34b51327933""]",[],source_train,pending,pending
+ENPREP-73106335025613438d5047b2,English-source candidates,EN_cmd_EN_title,Put on Goodbye for Now by Juanes.,"[""CT-b70a2e6b95bf9af62d43a5dc""]",[],source_train,pending,pending
+ENPREP-ae503b599dd155dcff88fb99,English-source candidates,EN_cmd_EN_title,"Play ""Goodbye for Now"".","[""CT-b70a2e6b95bf9af62d43a5dc""]",[],source_train,pending,pending
+ENPREP-17419b7c6beb9b2ecf791752,English-source candidates,EN_cmd_EN_title,Could you play Pineapple by KAROL G?,"[""CT-1c4f5f336d3973dc233d07a5""]",[],source_train,pending,pending
+ENPREP-0db206d67fdba6f19078bfe7,English-source candidates,EN_cmd_EN_title,"Play ""Pineapple"".","[""CT-1c4f5f336d3973dc233d07a5""]",[],source_train,pending,pending
+ENPREP-8a8c8c55bb85392f154e87e6,English-source candidates,EN_cmd_EN_title,Put on Keep My Cool by Luis Fonsi.,"[""CT-ee17035d083faeb429865f5b""]",[],source_train,pending,pending
+ENPREP-8d78a13065bd3dd9b502f984,English-source candidates,EN_cmd_EN_title,"Play ""Keep My Cool"".","[""CT-ee17035d083faeb429865f5b""]",[],source_train,pending,pending
+ENPREP-6b6286dfdca310dc2a8918b9,English-source candidates,EN_cmd_EN_title,Play Turn It Up by Luis Fonsi.,"[""CT-f36be82ff16810e3ab15fae5""]",[],source_train,pending,pending
+ENPREP-1332deba8e57cd7a34134058,English-source candidates,EN_cmd_EN_title,"Play ""Turn It Up"".","[""CT-f36be82ff16810e3ab15fae5""]",[],source_train,pending,pending
+ENPREP-42eae92f49ab8b355021206f,English-source candidates,EN_cmd_EN_title,Could you play Save Me by Luis Fonsi?,"[""CT-825d78369da4b4bcdea008eb""]",[],source_train,pending,pending
+ENPREP-51c80372bab9526166020f3c,English-source candidates,EN_cmd_EN_title,"I want to hear ""Save Me"".","[""CT-825d78369da4b4bcdea008eb""]",[],source_train,pending,pending
+ENPREP-8e19ebc0d4d9839044e8330f,English-source candidates,EN_cmd_EN_title,Play Let’s Get Out by Natalia Lafourcade.,"[""CT-46e7016f1a14ece552137d52""]",[],source_train,pending,pending
+ENPREP-c5bbbda98e83ce982b7fa605,English-source candidates,EN_cmd_EN_title,"Can you put on ""Let’s Get Out""?","[""CT-46e7016f1a14ece552137d52""]",[],source_train,pending,pending
+ENPREP-3a4ce71793deeff2de5f6fbf,English-source candidates,EN_cmd_EN_title,Find Below Zero by Sebastián Yatra.,"[""CT-321179f9f757a8f1b85f8307""]",[],source_train,pending,pending
+ENPREP-d42a83c98b02b1eb2759064e,English-source candidates,EN_cmd_EN_title,"Play ""Below Zero"".","[""CT-321179f9f757a8f1b85f8307""]",[],source_train,pending,pending
+ENPREP-2e32bdd4b2bb15f1ffa1909c,English-source candidates,EN_cmd_EN_title,Could you play Animal City by Shakira?,"[""CT-716183855a79c55c06f03ff2""]",[],source_train,pending,pending
+ENPREP-5ec0b38be5275321f69e452e,English-source candidates,EN_cmd_EN_title,"I want to hear ""Animal City"".","[""CT-716183855a79c55c06f03ff2""]",[],source_train,pending,pending
+ENPREP-7b35f929391fe12a88bdb201,English-source candidates,EN_cmd_EN_title,Play Spotlight by Shakira.,"[""CT-227251f50c1098d8746277f7""]",[],source_train,pending,pending
+ENPREP-8b0128316bdc72198869aaa7,English-source candidates,EN_cmd_EN_title,"Play ""Spotlight"".","[""CT-227251f50c1098d8746277f7""]",[],source_train,pending,pending
+ENPREP-70f0ab49cacd69bb86b587c4,English-source candidates,EN_cmd_EN_title,I'd like to hear Don’t Break My Heart by The Weeknd.,"[""CT-f286f65ee4961f3ea4b7bf67""]",[],source_train,pending,pending
+ENPREP-266fb9d18487d3e51ca258b3,English-source candidates,EN_cmd_EN_title,"Find the The Weeknd song with ""break my heart"" in the title.","[""CT-f286f65ee4961f3ea4b7bf67""]",[],source_train,pending,pending
