@@ -70,6 +70,14 @@ IDs and prompt fingerprints; there are no held-out labels, family links or texts
 Treat it as a trusted read-only artifact and retain the original freeze to reproduce
 the audit. Hashes check integrity; they are not signatures or anonymization.
 
+## Export reviewed inputs
+
+The steward can use
+[`scripts/export_adaptation_inputs.py`](../scripts/export_adaptation_inputs.py)
+to validate and export explicitly reviewed requests and assignments.
+See [the export guide](adaptation-input-export.md) for usage, readiness
+semantics, and the separate trainer/evaluator handoff.
+
 ## Fit and predict
 
 Deliver `training/source_train.jsonl` and `training/target_train.jsonl` as four-field
