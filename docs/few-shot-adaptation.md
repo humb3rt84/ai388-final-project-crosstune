@@ -65,6 +65,9 @@ padded, repeated, or silently borrowed from another role. A “ready” prefligh
 metadata only, not model quality or final publication approval.
 
 The trainer receives `lock.json`, **not** `assignments.csv` or any dev/test gold.
+The v2 lock binds the steward's reservation policy by digest, not by song IDs
+or answer sets. Regenerate older locks with preflight or the exporter. The
+trainer does not need the policy file to read a current lock.
 The lock binds the three input file hashes. Its dev/test entries contain only example
 IDs and prompt fingerprints; there are no held-out labels, family links or texts.
 Treat it as a trusted read-only artifact and retain the original freeze to reproduce

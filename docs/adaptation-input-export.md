@@ -20,6 +20,12 @@ separators such as U+0085 and U+2028 inside a query do not start a new record.
 Pair acceptance is not role-specific approval. A review CSV such as
 `ashka.csv` cannot be supplied directly to this command.
 
+The shared preflight/export audit enforces the
+[Bruno reservation](../reports/working-catalog-2026-11-25/README.md#first-two-family-reservations).
+An accepted alternative from the reserved family is enough to reject a training
+row. A retired synthetic request cannot become dev/test gold by changing its ID.
+Locks made before this check must be regenerated; do not edit a v1 lock to reuse it.
+
 ## Command
 
 These paths represent future reviewed inputs:

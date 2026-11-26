@@ -9,6 +9,7 @@ from pathlib import Path
 
 from scripts import adaptation_freeze as freeze
 from scripts import build_working_catalog as work
+from scripts import recording_reservations as reservations
 
 
 PACKET = work.ROOT / "reports/working-catalog-2026-11-25"
@@ -20,7 +21,8 @@ def csv_rows(raw):
 
 
 def ledger(eid, role, *ids):
-    return {"example_id": eid, "role": role, "accepted_song_ids": json.dumps(ids)}
+    return {"example_id": eid, "role": role, "accepted_song_ids": json.dumps(ids),
+            "normalized_query_sha256": freeze.sha(freeze.normalize(eid).encode())}
 
 
 class WorkingCatalogTests(unittest.TestCase):
@@ -106,3 +108,49 @@ class WorkingCatalogTests(unittest.TestCase):
             for rows, code in [([good], 0), ([bad], 2), ([good, good], 2)]:
                 path.write_bytes(work.csv_bytes(rows))
                 self.assertEqual(work.main(["--check-assignments", str(path)]), code)
+
+    def test_withdrawn_synthetic_requests_are_history_not_gold(self):
+        retired = [r for r in work.load(work.REQUESTS) if r["proposed_role"] == work.WITHHELD]
+        self.assertEqual(len(retired), 2)
+        for original in retired:
+            eid = original["example_id"]
+            h = freeze.sha(freeze.normalize(original["query_text"]).encode("utf-8"))
+            for role in freeze.ROLES:
+                for key, digest in ((eid, "a" * 64), ("renamed-fixture", h)):
+                    with self.subTest(role=role, eid=key), self.assertRaisesRegex(ValueError, "withdrawn"):
+                        row = ledger(key, role, work.BRUNO) | {"normalized_query_sha256": digest}
+                        work.check_roles([row], self.ids, self.holds)
+            altered = original | {"candidate_answer_ids": json.dumps(["CT-4249032dfdb015655b586677"])}
+            with self.assertRaisesRegex(ValueError, "named recording"):
+                work.check_roles([altered], self.ids, self.holds, proposal=True)
+
+    def test_pinned_policy_is_the_recorded_decision_not_a_title_rule(self):
+        policy = json.loads(reservations.POLICY.read_bytes())
+        self.assertEqual(reservations.POLICY_SHA256, freeze.sha(reservations.POLICY.read_bytes()))
+        row, = [r for r in work.load(work.SOURCE) if r["intended_song_id"] == work.BRUNO]
+        self.assertEqual(policy["named_recording_id"], row["intended_song_id"])
+        self.assertEqual(policy["withdrawn_id_to_normalized_query_sha256"], {
+            row[f"{kind}_example_id"]: reservations.fingerprint(row[f"{kind}_query"])
+            for kind in ("full", "alternate")
+        })
+        self.assertEqual(policy["recordings"], {
+            sid: self.catalog.rows[sid]["recording_mbid"]
+            for sid, h in self.holds.items() if h["named_recording_id"] == work.BRUNO
+        })
+        fixture = {
+            "alias": {"recording_mbid": row["recording_mbid"]},
+            "related": {}, "unrelated": {"title": "Just the Way You Are", "primary_artist": "Fixture Band"},
+        }
+        groups = {"alias": "reviewed-family", "related": "reviewed-family", "unrelated": "another-work"}
+        held = reservations.family_members(fixture, groups)
+        self.assertEqual(held, {"alias", "related"})
+        with self.assertRaisesRegex(ValueError, "reserved against"):
+            reservations.check_request("fixture", "1" * 64, "source_train", ("unrelated", "related"), held)
+        reservations.check_request("fixture", "1" * 64, "source_train", ("unrelated",), held)
+
+    def test_known_versions_cannot_be_split_into_unrelated_groups(self):
+        rows = self.catalog.rows
+        groups = {sid: h["family_hint"] for sid, h in self.holds.items()}
+        groups[work.BRUNO] = "incorrectly-separated-mix"
+        with self.assertRaisesRegex(ValueError, "must share one song family"):
+            reservations.family_members({sid: rows[sid] for sid in groups}, groups)

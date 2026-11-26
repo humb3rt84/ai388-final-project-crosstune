@@ -39,6 +39,8 @@ on:
       - 'reports/experiment-split-proposal-2026-11-25/*.csv'
       - 'scripts/build_working_catalog.py'
       - 'tests/test_working_catalog.py'
+      - 'scripts/recording_reservations.py'
+      - 'config/bruno-family-reservation.json'
       - 'tests/test_complete_popularity_snapshot.py'
       - 'data/pilot-review-v1/**'
       - 'data/pilot-review-followup-2026-11-14/**'

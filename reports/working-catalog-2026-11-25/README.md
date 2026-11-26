@@ -28,15 +28,24 @@ The [reservation file](family-reservations.csv) covers five known catalog
 recordings, not five test requests:
 
 - Keep all three listed *Just the Way You Are* versions in the searchable
-  catalog but out of source and target training. The two existing Bruno
-  requests remain withheld, not recycled as independent test requests.
+  catalog but out of source and target training labels, including as alternate
+  answers. Only the **Steve Smart & Westfunk club mix (7:06)** matches the
+  two archived synthetic requests. The 3:55 bootleg remix and the 3:58 version
+  with Lupe Fiasco do not. See the [version review](../experiment-split-proposal-2026-11-25/english-source-request-review.csv).
+  Both old requests stay withheld from **all** roles. The evaluation reservation
+  is for *new, independently written* requests, not for recycling those two.
 - Keep the *Six Feet Under* family available for English-source training;
   do not use its Gazzo or Jerry Folk remix for evaluation under this policy.
   This does not approve either version for training or make Jerry Folk an
   acceptable answer to a request explicitly naming Gazzo.
 
-The audit checks every candidate answer, including alternatives. These are
-operational holds, **not a full family map or a test freeze**. The working
+The [text-free Bruno policy](../../config/bruno-family-reservation.json) is
+checked by the adaptation preflight and exporter even when the standalone
+check below was not run. It recognizes the known recording IDs/MBIDs and
+follows the steward's family map. It rejects both old example IDs and copies
+of their normalized wording under a new ID. It does not infer the answer to
+a new request or change how the ranker treats any song. These are operational
+holds, **not a full family map or a test freeze**. The working
 catalog sets `review_status=pending`; it is not a role-approved input to
 [the exporter](../../docs/adaptation-input-export.md). Keep the complete family
 adjudication, role approvals and evaluator-only gold separate. Reserve the
@@ -54,7 +63,8 @@ python -m unittest discover -s tests -p 'test_working_catalog.py' -v
 ```
 
 To check a future text-free role ledger against this exact candidate pool
-and the two known reservations, run:
+and the two known reservations, supply `example_id`, `role`, `accepted_song_ids`
+and the protocol's `normalized_query_sha256`:
 
 ```sh
 python -m scripts.build_working_catalog --check-assignments path/to/assignments.csv

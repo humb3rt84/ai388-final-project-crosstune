@@ -10,6 +10,7 @@ from dataclasses import dataclass
 from pathlib import Path
 
 from prepare_data import CONDITIONS
+from scripts import recording_reservations as reservations
 from scripts.retrieval_baselines import normalize
 
 
@@ -18,7 +19,7 @@ TARGET = "target_train"
 ROLES = (SOURCE, TARGET, "dev", "test")
 ENGLISH = "EN_cmd_EN_title"
 BUDGETS = (50, 200)
-FORMAT = "crosstune-adaptation-lock-v1"
+FORMAT = "crosstune-adaptation-lock-v2"
 GOLD = {"example_id", "query_text", "condition", "accepted_song_ids"}
 PROMPT = {"example_id", "query_text"}
 
@@ -108,6 +109,7 @@ def audit(catalog: Catalog, families: bytes, assignments: bytes, provenance: str
     candidates = set(catalog.rows)
     if groups.keys() != candidates:
         raise ValueError("family manifest must cover the entire candidate catalog exactly")
+    reserved = reservations.family_members(catalog.rows, groups)
 
     parts: dict[str, dict] = {role: {} for role in ROLES}
     counts = {role: Counter() for role in ROLES}
@@ -132,6 +134,7 @@ def audit(catalog: Catalog, families: bytes, assignments: bytes, provenance: str
         seen_ids.add(eid)
         seen_texts.add(hashes["normalized_query_sha256"])
         ids = accepted(json.loads(row["accepted_song_ids"]), candidates)
+        reservations.check_request(eid, hashes["normalized_query_sha256"], role, ids, reserved)
         for sid in ids:
             group = groups[sid]
             if family_role.setdefault(group, role) != role:
@@ -162,6 +165,7 @@ def audit(catalog: Catalog, families: bytes, assignments: bytes, provenance: str
               "missing_conditions": missing_conditions,
               "accepted_family_counts": dict(Counter(family_role.values()))}
     lock = {"format": FORMAT, "data_kind": "fictional_fixture" if fictional else "reviewed",
+            "reservation_policy_sha256": reservations.POLICY_SHA256,
             "provenance": text(provenance, "freeze provenance"), "catalog_sha256": catalog.sha256,
             "families_sha256": sha(families), "assignments_sha256": sha(assignments),
             "partitions": parts}
@@ -171,8 +175,10 @@ def audit(catalog: Catalog, families: bytes, assignments: bytes, provenance: str
 def read_lock(path: Path, catalog: Catalog) -> tuple[dict, str]:
     raw = path.read_bytes()
     lock = json.loads(raw)
-    if lock["format"] != FORMAT or lock["catalog_sha256"] != catalog.sha256:
-        raise ValueError("catalog bytes or lock format differ from preflight")
+    if lock.get("format") != FORMAT or lock.get("reservation_policy_sha256") != reservations.POLICY_SHA256:
+        raise ValueError("lock predates or differs from the reservation policy; rerun preflight or export")
+    if lock["catalog_sha256"] != catalog.sha256:
+        raise ValueError("catalog bytes differ from preflight")
     return lock, sha(raw)
 
 

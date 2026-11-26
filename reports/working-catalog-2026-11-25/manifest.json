@@ -1,7 +1,7 @@
 {
   "base_candidates": 800,
   "base_commit": "407ca9a3ca6936de33be932da355a62a8b80452b",
-  "builder_sha256": "e116d18213d3dcbdd7886ce34ab5f830c9ac6d47442ebe7fd82189e775d95e8b",
+  "builder_sha256": "83a6a3ae730bb47558a418f072b0d8b5f2cc84d186eca34dec1afd82baf41e04",
   "dev_requests_covered": 30,
   "eligibility_report_sha256": "7345cb121dc3d0d06f4f5a785d1c2caab002080714e61727a00a946db8d237ff",
   "eligibility_review_commit": "484e07a2b56e107357e309f1b6a7fd140428fa3d",
@@ -39,6 +39,7 @@
     "withhold_pending_evaluation_reservation": 2
   },
   "reconciliation": "https://github.com/humb3rt84/ai388-final-project-crosstune/pull/20#issuecomment-7153691451",
+  "reservation_policy_sha256": "48855d1a126afc9a00ff3c131ebd136ecc2d433ada68ee4f5858b120766b2f03",
   "restored": [
     "CT-181a609f966788b892a6b4fe",
     "CT-37578293bea380363f3cca92",

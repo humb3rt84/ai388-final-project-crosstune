@@ -1,0 +1,15 @@
+{
+  "source": "reports/experiment-split-proposal-2026-11-25/english-source-request-review.csv",
+  "policy": "evaluation_only",
+  "family_hint": "GR-d0123363850bdc9ca0e93891",
+  "named_recording_id": "CT-4d6d15235fef138103518789",
+  "recordings": {
+    "CT-4d6d15235fef138103518789": "15244093-f9e4-47ef-8cad-7f11038e6b5f",
+    "CT-36eb8796c5e5feb01ec950d3": "3b9b70a1-1d5f-4a33-b41a-19a4afc61235",
+    "CT-4249032dfdb015655b586677": "0d699ab7-0fda-49c0-8185-1ca7e275f2a5"
+  },
+  "withdrawn_id_to_normalized_query_sha256": {
+    "ENPREP-cdb463e3e3e41ce0e5926bd3": "e3d185767c5a6e0d2ddc92102be85d6954599f4f749e2ce419d1ff04cd897673",
+    "ENPREP-cb240c49de4ce301257d229c": "b619389ced565bfb7060d1288743e403313f913da84697fa0ff37bd409f884de"
+  }
+}

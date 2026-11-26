@@ -9,6 +9,7 @@ from collections import Counter
 from pathlib import Path
 
 from scripts import adaptation_freeze as freeze
+from scripts import recording_reservations as reservations_policy
 from scripts.retrieval_baselines import normalize
 
 
@@ -45,7 +46,7 @@ OMIT = {
 }
 BRUNO = "CT-4d6d15235fef138103518789"
 GAZZO = "CT-ab5a8b56aae282492e46fc90"
-WITHHELD = "withhold_pending_evaluation_reservation"
+WITHHELD = reservations_policy.WITHHELD
 ALLOWED = {"reserve_for_evaluation": {"dev", "test"}, "available_for_source": {freeze.SOURCE}}
 
 
@@ -104,10 +105,14 @@ def check_roles(rows, catalog_ids, holds, *, proposal=False):
     role_key, ids_key = ("proposed_role", "candidate_answer_ids") if proposal else ("role", "accepted_song_ids")
     seen_roles = {}
     counts = Counter()
+    reserved = {sid for sid, h in holds.items() if h["working_policy"] == "reserve_for_evaluation"}
     for eid, row in index(rows, "example_id").items():
         role = row[role_key]
         require(role in freeze.ROLES or (proposal and role == WITHHELD), f"{eid}: unknown role")
         ids = freeze.accepted(json.loads(row[ids_key]), catalog_ids)
+        normalized_sha = (reservations_policy.fingerprint(row["query_text"]) if proposal else
+                          freeze.checksum(row["normalized_query_sha256"], "normalized_query_sha256"))
+        reservations_policy.check_request(eid, normalized_sha, role, ids, reserved, proposal=proposal)
         counts[role] += 1
         for sid in ids:
             if sid not in holds or role == WITHHELD:
@@ -165,6 +170,7 @@ def materialize():
     summary = {
         "status": "working_not_frozen", "base_commit": "407ca9a3ca6936de33be932da355a62a8b80452b",
         "inputs_sha256": PINS, "builder_sha256": freeze.sha(Path(__file__).read_bytes()),
+        "reservation_policy_sha256": reservations_policy.POLICY_SHA256,
         "outputs_sha256": {name: freeze.sha(data) for name, data in files.items()},
         "eligibility_review_commit": "484e07a2b56e107357e309f1b6a7fd140428fa3d",
         "eligibility_report_sha256": "7345cb121dc3d0d06f4f5a785d1c2caab002080714e61727a00a946db8d237ff",
@@ -190,7 +196,7 @@ def main(argv=None):
         files, ids, holds = materialize()
         if args.check_assignments:
             rows = freeze.csv_rows(args.check_assignments.read_bytes(),
-                                   {"example_id", "role", "accepted_song_ids"}, exact=False)
+                                   {"example_id", "role", "accepted_song_ids", "normalized_query_sha256"}, exact=False)
             print("Coverage and known reservations only:", check_roles(rows, ids, holds))
         else:
             args.out.mkdir(parents=True, exist_ok=False)
