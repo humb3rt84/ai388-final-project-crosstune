@@ -22,7 +22,10 @@ model, or turn source metadata into gold.
    only needs ID and text. For real scoring use `--scope reviewed`, with
    `writer_id`, distinct `reviewer_id`, `review_status=approved` and
    `source_type=human_authored_declared`, as in `prepare_data.py import-gold`.
-   Declarations are not independently verified by the software. The three
+   Declarations are not independently verified by the software. Reviewed
+   scoring and human-gold import also reject the two withdrawn synthetic
+   Bruno requests by ID or normalized fingerprint. This does not prevent
+   genuinely new evaluation requests for the reserved family. The three
    conditions must all be present for a reviewed **test**. `--scope smoke` is
    for engineering checks, not a back door for scoring an unreviewed pilot.
 4. Human adjudicators supply the accepted **catalog** IDs. `match_policy=generic`

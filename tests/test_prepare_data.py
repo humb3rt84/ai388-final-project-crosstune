@@ -390,6 +390,12 @@ class HumanImportTests(unittest.TestCase):
         self.input.write_text(data.csv_text(self.rows, data.HUMAN_FIELDS), encoding="utf-8")
         data.import_gold(argparse.Namespace(dataset=self.dataset, input=self.input, out=self.out))
 
+    def test_withdrawn_synthetic_example_is_not_independent_gold(self):
+        self.rows[0]["example_id"] = "ENPREP-cdb463e3e3e41ce0e5926bd3"
+        with self.assertRaisesRegex(ValueError, "withdrawn"):
+            self.import_rows()
+        self.assertFalse(self.out.exists())
+
     def test_valid_annotations_export_with_provenance_caution(self):
         self.import_rows()
         manifest = data.verify_bundle(self.out, "human_gold")

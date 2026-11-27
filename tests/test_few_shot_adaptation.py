@@ -96,6 +96,21 @@ class AdaptationTests(unittest.TestCase):
                         "--provenance", "invented fixture", "--fictional", "--out", self.lock.parent,
                         expected=expected)
 
+    def test_legacy_locks_need_a_new_reservation_audit(self):
+        self.make_lock()
+        lock = obj(self.lock)
+        self.assertEqual(lock["reservation_policy_sha256"], f.reservations.POLICY_SHA256)
+        for key, value in (("format", "crosstune-adaptation-lock-v1"), ("reservation_policy_sha256", "0" * 64)):
+            self.lock.write_bytes(f.packed(lock | {key: value}))
+            with self.assertRaisesRegex(ValueError, "rerun preflight or export"):
+                f.read_lock(self.lock, self.catalog)
+
+    def test_preflight_rejects_copied_withdrawn_prompt_before_writing_lock(self):
+        copied = '  PLAY   "JUST THE WAY YOU ARE (STEVE SMART & WESTFUNK CLUB MIX)"!!!'
+        self.add("dev", "renamed-fixture", copied, ["d"], EN)
+        self.assertIn("withdrawn", self.make_lock(expected=2))
+        self.assertFalse(self.lock.exists())
+
     def fit(self, seed=37, out="en", extra=()):
         model = self.root / out / "model.json"
         self.cli("fit-source", "--lock", self.lock, "--train-dir", self.root, "--seed", seed,

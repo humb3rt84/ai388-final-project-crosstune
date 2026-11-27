@@ -54,6 +54,17 @@ class EvaluationFlow(unittest.TestCase):
         path.write_text(text, encoding="utf-8")
         return path
 
+    def test_reviewed_scorer_rejects_a_renamed_withdrawn_synthetic_query(self):
+        q = self.gold[0] | {
+            "example_id": "fixture-copy", "query_text": 'PLAY "Just the Way You Are (Steve Smart & Westfunk club mix)"!',
+            "review_status": "approved", "writer_id": "fixture-a", "reviewer_id": "fixture-b",
+            "source_type": "human_authored_declared",
+        }
+        candidates = ev.catalog(self.catalog)
+        families = ev.family_map(self.families, candidates)
+        with self.assertRaisesRegex(ValueError, "withdrawn"):
+            ev.gold_rows({q["example_id"]: q}, candidates, families, "reviewed", "dev")
+
     def jsonl(self, name, rows):
         return self.write(name, ev.data.jsonl_text(rows))
 

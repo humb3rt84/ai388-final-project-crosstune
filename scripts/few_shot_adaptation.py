@@ -18,7 +18,7 @@ from scripts.adaptation_freeze import (
 
 
 def config() -> dict:
-    paths = [Path(__file__), Path(freeze.__file__), Path(lexical.__file__)]
+    paths = [Path(__file__), Path(freeze.__file__), Path(lexical.__file__), Path(freeze.reservations.__file__)]
     return {"algorithm": "full-catalog online linear margin head v1", "epochs_per_stage": 1,
             "margin": 1.0, "step": 0.5, "source_replay": False,
             "features": ["exact_reciprocal_rank", "title_token_coverage", "artist_token_coverage"],

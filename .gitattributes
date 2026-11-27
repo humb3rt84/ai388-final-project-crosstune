@@ -2,3 +2,7 @@
 data/** -text
 reports/propuesta-800-listenbrainz-2026-11-22/** -text
 scripts/propose_complete_popularity.py -text
+reports/experiment-split-proposal-2026-11-25/*.csv -text
+reports/working-catalog-2026-11-25/** -text
+config/bruno-family-reservation.json -text
+scripts/build_working_catalog.py -text

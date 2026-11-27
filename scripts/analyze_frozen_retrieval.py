@@ -18,6 +18,7 @@ from time import perf_counter
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 import prepare_data as data
+from scripts import recording_reservations as reservations
 from scripts.retrieval_baselines import rank_exact, rank_fuzzy
 
 
@@ -144,6 +145,9 @@ def family_map(path, candidates):
 
 def gold_rows(queries, candidates, families, scope, split):
     seen = set()
+    if scope == "reviewed":
+        reserved = reservations.family_members(candidates, {s: f["split_group_id"] for s, f in families.items()},
+                                                {s: f["split"] for s, f in families.items()})
     for i, q in queries.items():
         condition = q.get("condition")
         if not isinstance(condition, str) or condition not in data.CONDITIONS:
@@ -169,6 +173,7 @@ def gold_rows(queries, candidates, families, scope, split):
         if q.get("split", split) != split:
             raise data.DataError(f"{i}: annotation split disagrees with the frozen split")
         if scope == "reviewed":
+            reservations.check_request(i, reservations.fingerprint(q["query_text"]), split, ids, reserved)
             author = data.text_value(q.get("writer_id"), f"{i}: writer_id")
             reviewer = data.text_value(q.get("reviewer_id"), f"{i}: reviewer_id")
             if (q.get("review_status") != "approved" or data.normalized(author) == data.normalized(reviewer)
@@ -414,7 +419,7 @@ def main(argv=None):
     args = parser.parse_args(argv)
     try:
         (lexical if args.command == "lexical" else score)(args)
-    except (data.DataError, OSError, csv.Error, UnicodeDecodeError) as exc:
+    except (data.DataError, reservations.ReservationError, OSError, csv.Error, UnicodeDecodeError) as exc:
         logging.error("%s", exc)
         return 2
     return 0

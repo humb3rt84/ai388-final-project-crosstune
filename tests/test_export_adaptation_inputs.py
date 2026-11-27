@@ -191,6 +191,33 @@ class ExportTests(unittest.TestCase):
             f.sha(text.encode("utf-8")), hashes["query_sha256"]
         )
 
+    def test_export_blocks_reserved_version_as_secondary_training_answer(self):
+        # Use a reserved ID as a canary; no real request or human decision is used.
+        sibling = "CT-4249032dfdb015655b586677"
+        with self.catalog.open("a", encoding="utf-8", newline="") as stream:
+            csv.writer(stream).writerow([sibling, "Fixture recording", "Fictional Band", "en"])
+        with self.families.open("a", encoding="utf-8", newline="") as stream:
+            csv.writer(stream).writerow([sibling, "fixture-reserved"])
+        self.add("source_train", "source-canary", "Another fictional query", ["s", sibling], EN)
+        with self.assertRaisesRegex(ValueError, "reserved"):
+            self.export()
+        self.assertFalse(self.out.exists())
+
+    def test_new_fixture_prompt_can_use_reserved_family_for_evaluation(self):
+        sid = "CT-4d6d15235fef138103518789"
+        with self.catalog.open("a", encoding="utf-8", newline="") as stream:
+            csv.writer(stream).writerow([sid, "Fixture recording", "Fictional Band", "en"])
+        with self.families.open("a", encoding="utf-8", newline="") as stream:
+            csv.writer(stream).writerow([sid, "fixture-reserved"])
+        self.add("test", "test-canary", "New fictional prompt for the held family", [sid], EN)
+        self.export()
+        self.assertEqual(self.catalog.read_bytes(), (self.out / "catalog.csv").read_bytes())
+        gold = read_jsonl(self.out / "evaluator/test-gold.jsonl")
+        self.assertEqual([r["accepted_song_ids"] for r in gold if r["example_id"] == "test-canary"], [[sid]])
+        for role in ("source_train", "target_train"):
+            self.assertTrue(all(sid not in r["accepted_song_ids"]
+                                for r in read_jsonl(self.out / f"training/{role}.jsonl")))
+
     def test_hashes_copies_and_deterministic_exports(self):
         self.export()
         manifest = json.loads(

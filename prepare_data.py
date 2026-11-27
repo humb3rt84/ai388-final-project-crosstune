@@ -26,6 +26,8 @@ from urllib.parse import urlencode, urlparse
 from urllib.request import Request, urlopen
 from uuid import UUID
 
+from scripts import recording_reservations as reservations
+
 
 VERSION = "0.1.0"
 API = "https://musicbrainz.org/ws/2"
@@ -497,6 +499,8 @@ def check_catalog(rows: list[Row], final: bool = False) -> dict[str, Row]:
         by_id[key] = row
     if not by_id:
         raise DataError("Empty catalog")
+    if final:
+        reservations.family_members(by_id, {sid: r["split_group_id"] for sid, r in by_id.items()})
     return by_id
 
 
@@ -882,6 +886,7 @@ def import_gold(args: argparse.Namespace) -> None:
     require_new_output(args.out)
     catalog, outputs = validate_dataset(args.dataset)
     by_id = {row["song_id"]: row for row in catalog}
+    reserved = reservations.family_members(by_id, {sid: r["split_group_id"] for sid, r in by_id.items()})
     generated = {
         normalized(text_value(record["query_text"], "query_text"))
         for records in outputs.values() for record in records
@@ -913,6 +918,7 @@ def import_gold(args: argparse.Namespace) -> None:
         if (not accepted or not all(isinstance(value, str) and value in by_id for value in accepted)
                 or key not in accepted or len(set(accepted)) != len(accepted)):
             raise DataError(f"{example_id}: invalid accepted gold IDs")
+        reservations.check_request(example_id, reservations.fingerprint(query), "test", accepted, reserved)
         for accepted_id in accepted:
             accepted_key = text_value(accepted_id, "accepted ID")
             if (by_id[accepted_key]["split"] != "test"
@@ -982,7 +988,7 @@ def main(argv: Sequence[str] | None = None) -> int:
     try:
         run: Callable[[argparse.Namespace], object] = args.run
         run(args)
-    except (DataError, OSError, UnicodeError) as exc:
+    except (DataError, reservations.ReservationError, OSError, UnicodeError) as exc:
         LOG.error("event=failed message=%s", exc)
         return 2
     return 0

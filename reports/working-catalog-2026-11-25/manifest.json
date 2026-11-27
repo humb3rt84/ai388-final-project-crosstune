@@ -1,0 +1,51 @@
+{
+  "base_candidates": 800,
+  "base_commit": "407ca9a3ca6936de33be932da355a62a8b80452b",
+  "builder_sha256": "83a6a3ae730bb47558a418f072b0d8b5f2cc84d186eca34dec1afd82baf41e04",
+  "dev_requests_covered": 30,
+  "eligibility_report_sha256": "7345cb121dc3d0d06f4f5a785d1c2caab002080714e61727a00a946db8d237ff",
+  "eligibility_review_commit": "484e07a2b56e107357e309f1b6a7fd140428fa3d",
+  "family_policy_members": {
+    "available_for_source": 2,
+    "reserve_for_evaluation": 3
+  },
+  "inputs_sha256": {
+    "data/collection-v1/catalog_candidates.csv": "1fcf93d44410de7647b50cb14afdc37063da1be33910e1b48106a6548c22a168",
+    "data/curation-v2/catalog_review_ashka_2026-11-18.csv": "9b6cf0c5792169dc7bc06498a28ad08898bd52c886d2c899cb117faa2cf582c5",
+    "data/listenbrainz-popularity-v1/popularity.csv": "1b1e6c1c6a39abc01405f067897305b195ff868b7a12ad46350c072a521f0248",
+    "reports/experiment-split-proposal-2026-11-25/catalog-amendment-proposal.csv": "f583a039e592ce02e41187edf0c0947eaeda4ed5461dcc4c515cde4d603eea74",
+    "reports/experiment-split-proposal-2026-11-25/english-source-request-review.csv": "da676b8073ddb113289d835e869616981b4cc5ffa2757e8429fcf94c3df78ba8",
+    "reports/experiment-split-proposal-2026-11-25/request-plan.csv": "ce6ad085b87d4ed8a210e57b12335486026504f8dcdbc3f2bb52b1f623be0ef7",
+    "reports/propuesta-800-listenbrainz-2026-11-22/popularidad_800_sin_vacios.csv": "d19689894b9bb9ab7b972c41c98ce476dfd7ec0010803039888867780030b29a",
+    "reports/propuesta-800-listenbrainz-2026-11-22/reconsulta.csv": "2457380a72cb5f8f115038c0912c251f846d2074bf51351e42b56b7f72606629"
+  },
+  "omissions": {
+    "exclude_current_scope": 5,
+    "hold_for_evidence": 3
+  },
+  "outputs_sha256": {
+    "catalog.csv": "55f53a6233014a59780fa348aa2f98ae0d6baa1b7b67e7e0ccce9bfd3ac41e53",
+    "family-reservations.csv": "7df511b5a7cd162cb8707e1fc31eb082a0cba856cd2c23caa07f3ceaef10a4fb",
+    "omissions.csv": "19175883d4ff0785ddbf1daf1f8d9331b66abd31a2e3cc5f2ee574a163482740"
+  },
+  "popularity": {
+    "returned_counts": 792,
+    "returned_null": 3
+  },
+  "proposed_request_counts": {
+    "dev": 30,
+    "source_train": 48,
+    "target_train": 50,
+    "withhold_pending_evaluation_reservation": 2
+  },
+  "reconciliation": "https://github.com/humb3rt84/ai388-final-project-crosstune/pull/20#issuecomment-7153691451",
+  "reservation_policy_sha256": "48855d1a126afc9a00ff3c131ebd136ecc2d433ada68ee4f5858b120766b2f03",
+  "restored": [
+    "CT-181a609f966788b892a6b4fe",
+    "CT-37578293bea380363f3cca92",
+    "CT-8985322a465b0495932dbc29"
+  ],
+  "roles_approved_by_this_build": 0,
+  "status": "working_not_frozen",
+  "working_candidates": 795
+}

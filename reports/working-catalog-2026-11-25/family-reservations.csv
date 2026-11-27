@@ -1,0 +1,6 @@
+song_id,title,primary_artist,family_hint,named_recording_id,working_policy,role_approval
+CT-36eb8796c5e5feb01ec950d3,Just the Way You Are (remix),Bruno Mars,GR-d0123363850bdc9ca0e93891,CT-4d6d15235fef138103518789,reserve_for_evaluation,pending
+CT-4249032dfdb015655b586677,Just the Way You Are (2010 remix),Bruno Mars,GR-d0123363850bdc9ca0e93891,CT-4d6d15235fef138103518789,reserve_for_evaluation,pending
+CT-4d6d15235fef138103518789,Just the Way You Are (Steve Smart & Westfunk club mix),Bruno Mars,GR-d0123363850bdc9ca0e93891,CT-4d6d15235fef138103518789,reserve_for_evaluation,pending
+CT-0cc7e5e3f545e9c15cb78ab6,Six Feet Under (Jerry Folk remix),Billie Eilish,GR-454ec92ed3d4c355491b2b01,CT-ab5a8b56aae282492e46fc90,available_for_source,pending
+CT-ab5a8b56aae282492e46fc90,Six Feet Under (Gazzo remix),Billie Eilish,GR-454ec92ed3d4c355491b2b01,CT-ab5a8b56aae282492e46fc90,available_for_source,pending

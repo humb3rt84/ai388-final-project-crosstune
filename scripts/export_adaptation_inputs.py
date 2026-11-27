@@ -7,6 +7,7 @@ import sys
 from pathlib import Path
 
 from scripts import adaptation_freeze as freeze
+from scripts import recording_reservations as reservations
 from scripts import retrieval_baselines as lexical
 
 
@@ -131,6 +132,7 @@ def export_inputs(
         "format": "crosstune-adaptation-export-v1",
         "data_kind": lock["data_kind"],
         "provenance": provenance,
+        "reservation_policy_sha256": lock["reservation_policy_sha256"],
         "input_sha256": {
             "catalog": catalog.sha256,
             "families": freeze.sha(families_data),
@@ -146,6 +148,7 @@ def export_inputs(
             for name, module_path in [
                 ("export_adaptation_inputs.py", __file__),
                 ("adaptation_freeze.py", freeze.__file__),
+                ("recording_reservations.py", reservations.__file__),
                 ("retrieval_baselines.py", lexical.__file__),
             ]
         },
