@@ -1,0 +1,14 @@
+{
+  "batch": "ENES-1",
+  "source_type": "llm_generated",
+  "generator_label_declared": "GPT-6.2 Astra Medium",
+  "generation_method": "manual_chat",
+  "model_generation_seed": null,
+  "recorded_at_utc": "2026-11-28T00:46:20.978700+00:00",
+  "prompt_sha256": "65b98125e3ebe3ee7dceb2830cf045ecdcb824fa9854e60a7162830f64de5617",
+  "raw_response_sha256": "6fbe47dfdab2458f3a8791c49ea55de26c64969193fa198999f163ae68ca2a1b",
+  "record_count": 50,
+  "validation": "schema_ids_conditions_and_intended_ids_passed",
+  "human_review_status": "pending",
+  "accepted_answer_sets_status": "pending"
+}

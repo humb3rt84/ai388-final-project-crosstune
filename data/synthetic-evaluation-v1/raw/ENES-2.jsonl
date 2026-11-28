@@ -1,0 +1,50 @@
+{"example_id":"SYN-EVAL-ENES-051","query_text":"What's the Sebastián Yatra song with “ideal” in the title?","condition":"EN_cmd_ES_title","intended_song_id":"CT-b671e81b94619c40e70aa52d"}
+{"example_id":"SYN-EVAL-ENES-052","query_text":"Put on quiero decirte by Sebastián Yatra.","condition":"EN_cmd_ES_title","intended_song_id":"CT-ac02ef3e61930c7a0bd9cccd"}
+{"example_id":"SYN-EVAL-ENES-053","query_text":"I'd like to hear Sebastián Yatra's “Quiero decirte.”","condition":"EN_cmd_ES_title","intended_song_id":"CT-ac02ef3e61930c7a0bd9cccd"}
+{"example_id":"SYN-EVAL-ENES-054","query_text":"Can you find “Quiero decirte” for me?","condition":"EN_cmd_ES_title","intended_song_id":"CT-ac02ef3e61930c7a0bd9cccd"}
+{"example_id":"SYN-EVAL-ENES-055","query_text":"I'm looking for a Carlos Vives track. The title ends with “del Cañaguate.”","condition":"EN_cmd_ES_title","intended_song_id":"CT-f2b729d64e0a34247ceafc24"}
+{"example_id":"SYN-EVAL-ENES-056","query_text":"Play La Mona del Cañaguate by Carlos Vives next.","condition":"EN_cmd_ES_title","intended_song_id":"CT-f2b729d64e0a34247ceafc24"}
+{"example_id":"SYN-EVAL-ENES-057","query_text":"Could you put on “La mona del Cañaguate” by Carlos Vives?","condition":"EN_cmd_ES_title","intended_song_id":"CT-f2b729d64e0a34247ceafc24"}
+{"example_id":"SYN-EVAL-ENES-058","query_text":"I'd love to hear QUE CHIMBA DE VIDA.","condition":"EN_cmd_ES_title","intended_song_id":"CT-772cec4b8ea6551bcd428fda"}
+{"example_id":"SYN-EVAL-ENES-059","query_text":"Find the KAROL G song that starts with “QUE CHIMBA.”","condition":"EN_cmd_ES_title","intended_song_id":"CT-772cec4b8ea6551bcd428fda"}
+{"example_id":"SYN-EVAL-ENES-060","query_text":"Can we listen to Que chimba de vida by KAROL G?","condition":"EN_cmd_ES_title","intended_song_id":"CT-772cec4b8ea6551bcd428fda"}
+{"example_id":"SYN-EVAL-ENES-061","query_text":"How about “Te venero” by ROSALÍA?","condition":"EN_cmd_ES_title","intended_song_id":"CT-8092516ed0a0cd7a643a73e1"}
+{"example_id":"SYN-EVAL-ENES-062","query_text":"Queue up Te venero for me.","condition":"EN_cmd_ES_title","intended_song_id":"CT-8092516ed0a0cd7a643a73e1"}
+{"example_id":"SYN-EVAL-ENES-063","query_text":"Pull up the Carlos Vives song with “y nada más” in its name.","condition":"EN_cmd_ES_title","intended_song_id":"CT-5050f1172d4cb6f4106ed2ba"}
+{"example_id":"SYN-EVAL-ENES-064","query_text":"Carlos Vives, please. I'd like Tuyo y nada mas.","condition":"EN_cmd_ES_title","intended_song_id":"CT-5050f1172d4cb6f4106ed2ba"}
+{"example_id":"SYN-EVAL-ENES-065","query_text":"Let's hear Luis Fonsi's “Por ella.”","condition":"EN_cmd_ES_title","intended_song_id":"CT-4c61e77191d1aa276a5dc3fd"}
+{"example_id":"SYN-EVAL-ENES-066","query_text":"“Por ella” next, please.","condition":"EN_cmd_ES_title","intended_song_id":"CT-4c61e77191d1aa276a5dc3fd"}
+{"example_id":"SYN-EVAL-ENES-067","query_text":"Can you find Camilo's “pa afuera,” the version marked “en vivo desde la Puerta de Alcalá”?","condition":"EN_cmd_ES_title","intended_song_id":"CT-b86eb18aee65755cfd438d79"}
+{"example_id":"SYN-EVAL-ENES-068","query_text":"Put on Camilo's De adentro pa afuera — en vivo desde la Puerta de Alcalá.","condition":"EN_cmd_ES_title","intended_song_id":"CT-b86eb18aee65755cfd438d79"}
+{"example_id":"SYN-EVAL-ENES-069","query_text":"I want to listen to 100 MILLONES by Bad Bunny.","condition":"EN_cmd_ES_title","intended_song_id":"CT-08aaf4e32ed4e1dbb81d878b"}
+{"example_id":"SYN-EVAL-ENES-070","query_text":"Play 100 MILLONES for me.","condition":"EN_cmd_ES_title","intended_song_id":"CT-08aaf4e32ed4e1dbb81d878b"}
+{"example_id":"SYN-EVAL-ENES-071","query_text":"Which Juanes track has “pueblo” in the title?","condition":"EN_cmd_ES_title","intended_song_id":"CT-346376aabd2e3b7448912e74"}
+{"example_id":"SYN-EVAL-ENES-072","query_text":"Let's put on el pueblo by Juanes.","condition":"EN_cmd_ES_title","intended_song_id":"CT-346376aabd2e3b7448912e74"}
+{"example_id":"SYN-EVAL-ENES-073","query_text":"Do you have “Pesadilla” by Camilo?","condition":"EN_cmd_ES_title","intended_song_id":"CT-44cedab5ae6e7ab0ec84f3e8"}
+{"example_id":"SYN-EVAL-ENES-074","query_text":"I'd like Pesadilla up next.","condition":"EN_cmd_ES_title","intended_song_id":"CT-44cedab5ae6e7ab0ec84f3e8"}
+{"example_id":"SYN-EVAL-ENES-075","query_text":"There's a Juanes song whose title starts with “Mis planes.” Can you play it?","condition":"EN_cmd_ES_title","intended_song_id":"CT-48b6198c8bc2587cb540f6a6"}
+{"example_id":"SYN-EVAL-ENES-076","query_text":"Could I hear Mis Planes Son Amarte by Juanes?","condition":"EN_cmd_ES_title","intended_song_id":"CT-48b6198c8bc2587cb540f6a6"}
+{"example_id":"SYN-EVAL-ENES-077","query_text":"Put Juanes on. The song I want is “Ahí le va.”","condition":"EN_cmd_ES_title","intended_song_id":"CT-19d229648ebc0964a394e271"}
+{"example_id":"SYN-EVAL-ENES-078","query_text":"Look up Ahí le va for me.","condition":"EN_cmd_ES_title","intended_song_id":"CT-19d229648ebc0964a394e271"}
+{"example_id":"SYN-EVAL-ENES-079","query_text":"I'm after the Natalia Lafourcade track that starts with “Recuér,” specifically the one labeled “(solo) (inspirado en “Coco”)”.","condition":"EN_cmd_ES_title","intended_song_id":"CT-a2563c73a8f1e4e64c511441"}
+{"example_id":"SYN-EVAL-ENES-080","query_text":"Play Recuerdame (solo) (inspirado en “Coco”) by Natalia Lafourcade.","condition":"EN_cmd_ES_title","intended_song_id":"CT-a2563c73a8f1e4e64c511441"}
+{"example_id":"SYN-EVAL-ENES-081","query_text":"Can you get Medialuna by Camilo playing?","condition":"EN_cmd_ES_title","intended_song_id":"CT-fbb0dcdcefd054a9a276b23d"}
+{"example_id":"SYN-EVAL-ENES-082","query_text":"I'd go with Medialuna next.","condition":"EN_cmd_ES_title","intended_song_id":"CT-fbb0dcdcefd054a9a276b23d"}
+{"example_id":"SYN-EVAL-ENES-083","query_text":"All I remember of the Luis Fonsi title is “dice el alma.” Can you find it?","condition":"EN_cmd_ES_title","intended_song_id":"CT-51a0d8d01a897a4487ff88ef"}
+{"example_id":"SYN-EVAL-ENES-084","query_text":"Queue me up some Luis Fonsi, specifically me lo dice el alma.","condition":"EN_cmd_ES_title","intended_song_id":"CT-51a0d8d01a897a4487ff88ef"}
+{"example_id":"SYN-EVAL-ENES-085","query_text":"Camilo's Pegao, please.","condition":"EN_cmd_ES_title","intended_song_id":"CT-c1bdeed01fe233e58eaba260"}
+{"example_id":"SYN-EVAL-ENES-086","query_text":"Can we put Pegao on?","condition":"EN_cmd_ES_title","intended_song_id":"CT-c1bdeed01fe233e58eaba260"}
+{"example_id":"SYN-EVAL-ENES-087","query_text":"Find the ROSALÍA track with “MI NOMBRE” in the title and “Cap.8: Éxtasis” in parentheses.","condition":"EN_cmd_ES_title","intended_song_id":"CT-cb80772cc088e3c8bf8b2732"}
+{"example_id":"SYN-EVAL-ENES-088","query_text":"I'd like to hear Di mi nombre (Cap. 8: Éxtasis) by ROSALÍA.","condition":"EN_cmd_ES_title","intended_song_id":"CT-cb80772cc088e3c8bf8b2732"}
+{"example_id":"SYN-EVAL-ENES-089","query_text":"Put “Soy lo prohibido” by Natalia Lafourcade in the queue.","condition":"EN_cmd_ES_title","intended_song_id":"CT-94bfab10fc111026fa8c7441"}
+{"example_id":"SYN-EVAL-ENES-090","query_text":"Could you play Soy lo prohibido?","condition":"EN_cmd_ES_title","intended_song_id":"CT-94bfab10fc111026fa8c7441"}
+{"example_id":"SYN-EVAL-ENES-091","query_text":"I'm trying to find a ROSALÍA song. The title starts with “Doler.”","condition":"EN_cmd_ES_title","intended_song_id":"CT-99a064fd25b4479fe9e36cbf"}
+{"example_id":"SYN-EVAL-ENES-092","query_text":"Let's listen to dolerme by ROSALÍA.","condition":"EN_cmd_ES_title","intended_song_id":"CT-99a064fd25b4479fe9e36cbf"}
+{"example_id":"SYN-EVAL-ENES-093","query_text":"Play Bad Bunny's “PIToRRO DE COCO” for me.","condition":"EN_cmd_ES_title","intended_song_id":"CT-3ebbc7943bdf0a6cdf884b38"}
+{"example_id":"SYN-EVAL-ENES-094","query_text":"I'm in the mood to hear PIToRRO DE COCO.","condition":"EN_cmd_ES_title","intended_song_id":"CT-3ebbc7943bdf0a6cdf884b38"}
+{"example_id":"SYN-EVAL-ENES-095","query_text":"What's that Shakira song called, the one with “de la intuición” in the title?","condition":"EN_cmd_ES_title","intended_song_id":"CT-0f887eb976321af598f12de7"}
+{"example_id":"SYN-EVAL-ENES-096","query_text":"Pull up Las de la intuicion by Shakira.","condition":"EN_cmd_ES_title","intended_song_id":"CT-0f887eb976321af598f12de7"}
+{"example_id":"SYN-EVAL-ENES-097","query_text":"How about some Bad Bunny? Put on LA NOCHE DE ANOCHE.","condition":"EN_cmd_ES_title","intended_song_id":"CT-d2d16d31fcf112839d86bed4"}
+{"example_id":"SYN-EVAL-ENES-098","query_text":"Add LA NOCHE DE ANOCHE to the queue, please.","condition":"EN_cmd_ES_title","intended_song_id":"CT-d2d16d31fcf112839d86bed4"}
+{"example_id":"SYN-EVAL-ENES-099","query_text":"There's a Bad Bunny track whose title ends in “antes.” Could you put it on?","condition":"EN_cmd_ES_title","intended_song_id":"CT-9d4ff918d550c0ffe4b51f96"}
+{"example_id":"SYN-EVAL-ENES-100","query_text":"Can I hear Como Antes by Bad Bunny?","condition":"EN_cmd_ES_title","intended_song_id":"CT-9d4ff918d550c0ffe4b51f96"}

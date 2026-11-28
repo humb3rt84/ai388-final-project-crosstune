@@ -1,0 +1,50 @@
+{"example_id":"SYN-EVAL-ESES-001","query_text":"Ponme «Y entonces pa' qué estoy yo» de Carlos Vives.","condition":"ES_cmd_ES_title","intended_song_id":"CT-7498b71e63cf07e345ffbae3"}
+{"example_id":"SYN-EVAL-ESES-002","query_text":"¿Tienes la canción «Y entonces pa' qué estoy yo»?","condition":"ES_cmd_ES_title","intended_song_id":"CT-7498b71e63cf07e345ffbae3"}
+{"example_id":"SYN-EVAL-ESES-003","query_text":"Busco la de Carlos Vives que lleva «pa' qué estoy yo» en el título.","condition":"ES_cmd_ES_title","intended_song_id":"CT-7498b71e63cf07e345ffbae3"}
+{"example_id":"SYN-EVAL-ESES-004","query_text":"¿Me pones qlona de KAROL G?","condition":"ES_cmd_ES_title","intended_song_id":"CT-ec70ba80e2f2faf6e63c3c25"}
+{"example_id":"SYN-EVAL-ESES-005","query_text":"De KAROL G quiero escuchar QLONA.","condition":"ES_cmd_ES_title","intended_song_id":"CT-ec70ba80e2f2faf6e63c3c25"}
+{"example_id":"SYN-EVAL-ESES-006","query_text":"QLONA, por favor.","condition":"ES_cmd_ES_title","intended_song_id":"CT-ec70ba80e2f2faf6e63c3c25"}
+{"example_id":"SYN-EVAL-ESES-007","query_text":"¿Me buscas el remix de DESPECHÁ de ROSALÍA?","condition":"ES_cmd_ES_title","intended_song_id":"CT-7721e36faf8ccc82f178fd8e"}
+{"example_id":"SYN-EVAL-ESES-008","query_text":"Dale a «Despechá (RMX)» de ROSALÍA.","condition":"ES_cmd_ES_title","intended_song_id":"CT-7721e36faf8ccc82f178fd8e"}
+{"example_id":"SYN-EVAL-ESES-009","query_text":"Me apetece escuchar DESPECHÁ RMX de ROSALÍA.","condition":"ES_cmd_ES_title","intended_song_id":"CT-7721e36faf8ccc82f178fd8e"}
+{"example_id":"SYN-EVAL-ESES-010","query_text":"¿Puedes poner MATADORA?","condition":"ES_cmd_ES_title","intended_song_id":"CT-678d7e8068fbf47283f55d19"}
+{"example_id":"SYN-EVAL-ESES-011","query_text":"Hay una de KAROL G cuyo título empieza por «Matad…». ¿Me la buscas?","condition":"ES_cmd_ES_title","intended_song_id":"CT-678d7e8068fbf47283f55d19"}
+{"example_id":"SYN-EVAL-ESES-012","query_text":"Quisiera oír «Matadora» de KAROL G.","condition":"ES_cmd_ES_title","intended_song_id":"CT-678d7e8068fbf47283f55d19"}
+{"example_id":"SYN-EVAL-ESES-013","query_text":"¿Me dejas escuchar «Por una mujer» de Luis Fonsi?","condition":"ES_cmd_ES_title","intended_song_id":"CT-6151fdd8a4b4dcca47801141"}
+{"example_id":"SYN-EVAL-ESES-014","query_text":"Busca «Por una mujer», por favor.","condition":"ES_cmd_ES_title","intended_song_id":"CT-6151fdd8a4b4dcca47801141"}
+{"example_id":"SYN-EVAL-ESES-015","query_text":"¿Cuál es la de Luis Fonsi que termina en «una mujer»?","condition":"ES_cmd_ES_title","intended_song_id":"CT-6151fdd8a4b4dcca47801141"}
+{"example_id":"SYN-EVAL-ESES-016","query_text":"pon que la vida vale de Natalia Lafourcade","condition":"ES_cmd_ES_title","intended_song_id":"CT-79092b5d4b3dac9628da0a56"}
+{"example_id":"SYN-EVAL-ESES-017","query_text":"De Natalia Lafourcade, pon «Que la vida vale».","condition":"ES_cmd_ES_title","intended_song_id":"CT-79092b5d4b3dac9628da0a56"}
+{"example_id":"SYN-EVAL-ESES-018","query_text":"Me gustaría escuchar «Que la vida vale».","condition":"ES_cmd_ES_title","intended_song_id":"CT-79092b5d4b3dac9628da0a56"}
+{"example_id":"SYN-EVAL-ESES-019","query_text":"Búscame la canción de Carlos Vives con «destierro» en el nombre.","condition":"ES_cmd_ES_title","intended_song_id":"CT-1f2b15ecb7fb5bd6876cdb76"}
+{"example_id":"SYN-EVAL-ESES-020","query_text":"quiero oír el destierro de simon de Carlos Vives","condition":"ES_cmd_ES_title","intended_song_id":"CT-1f2b15ecb7fb5bd6876cdb76"}
+{"example_id":"SYN-EVAL-ESES-021","query_text":"¿Tienes «El destierro de Simón» de Carlos Vives para ponerla?","condition":"ES_cmd_ES_title","intended_song_id":"CT-1f2b15ecb7fb5bd6876cdb76"}
+{"example_id":"SYN-EVAL-ESES-022","query_text":"Ahora pon «Yo frente al amor».","condition":"ES_cmd_ES_title","intended_song_id":"CT-d5d50cecd4b9724553a6d9bd"}
+{"example_id":"SYN-EVAL-ESES-023","query_text":"La de Luis Fonsi que tiene «frente al amor» en el título, ¿la encuentras?","condition":"ES_cmd_ES_title","intended_song_id":"CT-d5d50cecd4b9724553a6d9bd"}
+{"example_id":"SYN-EVAL-ESES-024","query_text":"Luis Fonsi, «yo frente al amor», porfa.","condition":"ES_cmd_ES_title","intended_song_id":"CT-d5d50cecd4b9724553a6d9bd"}
+{"example_id":"SYN-EVAL-ESES-025","query_text":"Quiero escuchar «Vuelve» de Sebastián Yatra.","condition":"ES_cmd_ES_title","intended_song_id":"CT-7c8a99690489c606e245f3f4"}
+{"example_id":"SYN-EVAL-ESES-026","query_text":"¿Ponemos «Vuelve»?","condition":"ES_cmd_ES_title","intended_song_id":"CT-7c8a99690489c606e245f3f4"}
+{"example_id":"SYN-EVAL-ESES-027","query_text":"Ayúdame a encontrar una canción de Sebastián Yatra. El título empieza por «Vuelv…».","condition":"ES_cmd_ES_title","intended_song_id":"CT-7c8a99690489c606e245f3f4"}
+{"example_id":"SYN-EVAL-ESES-028","query_text":"¿Sale alguna de KAROL G si buscas «amiga mia»?","condition":"ES_cmd_ES_title","intended_song_id":"CT-b465ef307724d0464b002e36"}
+{"example_id":"SYN-EVAL-ESES-029","query_text":"Me pones «Amiga mía» de KAROL G, ¿sí?","condition":"ES_cmd_ES_title","intended_song_id":"CT-b465ef307724d0464b002e36"}
+{"example_id":"SYN-EVAL-ESES-030","query_text":"Quisiera escuchar una canción que se llama «Amiga mía».","condition":"ES_cmd_ES_title","intended_song_id":"CT-b465ef307724d0464b002e36"}
+{"example_id":"SYN-EVAL-ESES-031","query_text":"Pon esa de Natalia Lafourcade que empieza por «Que te vaya bonito».","condition":"ES_cmd_ES_title","intended_song_id":"CT-547cdc55425b1d42d09b3a5c"}
+{"example_id":"SYN-EVAL-ESES-032","query_text":"Busco «Que te vaya bonito, Nicolás» de Natalia Lafourcade.","condition":"ES_cmd_ES_title","intended_song_id":"CT-547cdc55425b1d42d09b3a5c"}
+{"example_id":"SYN-EVAL-ESES-033","query_text":"Se me antoja escuchar «Que te vaya bonito Nicolás» de Natalia Lafourcade.","condition":"ES_cmd_ES_title","intended_song_id":"CT-547cdc55425b1d42d09b3a5c"}
+{"example_id":"SYN-EVAL-ESES-034","query_text":"«Lo que me pasa con vos», ¿me la pones?","condition":"ES_cmd_ES_title","intended_song_id":"CT-0c75507cef1e25032c135c0f"}
+{"example_id":"SYN-EVAL-ESES-035","query_text":"¿Cómo se llama el tema de Sebastián Yatra que acaba en «con vos»?","condition":"ES_cmd_ES_title","intended_song_id":"CT-0c75507cef1e25032c135c0f"}
+{"example_id":"SYN-EVAL-ESES-036","query_text":"me buscas lo que me pasa con vos de Sebastián Yatra?","condition":"ES_cmd_ES_title","intended_song_id":"CT-0c75507cef1e25032c135c0f"}
+{"example_id":"SYN-EVAL-ESES-037","query_text":"¿Qué tal si ponemos «Amigos» de Juanes?","condition":"ES_cmd_ES_title","intended_song_id":"CT-b91d2d982671b17d0f77aa54"}
+{"example_id":"SYN-EVAL-ESES-038","query_text":"Dale a «Amigos», por favor.","condition":"ES_cmd_ES_title","intended_song_id":"CT-b91d2d982671b17d0f77aa54"}
+{"example_id":"SYN-EVAL-ESES-039","query_text":"Estoy buscando una de Juanes que empieza por «Amig…». ¿La tienes?","condition":"ES_cmd_ES_title","intended_song_id":"CT-b91d2d982671b17d0f77aa54"}
+{"example_id":"SYN-EVAL-ESES-040","query_text":"¿Me encuentras «¿A dónde van?» de Sebastián Yatra?","condition":"ES_cmd_ES_title","intended_song_id":"CT-89655e70b1015289eb132c54"}
+{"example_id":"SYN-EVAL-ESES-041","query_text":"Pon «A dónde van», la de Sebastián Yatra.","condition":"ES_cmd_ES_title","intended_song_id":"CT-89655e70b1015289eb132c54"}
+{"example_id":"SYN-EVAL-ESES-042","query_text":"Tengo ganas de oír «A dónde van».","condition":"ES_cmd_ES_title","intended_song_id":"CT-89655e70b1015289eb132c54"}
+{"example_id":"SYN-EVAL-ESES-043","query_text":"¿Qué canción de Luis Fonsi lleva «control» en el título?","condition":"ES_cmd_ES_title","intended_song_id":"CT-2a35855a727ada9636a5f832"}
+{"example_id":"SYN-EVAL-ESES-044","query_text":"ponme fuera de control de Luis Fonsi","condition":"ES_cmd_ES_title","intended_song_id":"CT-2a35855a727ada9636a5f832"}
+{"example_id":"SYN-EVAL-ESES-045","query_text":"¿Puedes buscar «Fuera de control» de Luis Fonsi?","condition":"ES_cmd_ES_title","intended_song_id":"CT-2a35855a727ada9636a5f832"}
+{"example_id":"SYN-EVAL-ESES-046","query_text":"Quiero oír «Hermosa ingrata (Bruno Martini remix)».","condition":"ES_cmd_ES_title","intended_song_id":"CT-881db5ec5a07cef899526eb1"}
+{"example_id":"SYN-EVAL-ESES-047","query_text":"¿Me buscas la de Juanes con «ingrata» en el título? Quiero el remix de Bruno Martini.","condition":"ES_cmd_ES_title","intended_song_id":"CT-881db5ec5a07cef899526eb1"}
+{"example_id":"SYN-EVAL-ESES-048","query_text":"Ponme Hermosa ingrata de Juanes, el remix de Bruno Martini.","condition":"ES_cmd_ES_title","intended_song_id":"CT-881db5ec5a07cef899526eb1"}
+{"example_id":"SYN-EVAL-ESES-049","query_text":"«Chica ideal» de Sebastián Yatra, ¿la puedes poner?","condition":"ES_cmd_ES_title","intended_song_id":"CT-b671e81b94619c40e70aa52d"}
+{"example_id":"SYN-EVAL-ESES-050","query_text":"Busca la canción «Chica ideal».","condition":"ES_cmd_ES_title","intended_song_id":"CT-b671e81b94619c40e70aa52d"}
