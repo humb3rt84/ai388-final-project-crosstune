@@ -1,0 +1,21 @@
+{
+  "status": "generation_prepared_not_reviewed",
+  "source_commit": "4be8871bad70bb20af738b48062dbbd438daba2c",
+  "catalog_sha256": "55f53a6233014a59780fa348aa2f98ae0d6baa1b7b67e7e0ccce9bfd3ac41e53",
+  "roster_selection_seed": 42,
+  "planned_requests": 300,
+  "planned_requests_per_condition": 100,
+  "generator_model_label": null,
+  "model_generation_seed": null,
+  "note": "Record the actual generator label and generation method later. The roster seed is not a model-generation seed. Families, language proposals and accepted answers require review.",
+  "files_sha256": {
+    "generation-slots.jsonl": "7143d05f0092259db0a70ba69a3b51fabd57ce852f9c874b50676f301f2ee526",
+    "prompt-ENEN-1.txt": "43ed6cec785eaa5831245cf02815b763a602af3f71bb5ae004b6552340c7f8d9",
+    "prompt-ENEN-2.txt": "175c27554bf1af196b5f98efe9e831db288c11a1fd80bb7d8c143f57a4ddabc2",
+    "prompt-ENES-1.txt": "65b98125e3ebe3ee7dceb2830cf045ecdcb824fa9854e60a7162830f64de5617",
+    "prompt-ENES-2.txt": "d40ae17f79d3fdcd8364ce7eb57f7567659ef786c40c63a7bd63879a8c18a69c",
+    "prompt-ESES-1.txt": "6fbca646ec70912a967bfb978eb213a13a18df935b2ca1632e5bab5bd1160f4c",
+    "prompt-ESES-2.txt": "287732168f373235998e54ae306687e5f42c38ac9ff6aec6364ba7a2821dba18",
+    "roster.csv": "47d319a18f6147489ed17d46db13a7c5007d5482ba7a0b76083b7cd34bb8fc54"
+  }
+}
