@@ -1,0 +1,211 @@
+method,example_id,condition,target_id,target_title,target_artist,first_id,first_title,first_artist,target_rank,returned_count
+exact,ashka_en_20261122_01,EN_cmd_EN_title,CT-2d3b16654db9d4d1ed2b428b,I Miss You,Adele,CT-2d3b16654db9d4d1ed2b428b,I Miss You,Adele,1,1
+exact,ashka_en_20261122_02,EN_cmd_EN_title,CT-1e4848fca0af18807bbacde5,Melt My Heart to Stone,Adele,CT-1e4848fca0af18807bbacde5,Melt My Heart to Stone,Adele,1,1
+exact,ashka_en_20261122_03,EN_cmd_EN_title,CT-37578293bea380363f3cca92,Water Under The Bridge,Adele,CT-37578293bea380363f3cca92,Water Under The Bridge,Adele,1,1
+exact,ashka_en_20261122_04,EN_cmd_EN_title,CT-8985322a465b0495932dbc29,Into You,Ariana Grande,CT-8985322a465b0495932dbc29,Into You,Ariana Grande,1,1
+exact,ashka_en_20261122_05,EN_cmd_EN_title,CT-9eabfd6227ddb14456232925,Tattooed Heart,Ariana Grande,CT-9eabfd6227ddb14456232925,Tattooed Heart,Ariana Grande,1,1
+exact,ashka_en_20261122_06,EN_cmd_EN_title,CT-6448508537f6ca089e5ad26a,ghostin,Ariana Grande,CT-6448508537f6ca089e5ad26a,ghostin,Ariana Grande,1,1
+exact,ashka_en_20261122_07,EN_cmd_EN_title,CT-181a609f966788b892a6b4fe,Halley’s Comet,Billie Eilish,CT-181a609f966788b892a6b4fe,Halley’s Comet,Billie Eilish,1,1
+exact,ashka_en_20261122_08,EN_cmd_EN_title,CT-c1e69cc146239d022b18941a,The 30th,Billie Eilish,CT-c1e69cc146239d022b18941a,The 30th,Billie Eilish,1,1
+exact,ashka_en_20261122_09,EN_cmd_EN_title,CT-9badca3ab213511f70363752,Gorilla,Bruno Mars,CT-9badca3ab213511f70363752,Gorilla,Bruno Mars,1,1
+exact,ashka_en_20261122_10,EN_cmd_EN_title,CT-dc09fa4a4d9192717f1767e7,Grenade,Bruno Mars,CT-dc09fa4a4d9192717f1767e7,Grenade,Bruno Mars,1,1
+exact,harias_es_20261117_01_en,EN_cmd_ES_title,CT-a39181a94e4753d8906b0fde,A tu merced,Bad Bunny,CT-a39181a94e4753d8906b0fde,A tu merced,Bad Bunny,1,1
+exact,harias_es_20261117_01_es,ES_cmd_ES_title,CT-a39181a94e4753d8906b0fde,A tu merced,Bad Bunny,CT-a39181a94e4753d8906b0fde,A tu merced,Bad Bunny,1,1
+exact,harias_es_20261117_02_en,EN_cmd_ES_title,CT-3bd909eae738d3e83dfd2f53,Ropa cara,Camilo,CT-3bd909eae738d3e83dfd2f53,Ropa cara,Camilo,1,1
+exact,harias_es_20261117_02_es,ES_cmd_ES_title,CT-3bd909eae738d3e83dfd2f53,Ropa cara,Camilo,CT-3bd909eae738d3e83dfd2f53,Ropa cara,Camilo,1,1
+exact,harias_es_20261117_03_en,EN_cmd_ES_title,CT-70c4040b20a2226158cb2317,Cómo mirarte,Sebastián Yatra,,,,,0
+exact,harias_es_20261117_03_es,ES_cmd_ES_title,CT-70c4040b20a2226158cb2317,Cómo mirarte,Sebastián Yatra,,,,,0
+exact,harias_es_20261117_04_en,EN_cmd_ES_title,CT-dac5f54b5ddf32e06733977c,Antes de huir,Natalia Lafourcade,CT-dac5f54b5ddf32e06733977c,Antes de huir,Natalia Lafourcade,1,1
+exact,harias_es_20261117_04_es,ES_cmd_ES_title,CT-dac5f54b5ddf32e06733977c,Antes de huir,Natalia Lafourcade,CT-dac5f54b5ddf32e06733977c,Antes de huir,Natalia Lafourcade,1,1
+exact,harias_es_20261117_05_en,EN_cmd_ES_title,CT-c00c448bbe1dfe539e13d179,Aunque es de noche,ROSALÍA,CT-c00c448bbe1dfe539e13d179,Aunque es de noche,ROSALÍA,1,1
+exact,harias_es_20261117_05_es,ES_cmd_ES_title,CT-c00c448bbe1dfe539e13d179,Aunque es de noche,ROSALÍA,CT-c00c448bbe1dfe539e13d179,Aunque es de noche,ROSALÍA,1,1
+exact,harias_es_20261117_06_en,EN_cmd_ES_title,CT-b6f58da6edbfe1347db87b3c,Gotas de agua dulce,Juanes,CT-b6f58da6edbfe1347db87b3c,Gotas de agua dulce,Juanes,1,1
+exact,harias_es_20261117_06_es,ES_cmd_ES_title,CT-b6f58da6edbfe1347db87b3c,Gotas de agua dulce,Juanes,CT-b6f58da6edbfe1347db87b3c,Gotas de agua dulce,Juanes,1,1
+exact,harias_es_20261117_07_en,EN_cmd_ES_title,CT-f5d4ff77259fd7d4c8b63918,DÉJALOS QUE MIREN,KAROL G,,,,,0
+exact,harias_es_20261117_07_es,ES_cmd_ES_title,CT-f5d4ff77259fd7d4c8b63918,DÉJALOS QUE MIREN,KAROL G,,,,,0
+exact,harias_es_20261117_08_en,EN_cmd_ES_title,CT-069934210fd84bee6949e540,Dime que no,Luis Fonsi,CT-069934210fd84bee6949e540,Dime que no,Luis Fonsi,1,2
+exact,harias_es_20261117_08_es,ES_cmd_ES_title,CT-069934210fd84bee6949e540,Dime que no,Luis Fonsi,CT-069934210fd84bee6949e540,Dime que no,Luis Fonsi,1,2
+exact,harias_es_20261117_09_en,EN_cmd_ES_title,CT-e28e87c92d2108efea3f4e4a,Soltera,Shakira,CT-e28e87c92d2108efea3f4e4a,Soltera,Shakira,1,1
+exact,harias_es_20261117_09_es,ES_cmd_ES_title,CT-e28e87c92d2108efea3f4e4a,Soltera,Shakira,CT-e28e87c92d2108efea3f4e4a,Soltera,Shakira,1,1
+exact,harias_es_20261117_10_en,EN_cmd_ES_title,CT-6062ad52a75f0c4c6c738e15,Devuélveme el corazón,Sebastián Yatra,,,,,0
+exact,harias_es_20261117_10_es,ES_cmd_ES_title,CT-6062ad52a75f0c4c6c738e15,Devuélveme el corazón,Sebastián Yatra,,,,,0
+fuzzy,ashka_en_20261122_01,EN_cmd_EN_title,CT-2d3b16654db9d4d1ed2b428b,I Miss You,Adele,CT-2d3b16654db9d4d1ed2b428b,I Miss You,Adele,1,4
+fuzzy,ashka_en_20261122_02,EN_cmd_EN_title,CT-1e4848fca0af18807bbacde5,Melt My Heart to Stone,Adele,CT-1e4848fca0af18807bbacde5,Melt My Heart to Stone,Adele,1,3
+fuzzy,ashka_en_20261122_03,EN_cmd_EN_title,CT-37578293bea380363f3cca92,Water Under The Bridge,Adele,CT-37578293bea380363f3cca92,Water Under The Bridge,Adele,1,4
+fuzzy,ashka_en_20261122_04,EN_cmd_EN_title,CT-8985322a465b0495932dbc29,Into You,Ariana Grande,CT-8985322a465b0495932dbc29,Into You,Ariana Grande,1,5
+fuzzy,ashka_en_20261122_05,EN_cmd_EN_title,CT-9eabfd6227ddb14456232925,Tattooed Heart,Ariana Grande,CT-9eabfd6227ddb14456232925,Tattooed Heart,Ariana Grande,1,4
+fuzzy,ashka_en_20261122_06,EN_cmd_EN_title,CT-6448508537f6ca089e5ad26a,ghostin,Ariana Grande,CT-6448508537f6ca089e5ad26a,ghostin,Ariana Grande,1,4
+fuzzy,ashka_en_20261122_07,EN_cmd_EN_title,CT-181a609f966788b892a6b4fe,Halley’s Comet,Billie Eilish,CT-181a609f966788b892a6b4fe,Halley’s Comet,Billie Eilish,1,3
+fuzzy,ashka_en_20261122_08,EN_cmd_EN_title,CT-c1e69cc146239d022b18941a,The 30th,Billie Eilish,CT-c1e69cc146239d022b18941a,The 30th,Billie Eilish,1,3
+fuzzy,ashka_en_20261122_09,EN_cmd_EN_title,CT-9badca3ab213511f70363752,Gorilla,Bruno Mars,CT-9badca3ab213511f70363752,Gorilla,Bruno Mars,1,4
+fuzzy,ashka_en_20261122_10,EN_cmd_EN_title,CT-dc09fa4a4d9192717f1767e7,Grenade,Bruno Mars,CT-dc09fa4a4d9192717f1767e7,Grenade,Bruno Mars,1,4
+fuzzy,harias_es_20261117_01_en,EN_cmd_ES_title,CT-a39181a94e4753d8906b0fde,A tu merced,Bad Bunny,CT-a39181a94e4753d8906b0fde,A tu merced,Bad Bunny,1,2
+fuzzy,harias_es_20261117_01_es,ES_cmd_ES_title,CT-a39181a94e4753d8906b0fde,A tu merced,Bad Bunny,CT-a39181a94e4753d8906b0fde,A tu merced,Bad Bunny,1,1
+fuzzy,harias_es_20261117_02_en,EN_cmd_ES_title,CT-3bd909eae738d3e83dfd2f53,Ropa cara,Camilo,CT-3bd909eae738d3e83dfd2f53,Ropa cara,Camilo,1,4
+fuzzy,harias_es_20261117_02_es,ES_cmd_ES_title,CT-3bd909eae738d3e83dfd2f53,Ropa cara,Camilo,CT-3bd909eae738d3e83dfd2f53,Ropa cara,Camilo,1,3
+fuzzy,harias_es_20261117_03_en,EN_cmd_ES_title,CT-70c4040b20a2226158cb2317,Cómo mirarte,Sebastián Yatra,CT-70c4040b20a2226158cb2317,Cómo mirarte,Sebastián Yatra,1,2
+fuzzy,harias_es_20261117_03_es,ES_cmd_ES_title,CT-70c4040b20a2226158cb2317,Cómo mirarte,Sebastián Yatra,CT-70c4040b20a2226158cb2317,Cómo mirarte,Sebastián Yatra,1,1
+fuzzy,harias_es_20261117_04_en,EN_cmd_ES_title,CT-dac5f54b5ddf32e06733977c,Antes de huir,Natalia Lafourcade,CT-dac5f54b5ddf32e06733977c,Antes de huir,Natalia Lafourcade,1,4
+fuzzy,harias_es_20261117_04_es,ES_cmd_ES_title,CT-dac5f54b5ddf32e06733977c,Antes de huir,Natalia Lafourcade,CT-dac5f54b5ddf32e06733977c,Antes de huir,Natalia Lafourcade,1,2
+fuzzy,harias_es_20261117_05_en,EN_cmd_ES_title,CT-c00c448bbe1dfe539e13d179,Aunque es de noche,ROSALÍA,CT-c00c448bbe1dfe539e13d179,Aunque es de noche,ROSALÍA,1,4
+fuzzy,harias_es_20261117_05_es,ES_cmd_ES_title,CT-c00c448bbe1dfe539e13d179,Aunque es de noche,ROSALÍA,CT-c00c448bbe1dfe539e13d179,Aunque es de noche,ROSALÍA,1,3
+fuzzy,harias_es_20261117_06_en,EN_cmd_ES_title,CT-b6f58da6edbfe1347db87b3c,Gotas de agua dulce,Juanes,CT-b6f58da6edbfe1347db87b3c,Gotas de agua dulce,Juanes,1,2
+fuzzy,harias_es_20261117_06_es,ES_cmd_ES_title,CT-b6f58da6edbfe1347db87b3c,Gotas de agua dulce,Juanes,CT-b6f58da6edbfe1347db87b3c,Gotas de agua dulce,Juanes,1,1
+fuzzy,harias_es_20261117_07_en,EN_cmd_ES_title,CT-f5d4ff77259fd7d4c8b63918,DÉJALOS QUE MIREN,KAROL G,CT-f5d4ff77259fd7d4c8b63918,DÉJALOS QUE MIREN,KAROL G,1,2
+fuzzy,harias_es_20261117_07_es,ES_cmd_ES_title,CT-f5d4ff77259fd7d4c8b63918,DÉJALOS QUE MIREN,KAROL G,CT-f5d4ff77259fd7d4c8b63918,DÉJALOS QUE MIREN,KAROL G,1,2
+fuzzy,harias_es_20261117_08_en,EN_cmd_ES_title,CT-069934210fd84bee6949e540,Dime que no,Luis Fonsi,CT-069934210fd84bee6949e540,Dime que no,Luis Fonsi,1,4
+fuzzy,harias_es_20261117_08_es,ES_cmd_ES_title,CT-069934210fd84bee6949e540,Dime que no,Luis Fonsi,CT-069934210fd84bee6949e540,Dime que no,Luis Fonsi,1,7
+fuzzy,harias_es_20261117_09_en,EN_cmd_ES_title,CT-e28e87c92d2108efea3f4e4a,Soltera,Shakira,CT-e28e87c92d2108efea3f4e4a,Soltera,Shakira,1,1
+fuzzy,harias_es_20261117_09_es,ES_cmd_ES_title,CT-e28e87c92d2108efea3f4e4a,Soltera,Shakira,CT-e28e87c92d2108efea3f4e4a,Soltera,Shakira,1,1
+fuzzy,harias_es_20261117_10_en,EN_cmd_ES_title,CT-6062ad52a75f0c4c6c738e15,Devuélveme el corazón,Sebastián Yatra,CT-6062ad52a75f0c4c6c738e15,Devuélveme el corazón,Sebastián Yatra,1,3
+fuzzy,harias_es_20261117_10_es,ES_cmd_ES_title,CT-6062ad52a75f0c4c6c738e15,Devuélveme el corazón,Sebastián Yatra,CT-6062ad52a75f0c4c6c738e15,Devuélveme el corazón,Sebastián Yatra,1,2
+MiniLM,ashka_en_20261122_01,EN_cmd_EN_title,CT-2d3b16654db9d4d1ed2b428b,I Miss You,Adele,CT-2d3b16654db9d4d1ed2b428b,I Miss You,Adele,1,795
+MiniLM,ashka_en_20261122_02,EN_cmd_EN_title,CT-1e4848fca0af18807bbacde5,Melt My Heart to Stone,Adele,CT-1e4848fca0af18807bbacde5,Melt My Heart to Stone,Adele,1,795
+MiniLM,ashka_en_20261122_03,EN_cmd_EN_title,CT-37578293bea380363f3cca92,Water Under The Bridge,Adele,CT-37578293bea380363f3cca92,Water Under The Bridge,Adele,1,795
+MiniLM,ashka_en_20261122_04,EN_cmd_EN_title,CT-8985322a465b0495932dbc29,Into You,Ariana Grande,CT-8985322a465b0495932dbc29,Into You,Ariana Grande,1,795
+MiniLM,ashka_en_20261122_05,EN_cmd_EN_title,CT-9eabfd6227ddb14456232925,Tattooed Heart,Ariana Grande,CT-9eabfd6227ddb14456232925,Tattooed Heart,Ariana Grande,1,795
+MiniLM,ashka_en_20261122_06,EN_cmd_EN_title,CT-6448508537f6ca089e5ad26a,ghostin,Ariana Grande,CT-6448508537f6ca089e5ad26a,ghostin,Ariana Grande,1,795
+MiniLM,ashka_en_20261122_07,EN_cmd_EN_title,CT-181a609f966788b892a6b4fe,Halley’s Comet,Billie Eilish,CT-181a609f966788b892a6b4fe,Halley’s Comet,Billie Eilish,1,795
+MiniLM,ashka_en_20261122_08,EN_cmd_EN_title,CT-c1e69cc146239d022b18941a,The 30th,Billie Eilish,CT-c1e69cc146239d022b18941a,The 30th,Billie Eilish,1,795
+MiniLM,ashka_en_20261122_09,EN_cmd_EN_title,CT-9badca3ab213511f70363752,Gorilla,Bruno Mars,CT-9badca3ab213511f70363752,Gorilla,Bruno Mars,1,795
+MiniLM,ashka_en_20261122_10,EN_cmd_EN_title,CT-dc09fa4a4d9192717f1767e7,Grenade,Bruno Mars,CT-dc09fa4a4d9192717f1767e7,Grenade,Bruno Mars,1,795
+MiniLM,harias_es_20261117_01_en,EN_cmd_ES_title,CT-a39181a94e4753d8906b0fde,A tu merced,Bad Bunny,CT-a39181a94e4753d8906b0fde,A tu merced,Bad Bunny,1,795
+MiniLM,harias_es_20261117_01_es,ES_cmd_ES_title,CT-a39181a94e4753d8906b0fde,A tu merced,Bad Bunny,CT-a39181a94e4753d8906b0fde,A tu merced,Bad Bunny,1,795
+MiniLM,harias_es_20261117_02_en,EN_cmd_ES_title,CT-3bd909eae738d3e83dfd2f53,Ropa cara,Camilo,CT-3bd909eae738d3e83dfd2f53,Ropa cara,Camilo,1,795
+MiniLM,harias_es_20261117_02_es,ES_cmd_ES_title,CT-3bd909eae738d3e83dfd2f53,Ropa cara,Camilo,CT-12074da57f9c53387bed9f42,Una canción de amor para la pulga,Camilo,4,795
+MiniLM,harias_es_20261117_03_en,EN_cmd_ES_title,CT-70c4040b20a2226158cb2317,Cómo mirarte,Sebastián Yatra,CT-7b76a34a50af4bf5c2027def,Como si nada,Sebastián Yatra,6,795
+MiniLM,harias_es_20261117_03_es,ES_cmd_ES_title,CT-70c4040b20a2226158cb2317,Cómo mirarte,Sebastián Yatra,CT-70c4040b20a2226158cb2317,Cómo mirarte,Sebastián Yatra,1,795
+MiniLM,harias_es_20261117_04_en,EN_cmd_ES_title,CT-dac5f54b5ddf32e06733977c,Antes de huir,Natalia Lafourcade,CT-10342bfff729effe0006c7a2,No viniste,Natalia Lafourcade,23,795
+MiniLM,harias_es_20261117_04_es,ES_cmd_ES_title,CT-dac5f54b5ddf32e06733977c,Antes de huir,Natalia Lafourcade,CT-10342bfff729effe0006c7a2,No viniste,Natalia Lafourcade,7,795
+MiniLM,harias_es_20261117_05_en,EN_cmd_ES_title,CT-c00c448bbe1dfe539e13d179,Aunque es de noche,ROSALÍA,CT-b1ea47de96cc89c49ab887c1,LA KILIÉ,ROSALÍA,35,795
+MiniLM,harias_es_20261117_05_es,ES_cmd_ES_title,CT-c00c448bbe1dfe539e13d179,Aunque es de noche,ROSALÍA,CT-c00c448bbe1dfe539e13d179,Aunque es de noche,ROSALÍA,1,795
+MiniLM,harias_es_20261117_06_en,EN_cmd_ES_title,CT-b6f58da6edbfe1347db87b3c,Gotas de agua dulce,Juanes,CT-2d89039f67e113f283b39b2f,La camisa negra (Toy Hernández-remix),Juanes,34,795
+MiniLM,harias_es_20261117_06_es,ES_cmd_ES_title,CT-b6f58da6edbfe1347db87b3c,Gotas de agua dulce,Juanes,CT-b6f58da6edbfe1347db87b3c,Gotas de agua dulce,Juanes,1,795
+MiniLM,harias_es_20261117_07_en,EN_cmd_ES_title,CT-f5d4ff77259fd7d4c8b63918,DÉJALOS QUE MIREN,KAROL G,CT-f5d4ff77259fd7d4c8b63918,DÉJALOS QUE MIREN,KAROL G,1,795
+MiniLM,harias_es_20261117_07_es,ES_cmd_ES_title,CT-f5d4ff77259fd7d4c8b63918,DÉJALOS QUE MIREN,KAROL G,CT-f5d4ff77259fd7d4c8b63918,DÉJALOS QUE MIREN,KAROL G,1,795
+MiniLM,harias_es_20261117_08_en,EN_cmd_ES_title,CT-069934210fd84bee6949e540,Dime que no,Luis Fonsi,CT-069934210fd84bee6949e540,Dime que no,Luis Fonsi,1,795
+MiniLM,harias_es_20261117_08_es,ES_cmd_ES_title,CT-069934210fd84bee6949e540,Dime que no,Luis Fonsi,CT-fc9b1c2ad39d2ffe77599bf5,Y ahora cómo te olvido,Luis Fonsi,4,795
+MiniLM,harias_es_20261117_09_en,EN_cmd_ES_title,CT-e28e87c92d2108efea3f4e4a,Soltera,Shakira,CT-e28e87c92d2108efea3f4e4a,Soltera,Shakira,1,795
+MiniLM,harias_es_20261117_09_es,ES_cmd_ES_title,CT-e28e87c92d2108efea3f4e4a,Soltera,Shakira,CT-e28e87c92d2108efea3f4e4a,Soltera,Shakira,1,795
+MiniLM,harias_es_20261117_10_en,EN_cmd_ES_title,CT-6062ad52a75f0c4c6c738e15,Devuélveme el corazón,Sebastián Yatra,CT-f394d0595951783d2da910e9,Yo te extraño,Sebastián Yatra,4,795
+MiniLM,harias_es_20261117_10_es,ES_cmd_ES_title,CT-6062ad52a75f0c4c6c738e15,Devuélveme el corazón,Sebastián Yatra,CT-6062ad52a75f0c4c6c738e15,Devuélveme el corazón,Sebastián Yatra,1,795
+EN-head,ashka_en_20261122_01,EN_cmd_EN_title,CT-2d3b16654db9d4d1ed2b428b,I Miss You,Adele,CT-2d3b16654db9d4d1ed2b428b,I Miss You,Adele,1,795
+EN-head,ashka_en_20261122_02,EN_cmd_EN_title,CT-1e4848fca0af18807bbacde5,Melt My Heart to Stone,Adele,CT-1e4848fca0af18807bbacde5,Melt My Heart to Stone,Adele,1,795
+EN-head,ashka_en_20261122_03,EN_cmd_EN_title,CT-37578293bea380363f3cca92,Water Under The Bridge,Adele,CT-37578293bea380363f3cca92,Water Under The Bridge,Adele,1,795
+EN-head,ashka_en_20261122_04,EN_cmd_EN_title,CT-8985322a465b0495932dbc29,Into You,Ariana Grande,CT-8985322a465b0495932dbc29,Into You,Ariana Grande,1,795
+EN-head,ashka_en_20261122_05,EN_cmd_EN_title,CT-9eabfd6227ddb14456232925,Tattooed Heart,Ariana Grande,CT-9eabfd6227ddb14456232925,Tattooed Heart,Ariana Grande,1,795
+EN-head,ashka_en_20261122_06,EN_cmd_EN_title,CT-6448508537f6ca089e5ad26a,ghostin,Ariana Grande,CT-6448508537f6ca089e5ad26a,ghostin,Ariana Grande,1,795
+EN-head,ashka_en_20261122_07,EN_cmd_EN_title,CT-181a609f966788b892a6b4fe,Halley’s Comet,Billie Eilish,CT-181a609f966788b892a6b4fe,Halley’s Comet,Billie Eilish,1,795
+EN-head,ashka_en_20261122_08,EN_cmd_EN_title,CT-c1e69cc146239d022b18941a,The 30th,Billie Eilish,CT-c1e69cc146239d022b18941a,The 30th,Billie Eilish,1,795
+EN-head,ashka_en_20261122_09,EN_cmd_EN_title,CT-9badca3ab213511f70363752,Gorilla,Bruno Mars,CT-9badca3ab213511f70363752,Gorilla,Bruno Mars,1,795
+EN-head,ashka_en_20261122_10,EN_cmd_EN_title,CT-dc09fa4a4d9192717f1767e7,Grenade,Bruno Mars,CT-dc09fa4a4d9192717f1767e7,Grenade,Bruno Mars,1,795
+EN-head,harias_es_20261117_01_en,EN_cmd_ES_title,CT-a39181a94e4753d8906b0fde,A tu merced,Bad Bunny,CT-a39181a94e4753d8906b0fde,A tu merced,Bad Bunny,1,795
+EN-head,harias_es_20261117_01_es,ES_cmd_ES_title,CT-a39181a94e4753d8906b0fde,A tu merced,Bad Bunny,CT-a39181a94e4753d8906b0fde,A tu merced,Bad Bunny,1,795
+EN-head,harias_es_20261117_02_en,EN_cmd_ES_title,CT-3bd909eae738d3e83dfd2f53,Ropa cara,Camilo,CT-3bd909eae738d3e83dfd2f53,Ropa cara,Camilo,1,795
+EN-head,harias_es_20261117_02_es,ES_cmd_ES_title,CT-3bd909eae738d3e83dfd2f53,Ropa cara,Camilo,CT-3bd909eae738d3e83dfd2f53,Ropa cara,Camilo,1,795
+EN-head,harias_es_20261117_03_en,EN_cmd_ES_title,CT-70c4040b20a2226158cb2317,Cómo mirarte,Sebastián Yatra,CT-70c4040b20a2226158cb2317,Cómo mirarte,Sebastián Yatra,1,795
+EN-head,harias_es_20261117_03_es,ES_cmd_ES_title,CT-70c4040b20a2226158cb2317,Cómo mirarte,Sebastián Yatra,CT-70c4040b20a2226158cb2317,Cómo mirarte,Sebastián Yatra,1,795
+EN-head,harias_es_20261117_04_en,EN_cmd_ES_title,CT-dac5f54b5ddf32e06733977c,Antes de huir,Natalia Lafourcade,CT-dac5f54b5ddf32e06733977c,Antes de huir,Natalia Lafourcade,1,795
+EN-head,harias_es_20261117_04_es,ES_cmd_ES_title,CT-dac5f54b5ddf32e06733977c,Antes de huir,Natalia Lafourcade,CT-dac5f54b5ddf32e06733977c,Antes de huir,Natalia Lafourcade,1,795
+EN-head,harias_es_20261117_05_en,EN_cmd_ES_title,CT-c00c448bbe1dfe539e13d179,Aunque es de noche,ROSALÍA,CT-c00c448bbe1dfe539e13d179,Aunque es de noche,ROSALÍA,1,795
+EN-head,harias_es_20261117_05_es,ES_cmd_ES_title,CT-c00c448bbe1dfe539e13d179,Aunque es de noche,ROSALÍA,CT-c00c448bbe1dfe539e13d179,Aunque es de noche,ROSALÍA,1,795
+EN-head,harias_es_20261117_06_en,EN_cmd_ES_title,CT-b6f58da6edbfe1347db87b3c,Gotas de agua dulce,Juanes,CT-b6f58da6edbfe1347db87b3c,Gotas de agua dulce,Juanes,1,795
+EN-head,harias_es_20261117_06_es,ES_cmd_ES_title,CT-b6f58da6edbfe1347db87b3c,Gotas de agua dulce,Juanes,CT-b6f58da6edbfe1347db87b3c,Gotas de agua dulce,Juanes,1,795
+EN-head,harias_es_20261117_07_en,EN_cmd_ES_title,CT-f5d4ff77259fd7d4c8b63918,DÉJALOS QUE MIREN,KAROL G,CT-f5d4ff77259fd7d4c8b63918,DÉJALOS QUE MIREN,KAROL G,1,795
+EN-head,harias_es_20261117_07_es,ES_cmd_ES_title,CT-f5d4ff77259fd7d4c8b63918,DÉJALOS QUE MIREN,KAROL G,CT-f5d4ff77259fd7d4c8b63918,DÉJALOS QUE MIREN,KAROL G,1,795
+EN-head,harias_es_20261117_08_en,EN_cmd_ES_title,CT-069934210fd84bee6949e540,Dime que no,Luis Fonsi,CT-069934210fd84bee6949e540,Dime que no,Luis Fonsi,1,795
+EN-head,harias_es_20261117_08_es,ES_cmd_ES_title,CT-069934210fd84bee6949e540,Dime que no,Luis Fonsi,CT-069934210fd84bee6949e540,Dime que no,Luis Fonsi,1,795
+EN-head,harias_es_20261117_09_en,EN_cmd_ES_title,CT-e28e87c92d2108efea3f4e4a,Soltera,Shakira,CT-e28e87c92d2108efea3f4e4a,Soltera,Shakira,1,795
+EN-head,harias_es_20261117_09_es,ES_cmd_ES_title,CT-e28e87c92d2108efea3f4e4a,Soltera,Shakira,CT-e28e87c92d2108efea3f4e4a,Soltera,Shakira,1,795
+EN-head,harias_es_20261117_10_en,EN_cmd_ES_title,CT-6062ad52a75f0c4c6c738e15,Devuélveme el corazón,Sebastián Yatra,CT-6062ad52a75f0c4c6c738e15,Devuélveme el corazón,Sebastián Yatra,1,795
+EN-head,harias_es_20261117_10_es,ES_cmd_ES_title,CT-6062ad52a75f0c4c6c738e15,Devuélveme el corazón,Sebastián Yatra,CT-6062ad52a75f0c4c6c738e15,Devuélveme el corazón,Sebastián Yatra,1,795
+EN+20-s13,ashka_en_20261122_01,EN_cmd_EN_title,CT-2d3b16654db9d4d1ed2b428b,I Miss You,Adele,CT-2d3b16654db9d4d1ed2b428b,I Miss You,Adele,1,795
+EN+20-s13,ashka_en_20261122_02,EN_cmd_EN_title,CT-1e4848fca0af18807bbacde5,Melt My Heart to Stone,Adele,CT-1e4848fca0af18807bbacde5,Melt My Heart to Stone,Adele,1,795
+EN+20-s13,ashka_en_20261122_03,EN_cmd_EN_title,CT-37578293bea380363f3cca92,Water Under The Bridge,Adele,CT-37578293bea380363f3cca92,Water Under The Bridge,Adele,1,795
+EN+20-s13,ashka_en_20261122_04,EN_cmd_EN_title,CT-8985322a465b0495932dbc29,Into You,Ariana Grande,CT-8985322a465b0495932dbc29,Into You,Ariana Grande,1,795
+EN+20-s13,ashka_en_20261122_05,EN_cmd_EN_title,CT-9eabfd6227ddb14456232925,Tattooed Heart,Ariana Grande,CT-9eabfd6227ddb14456232925,Tattooed Heart,Ariana Grande,1,795
+EN+20-s13,ashka_en_20261122_06,EN_cmd_EN_title,CT-6448508537f6ca089e5ad26a,ghostin,Ariana Grande,CT-6448508537f6ca089e5ad26a,ghostin,Ariana Grande,1,795
+EN+20-s13,ashka_en_20261122_07,EN_cmd_EN_title,CT-181a609f966788b892a6b4fe,Halley’s Comet,Billie Eilish,CT-181a609f966788b892a6b4fe,Halley’s Comet,Billie Eilish,1,795
+EN+20-s13,ashka_en_20261122_08,EN_cmd_EN_title,CT-c1e69cc146239d022b18941a,The 30th,Billie Eilish,CT-c1e69cc146239d022b18941a,The 30th,Billie Eilish,1,795
+EN+20-s13,ashka_en_20261122_09,EN_cmd_EN_title,CT-9badca3ab213511f70363752,Gorilla,Bruno Mars,CT-9badca3ab213511f70363752,Gorilla,Bruno Mars,1,795
+EN+20-s13,ashka_en_20261122_10,EN_cmd_EN_title,CT-dc09fa4a4d9192717f1767e7,Grenade,Bruno Mars,CT-dc09fa4a4d9192717f1767e7,Grenade,Bruno Mars,1,795
+EN+20-s13,harias_es_20261117_01_en,EN_cmd_ES_title,CT-a39181a94e4753d8906b0fde,A tu merced,Bad Bunny,CT-a39181a94e4753d8906b0fde,A tu merced,Bad Bunny,1,795
+EN+20-s13,harias_es_20261117_01_es,ES_cmd_ES_title,CT-a39181a94e4753d8906b0fde,A tu merced,Bad Bunny,CT-a39181a94e4753d8906b0fde,A tu merced,Bad Bunny,1,795
+EN+20-s13,harias_es_20261117_02_en,EN_cmd_ES_title,CT-3bd909eae738d3e83dfd2f53,Ropa cara,Camilo,CT-3bd909eae738d3e83dfd2f53,Ropa cara,Camilo,1,795
+EN+20-s13,harias_es_20261117_02_es,ES_cmd_ES_title,CT-3bd909eae738d3e83dfd2f53,Ropa cara,Camilo,CT-3bd909eae738d3e83dfd2f53,Ropa cara,Camilo,1,795
+EN+20-s13,harias_es_20261117_03_en,EN_cmd_ES_title,CT-70c4040b20a2226158cb2317,Cómo mirarte,Sebastián Yatra,CT-70c4040b20a2226158cb2317,Cómo mirarte,Sebastián Yatra,1,795
+EN+20-s13,harias_es_20261117_03_es,ES_cmd_ES_title,CT-70c4040b20a2226158cb2317,Cómo mirarte,Sebastián Yatra,CT-70c4040b20a2226158cb2317,Cómo mirarte,Sebastián Yatra,1,795
+EN+20-s13,harias_es_20261117_04_en,EN_cmd_ES_title,CT-dac5f54b5ddf32e06733977c,Antes de huir,Natalia Lafourcade,CT-dac5f54b5ddf32e06733977c,Antes de huir,Natalia Lafourcade,1,795
+EN+20-s13,harias_es_20261117_04_es,ES_cmd_ES_title,CT-dac5f54b5ddf32e06733977c,Antes de huir,Natalia Lafourcade,CT-dac5f54b5ddf32e06733977c,Antes de huir,Natalia Lafourcade,1,795
+EN+20-s13,harias_es_20261117_05_en,EN_cmd_ES_title,CT-c00c448bbe1dfe539e13d179,Aunque es de noche,ROSALÍA,CT-c00c448bbe1dfe539e13d179,Aunque es de noche,ROSALÍA,1,795
+EN+20-s13,harias_es_20261117_05_es,ES_cmd_ES_title,CT-c00c448bbe1dfe539e13d179,Aunque es de noche,ROSALÍA,CT-c00c448bbe1dfe539e13d179,Aunque es de noche,ROSALÍA,1,795
+EN+20-s13,harias_es_20261117_06_en,EN_cmd_ES_title,CT-b6f58da6edbfe1347db87b3c,Gotas de agua dulce,Juanes,CT-b6f58da6edbfe1347db87b3c,Gotas de agua dulce,Juanes,1,795
+EN+20-s13,harias_es_20261117_06_es,ES_cmd_ES_title,CT-b6f58da6edbfe1347db87b3c,Gotas de agua dulce,Juanes,CT-b6f58da6edbfe1347db87b3c,Gotas de agua dulce,Juanes,1,795
+EN+20-s13,harias_es_20261117_07_en,EN_cmd_ES_title,CT-f5d4ff77259fd7d4c8b63918,DÉJALOS QUE MIREN,KAROL G,CT-f5d4ff77259fd7d4c8b63918,DÉJALOS QUE MIREN,KAROL G,1,795
+EN+20-s13,harias_es_20261117_07_es,ES_cmd_ES_title,CT-f5d4ff77259fd7d4c8b63918,DÉJALOS QUE MIREN,KAROL G,CT-f5d4ff77259fd7d4c8b63918,DÉJALOS QUE MIREN,KAROL G,1,795
+EN+20-s13,harias_es_20261117_08_en,EN_cmd_ES_title,CT-069934210fd84bee6949e540,Dime que no,Luis Fonsi,CT-069934210fd84bee6949e540,Dime que no,Luis Fonsi,1,795
+EN+20-s13,harias_es_20261117_08_es,ES_cmd_ES_title,CT-069934210fd84bee6949e540,Dime que no,Luis Fonsi,CT-069934210fd84bee6949e540,Dime que no,Luis Fonsi,1,795
+EN+20-s13,harias_es_20261117_09_en,EN_cmd_ES_title,CT-e28e87c92d2108efea3f4e4a,Soltera,Shakira,CT-e28e87c92d2108efea3f4e4a,Soltera,Shakira,1,795
+EN+20-s13,harias_es_20261117_09_es,ES_cmd_ES_title,CT-e28e87c92d2108efea3f4e4a,Soltera,Shakira,CT-e28e87c92d2108efea3f4e4a,Soltera,Shakira,1,795
+EN+20-s13,harias_es_20261117_10_en,EN_cmd_ES_title,CT-6062ad52a75f0c4c6c738e15,Devuélveme el corazón,Sebastián Yatra,CT-6062ad52a75f0c4c6c738e15,Devuélveme el corazón,Sebastián Yatra,1,795
+EN+20-s13,harias_es_20261117_10_es,ES_cmd_ES_title,CT-6062ad52a75f0c4c6c738e15,Devuélveme el corazón,Sebastián Yatra,CT-6062ad52a75f0c4c6c738e15,Devuélveme el corazón,Sebastián Yatra,1,795
+EN+20-s37,ashka_en_20261122_01,EN_cmd_EN_title,CT-2d3b16654db9d4d1ed2b428b,I Miss You,Adele,CT-2d3b16654db9d4d1ed2b428b,I Miss You,Adele,1,795
+EN+20-s37,ashka_en_20261122_02,EN_cmd_EN_title,CT-1e4848fca0af18807bbacde5,Melt My Heart to Stone,Adele,CT-1e4848fca0af18807bbacde5,Melt My Heart to Stone,Adele,1,795
+EN+20-s37,ashka_en_20261122_03,EN_cmd_EN_title,CT-37578293bea380363f3cca92,Water Under The Bridge,Adele,CT-37578293bea380363f3cca92,Water Under The Bridge,Adele,1,795
+EN+20-s37,ashka_en_20261122_04,EN_cmd_EN_title,CT-8985322a465b0495932dbc29,Into You,Ariana Grande,CT-8985322a465b0495932dbc29,Into You,Ariana Grande,1,795
+EN+20-s37,ashka_en_20261122_05,EN_cmd_EN_title,CT-9eabfd6227ddb14456232925,Tattooed Heart,Ariana Grande,CT-9eabfd6227ddb14456232925,Tattooed Heart,Ariana Grande,1,795
+EN+20-s37,ashka_en_20261122_06,EN_cmd_EN_title,CT-6448508537f6ca089e5ad26a,ghostin,Ariana Grande,CT-6448508537f6ca089e5ad26a,ghostin,Ariana Grande,1,795
+EN+20-s37,ashka_en_20261122_07,EN_cmd_EN_title,CT-181a609f966788b892a6b4fe,Halley’s Comet,Billie Eilish,CT-181a609f966788b892a6b4fe,Halley’s Comet,Billie Eilish,1,795
+EN+20-s37,ashka_en_20261122_08,EN_cmd_EN_title,CT-c1e69cc146239d022b18941a,The 30th,Billie Eilish,CT-c1e69cc146239d022b18941a,The 30th,Billie Eilish,1,795
+EN+20-s37,ashka_en_20261122_09,EN_cmd_EN_title,CT-9badca3ab213511f70363752,Gorilla,Bruno Mars,CT-9badca3ab213511f70363752,Gorilla,Bruno Mars,1,795
+EN+20-s37,ashka_en_20261122_10,EN_cmd_EN_title,CT-dc09fa4a4d9192717f1767e7,Grenade,Bruno Mars,CT-dc09fa4a4d9192717f1767e7,Grenade,Bruno Mars,1,795
+EN+20-s37,harias_es_20261117_01_en,EN_cmd_ES_title,CT-a39181a94e4753d8906b0fde,A tu merced,Bad Bunny,CT-a39181a94e4753d8906b0fde,A tu merced,Bad Bunny,1,795
+EN+20-s37,harias_es_20261117_01_es,ES_cmd_ES_title,CT-a39181a94e4753d8906b0fde,A tu merced,Bad Bunny,CT-a39181a94e4753d8906b0fde,A tu merced,Bad Bunny,1,795
+EN+20-s37,harias_es_20261117_02_en,EN_cmd_ES_title,CT-3bd909eae738d3e83dfd2f53,Ropa cara,Camilo,CT-3bd909eae738d3e83dfd2f53,Ropa cara,Camilo,1,795
+EN+20-s37,harias_es_20261117_02_es,ES_cmd_ES_title,CT-3bd909eae738d3e83dfd2f53,Ropa cara,Camilo,CT-3bd909eae738d3e83dfd2f53,Ropa cara,Camilo,1,795
+EN+20-s37,harias_es_20261117_03_en,EN_cmd_ES_title,CT-70c4040b20a2226158cb2317,Cómo mirarte,Sebastián Yatra,CT-70c4040b20a2226158cb2317,Cómo mirarte,Sebastián Yatra,1,795
+EN+20-s37,harias_es_20261117_03_es,ES_cmd_ES_title,CT-70c4040b20a2226158cb2317,Cómo mirarte,Sebastián Yatra,CT-70c4040b20a2226158cb2317,Cómo mirarte,Sebastián Yatra,1,795
+EN+20-s37,harias_es_20261117_04_en,EN_cmd_ES_title,CT-dac5f54b5ddf32e06733977c,Antes de huir,Natalia Lafourcade,CT-dac5f54b5ddf32e06733977c,Antes de huir,Natalia Lafourcade,1,795
+EN+20-s37,harias_es_20261117_04_es,ES_cmd_ES_title,CT-dac5f54b5ddf32e06733977c,Antes de huir,Natalia Lafourcade,CT-dac5f54b5ddf32e06733977c,Antes de huir,Natalia Lafourcade,1,795
+EN+20-s37,harias_es_20261117_05_en,EN_cmd_ES_title,CT-c00c448bbe1dfe539e13d179,Aunque es de noche,ROSALÍA,CT-c00c448bbe1dfe539e13d179,Aunque es de noche,ROSALÍA,1,795
+EN+20-s37,harias_es_20261117_05_es,ES_cmd_ES_title,CT-c00c448bbe1dfe539e13d179,Aunque es de noche,ROSALÍA,CT-c00c448bbe1dfe539e13d179,Aunque es de noche,ROSALÍA,1,795
+EN+20-s37,harias_es_20261117_06_en,EN_cmd_ES_title,CT-b6f58da6edbfe1347db87b3c,Gotas de agua dulce,Juanes,CT-b6f58da6edbfe1347db87b3c,Gotas de agua dulce,Juanes,1,795
+EN+20-s37,harias_es_20261117_06_es,ES_cmd_ES_title,CT-b6f58da6edbfe1347db87b3c,Gotas de agua dulce,Juanes,CT-b6f58da6edbfe1347db87b3c,Gotas de agua dulce,Juanes,1,795
+EN+20-s37,harias_es_20261117_07_en,EN_cmd_ES_title,CT-f5d4ff77259fd7d4c8b63918,DÉJALOS QUE MIREN,KAROL G,CT-f5d4ff77259fd7d4c8b63918,DÉJALOS QUE MIREN,KAROL G,1,795
+EN+20-s37,harias_es_20261117_07_es,ES_cmd_ES_title,CT-f5d4ff77259fd7d4c8b63918,DÉJALOS QUE MIREN,KAROL G,CT-f5d4ff77259fd7d4c8b63918,DÉJALOS QUE MIREN,KAROL G,1,795
+EN+20-s37,harias_es_20261117_08_en,EN_cmd_ES_title,CT-069934210fd84bee6949e540,Dime que no,Luis Fonsi,CT-069934210fd84bee6949e540,Dime que no,Luis Fonsi,1,795
+EN+20-s37,harias_es_20261117_08_es,ES_cmd_ES_title,CT-069934210fd84bee6949e540,Dime que no,Luis Fonsi,CT-069934210fd84bee6949e540,Dime que no,Luis Fonsi,1,795
+EN+20-s37,harias_es_20261117_09_en,EN_cmd_ES_title,CT-e28e87c92d2108efea3f4e4a,Soltera,Shakira,CT-e28e87c92d2108efea3f4e4a,Soltera,Shakira,1,795
+EN+20-s37,harias_es_20261117_09_es,ES_cmd_ES_title,CT-e28e87c92d2108efea3f4e4a,Soltera,Shakira,CT-e28e87c92d2108efea3f4e4a,Soltera,Shakira,1,795
+EN+20-s37,harias_es_20261117_10_en,EN_cmd_ES_title,CT-6062ad52a75f0c4c6c738e15,Devuélveme el corazón,Sebastián Yatra,CT-6062ad52a75f0c4c6c738e15,Devuélveme el corazón,Sebastián Yatra,1,795
+EN+20-s37,harias_es_20261117_10_es,ES_cmd_ES_title,CT-6062ad52a75f0c4c6c738e15,Devuélveme el corazón,Sebastián Yatra,CT-6062ad52a75f0c4c6c738e15,Devuélveme el corazón,Sebastián Yatra,1,795
+EN+20-s73,ashka_en_20261122_01,EN_cmd_EN_title,CT-2d3b16654db9d4d1ed2b428b,I Miss You,Adele,CT-2d3b16654db9d4d1ed2b428b,I Miss You,Adele,1,795
+EN+20-s73,ashka_en_20261122_02,EN_cmd_EN_title,CT-1e4848fca0af18807bbacde5,Melt My Heart to Stone,Adele,CT-1e4848fca0af18807bbacde5,Melt My Heart to Stone,Adele,1,795
+EN+20-s73,ashka_en_20261122_03,EN_cmd_EN_title,CT-37578293bea380363f3cca92,Water Under The Bridge,Adele,CT-37578293bea380363f3cca92,Water Under The Bridge,Adele,1,795
+EN+20-s73,ashka_en_20261122_04,EN_cmd_EN_title,CT-8985322a465b0495932dbc29,Into You,Ariana Grande,CT-8985322a465b0495932dbc29,Into You,Ariana Grande,1,795
+EN+20-s73,ashka_en_20261122_05,EN_cmd_EN_title,CT-9eabfd6227ddb14456232925,Tattooed Heart,Ariana Grande,CT-9eabfd6227ddb14456232925,Tattooed Heart,Ariana Grande,1,795
+EN+20-s73,ashka_en_20261122_06,EN_cmd_EN_title,CT-6448508537f6ca089e5ad26a,ghostin,Ariana Grande,CT-6448508537f6ca089e5ad26a,ghostin,Ariana Grande,1,795
+EN+20-s73,ashka_en_20261122_07,EN_cmd_EN_title,CT-181a609f966788b892a6b4fe,Halley’s Comet,Billie Eilish,CT-181a609f966788b892a6b4fe,Halley’s Comet,Billie Eilish,1,795
+EN+20-s73,ashka_en_20261122_08,EN_cmd_EN_title,CT-c1e69cc146239d022b18941a,The 30th,Billie Eilish,CT-c1e69cc146239d022b18941a,The 30th,Billie Eilish,1,795
+EN+20-s73,ashka_en_20261122_09,EN_cmd_EN_title,CT-9badca3ab213511f70363752,Gorilla,Bruno Mars,CT-9badca3ab213511f70363752,Gorilla,Bruno Mars,1,795
+EN+20-s73,ashka_en_20261122_10,EN_cmd_EN_title,CT-dc09fa4a4d9192717f1767e7,Grenade,Bruno Mars,CT-dc09fa4a4d9192717f1767e7,Grenade,Bruno Mars,1,795
+EN+20-s73,harias_es_20261117_01_en,EN_cmd_ES_title,CT-a39181a94e4753d8906b0fde,A tu merced,Bad Bunny,CT-a39181a94e4753d8906b0fde,A tu merced,Bad Bunny,1,795
+EN+20-s73,harias_es_20261117_01_es,ES_cmd_ES_title,CT-a39181a94e4753d8906b0fde,A tu merced,Bad Bunny,CT-a39181a94e4753d8906b0fde,A tu merced,Bad Bunny,1,795
+EN+20-s73,harias_es_20261117_02_en,EN_cmd_ES_title,CT-3bd909eae738d3e83dfd2f53,Ropa cara,Camilo,CT-3bd909eae738d3e83dfd2f53,Ropa cara,Camilo,1,795
+EN+20-s73,harias_es_20261117_02_es,ES_cmd_ES_title,CT-3bd909eae738d3e83dfd2f53,Ropa cara,Camilo,CT-3bd909eae738d3e83dfd2f53,Ropa cara,Camilo,1,795
+EN+20-s73,harias_es_20261117_03_en,EN_cmd_ES_title,CT-70c4040b20a2226158cb2317,Cómo mirarte,Sebastián Yatra,CT-70c4040b20a2226158cb2317,Cómo mirarte,Sebastián Yatra,1,795
+EN+20-s73,harias_es_20261117_03_es,ES_cmd_ES_title,CT-70c4040b20a2226158cb2317,Cómo mirarte,Sebastián Yatra,CT-70c4040b20a2226158cb2317,Cómo mirarte,Sebastián Yatra,1,795
+EN+20-s73,harias_es_20261117_04_en,EN_cmd_ES_title,CT-dac5f54b5ddf32e06733977c,Antes de huir,Natalia Lafourcade,CT-dac5f54b5ddf32e06733977c,Antes de huir,Natalia Lafourcade,1,795
+EN+20-s73,harias_es_20261117_04_es,ES_cmd_ES_title,CT-dac5f54b5ddf32e06733977c,Antes de huir,Natalia Lafourcade,CT-dac5f54b5ddf32e06733977c,Antes de huir,Natalia Lafourcade,1,795
+EN+20-s73,harias_es_20261117_05_en,EN_cmd_ES_title,CT-c00c448bbe1dfe539e13d179,Aunque es de noche,ROSALÍA,CT-c00c448bbe1dfe539e13d179,Aunque es de noche,ROSALÍA,1,795
+EN+20-s73,harias_es_20261117_05_es,ES_cmd_ES_title,CT-c00c448bbe1dfe539e13d179,Aunque es de noche,ROSALÍA,CT-c00c448bbe1dfe539e13d179,Aunque es de noche,ROSALÍA,1,795
+EN+20-s73,harias_es_20261117_06_en,EN_cmd_ES_title,CT-b6f58da6edbfe1347db87b3c,Gotas de agua dulce,Juanes,CT-b6f58da6edbfe1347db87b3c,Gotas de agua dulce,Juanes,1,795
+EN+20-s73,harias_es_20261117_06_es,ES_cmd_ES_title,CT-b6f58da6edbfe1347db87b3c,Gotas de agua dulce,Juanes,CT-b6f58da6edbfe1347db87b3c,Gotas de agua dulce,Juanes,1,795
+EN+20-s73,harias_es_20261117_07_en,EN_cmd_ES_title,CT-f5d4ff77259fd7d4c8b63918,DÉJALOS QUE MIREN,KAROL G,CT-f5d4ff77259fd7d4c8b63918,DÉJALOS QUE MIREN,KAROL G,1,795
+EN+20-s73,harias_es_20261117_07_es,ES_cmd_ES_title,CT-f5d4ff77259fd7d4c8b63918,DÉJALOS QUE MIREN,KAROL G,CT-f5d4ff77259fd7d4c8b63918,DÉJALOS QUE MIREN,KAROL G,1,795
+EN+20-s73,harias_es_20261117_08_en,EN_cmd_ES_title,CT-069934210fd84bee6949e540,Dime que no,Luis Fonsi,CT-069934210fd84bee6949e540,Dime que no,Luis Fonsi,1,795
+EN+20-s73,harias_es_20261117_08_es,ES_cmd_ES_title,CT-069934210fd84bee6949e540,Dime que no,Luis Fonsi,CT-069934210fd84bee6949e540,Dime que no,Luis Fonsi,1,795
+EN+20-s73,harias_es_20261117_09_en,EN_cmd_ES_title,CT-e28e87c92d2108efea3f4e4a,Soltera,Shakira,CT-e28e87c92d2108efea3f4e4a,Soltera,Shakira,1,795
+EN+20-s73,harias_es_20261117_09_es,ES_cmd_ES_title,CT-e28e87c92d2108efea3f4e4a,Soltera,Shakira,CT-e28e87c92d2108efea3f4e4a,Soltera,Shakira,1,795
+EN+20-s73,harias_es_20261117_10_en,EN_cmd_ES_title,CT-6062ad52a75f0c4c6c738e15,Devuélveme el corazón,Sebastián Yatra,CT-6062ad52a75f0c4c6c738e15,Devuélveme el corazón,Sebastián Yatra,1,795
+EN+20-s73,harias_es_20261117_10_es,ES_cmd_ES_title,CT-6062ad52a75f0c4c6c738e15,Devuélveme el corazón,Sebastián Yatra,CT-6062ad52a75f0c4c6c738e15,Devuélveme el corazón,Sebastián Yatra,1,795

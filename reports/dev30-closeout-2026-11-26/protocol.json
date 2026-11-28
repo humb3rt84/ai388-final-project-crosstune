@@ -1,0 +1,23 @@
+{
+  "decision": "Retrospective development analysis, selected under the project owner's 2026-11-26 delegation, after aggregate blind agreement was known and before computing target ranks. Never use as an independent final test.",
+  "reference_rule": "Use every development prompt and its original writer-listed singleton ID unchanged. No alternatives are inferred, added or removed after viewing rankings. An unlisted recording need not be unacceptable to a listener.",
+  "pilot_review": {
+    "english_titles": "https://github.com/humb3rt84/ai388-final-project-crosstune/pull/7",
+    "spanish_titles": "https://github.com/humb3rt84/ai388-final-project-crosstune/pull/5#pullrequestreview-5964322071",
+    "meaning": "Prior human review of the submitted pilot packets, not an independent gold benchmark, complete version adjudication, or approval to train on them."
+  },
+  "handoff_commit": "65f1223fb778d6e23ca145a7f423fedfcaedc289",
+  "catalog_commit": "92fa5a74954c91d4b4323fa6524ce12953389543",
+  "plan_commit": "407ca9a3ca6936de33be932da355a62a8b80452b",
+  "packet_sha256": "47e4b9a593319d82303c041708d5f82c461069b1afeb6323f85e9325b6f3a168",
+  "comparison": "Same 795 candidates and same 30 original prompts for every method. Report counts and fractions at rank one and within five, including abstentions as misses. Report both command frames jointly for each of the ten Spanish-title recordings.",
+  "methods": ["exact", "fuzzy (fixed 0.75)", "frozen multilingual MiniLM", "English-source lexical head", "same head continued with 20 synthetic target examples"],
+  "training_rule": "Use only newly generated training prompts, never the 30 pilot prompts or the 48/50 proposed training requests. Sample archival corroborated metadata by a fixed hash; exclude pilot artists, known credited-artist overlaps, all planned recording IDs/MBIDs/title stems, version-qualified titles and ambiguous duplicate normalized titles. EN/ES on the synthetic roster are weak title-language proposals, not human labels.",
+  "source_songs": 24,
+  "target_songs": 10,
+  "prompts_per_training_song": 2,
+  "roster_hash_prefix": "CrossTune-synthetic-v1:",
+  "adaptation_order_seeds": [13, 37, 73],
+  "head": "Use the team's existing lexical margin head unchanged: one source pass, one target pass, shared three features, no MiniLM fine-tuning or target hyperparameter selection. Use the same 34 training candidates in both stages, disjoint in primary artist from the pilot. All inference uses the 795-candidate catalog.",
+  "limits": "Neither role approvals in the historical ledger nor catalog review fields are changed. No claims from an independent test, human +50/+200 training, real ASR, machine translation, or human verification of all 795 candidates."
+}

@@ -1,0 +1,35 @@
+{
+  "catalog_sha256": "55f53a6233014a59780fa348aa2f98ae0d6baa1b7b67e7e0ccce9bfd3ac41e53",
+  "git_inputs": {
+    "407ca9a3ca6936de33be932da355a62a8b80452b:reports/experiment-split-proposal-2026-11-25/request-plan.csv": "ce6ad085b87d4ed8a210e57b12335486026504f8dcdbc3f2bb52b1f623be0ef7",
+    "65f1223fb778d6e23ca145a7f423fedfcaedc289:data/curation-v2/research_candidates.csv": "f84636147aff9b3de85976d4ca7f3ec8a3cea744f3b5372cd8b4bf13705075e9",
+    "65f1223fb778d6e23ca145a7f423fedfcaedc289:data/english-title-requests-2026-11-22/requests.jsonl": "421a5cef93c34e82afdf17ea0193f2fb893c78e1f1254ac53ce573fd51fed6a0",
+    "65f1223fb778d6e23ca145a7f423fedfcaedc289:data/paired-spanish-requests-2026-11-17/requests.jsonl": "6f5d0fc0ba9c38a65a7e12dfe2d27a1e40b851da65ab495654f8f41437bb3276",
+    "65f1223fb778d6e23ca145a7f423fedfcaedc289:prepare_data.py": "28c060bc2a6d6fc7a80748e49eb37d6f7a5a79cd34775322ca37f3e339b4bf3e",
+    "65f1223fb778d6e23ca145a7f423fedfcaedc289:reports/dev30-minilm-handoff-2026-11-25/CrossTune-dev30-for-Ashka.zip": "47e4b9a593319d82303c041708d5f82c461069b1afeb6323f85e9325b6f3a168",
+    "65f1223fb778d6e23ca145a7f423fedfcaedc289:scripts/adaptation_freeze.py": "0cb5600eb39190279adbd84a2854f23865bfb94eb6b6130ceb16fd195963f4a9",
+    "65f1223fb778d6e23ca145a7f423fedfcaedc289:scripts/few_shot_adaptation.py": "e3a2a485cb357321189a546b7e308a1e935bc485d21992ddf6440b147c841486",
+    "65f1223fb778d6e23ca145a7f423fedfcaedc289:scripts/retrieval_baselines.py": "510a022c5155ea1c2a04b986f66844a4d2cac8982d7b1e3e5f6b19c549b56816",
+    "92fa5a74954c91d4b4323fa6524ce12953389543:reports/working-catalog-2026-11-25/catalog.csv": "55f53a6233014a59780fa348aa2f98ae0d6baa1b7b67e7e0ccce9bfd3ac41e53"
+  },
+  "gpu_inputs": {
+    "manifest.json": "40a03820ca7e3dca48c1aefc3ebc2a36ee63c0a3ff0032977136a26b124baa0c",
+    "predictions.jsonl": "0d1f4091dbe3da4947a766709764e4bd0ca93432cde997bef2c12385c4a6e1c5"
+  },
+  "outputs_sha256": {
+    "EN+20-s13-predictions.jsonl": "300e21ada635a3b6f55f89ffb6c51673e17063790e2fd0b9b5eba9ac3ed2431b",
+    "EN+20-s37-predictions.jsonl": "300e21ada635a3b6f55f89ffb6c51673e17063790e2fd0b9b5eba9ac3ed2431b",
+    "EN+20-s73-predictions.jsonl": "300e21ada635a3b6f55f89ffb6c51673e17063790e2fd0b9b5eba9ac3ed2431b",
+    "EN-head-predictions.jsonl": "300e21ada635a3b6f55f89ffb6c51673e17063790e2fd0b9b5eba9ac3ed2431b",
+    "metrics.csv": "93d1780116dad21b22f959cc91401a5a042a4d944603f144fe85db9c1a986420",
+    "models.json": "ee44a5539006351825686236f8dd9b9c27935f35f04062d0bd2b604cd5fa391b",
+    "paired-frames.csv": "f8dccbff5fe7f53e899021c5eb99111d39aa86eaa6f6dcc4c2557e65aa16acd2",
+    "per-request.csv": "a0b2311881453164e170725da085031d0017781e53454494db24cb8a51bccf3a",
+    "synthetic-training.csv": "26fcb9cfa86e260acf86d0d2edba1bad6181307829a195825dcb8ef23af0d357"
+  },
+  "protocol_sha256": "adf2b508a4e6339790cec15fca407214f30974dd51501fecf2b8ec4095aa4bd8",
+  "python": "3.13.13",
+  "query_set_sha256": "b9520bcddf9e5c8616afca8c4f8ab247cff182d675c5e154e9cd1cacf3336c66",
+  "scope": "recorded-target development only",
+  "source_code_sha256": "9af9e59b6cf0a1f0d5b3f7696da53fdeb1c250e2f6e8c526bd3a2df894e4521f"
+}
