@@ -129,6 +129,7 @@ was performed here. Dev requests were not used for fitting in these runs.
 | RQ2 individual-seed results | [Per-seed summary](adaptation-comparison-v1/per-seed-summary.csv) |
 | RQ2 individual request ranks | [Per-request ranks](adaptation-comparison-v1/per-request-ranks.csv) |
 | RQ2 aggregate metrics | [Aggregate summary](adaptation-comparison-v1/aggregate-summary.csv) |
+| Post hoc paired tests, ablation and style breakdown | [Post hoc results](posthoc-analysis-v1/results.txt) |
 
 RQ1 used the original catalog snapshot. RQ2 uses a separately annotated
 catalog with identical ordered song-ID/title/artist inputs. The file hashes
@@ -193,6 +194,32 @@ Exact and fuzzy baselines are scripts.retrieval_baselines.rank_exact and
 rank_fuzzy, each taking query text and the catalog rows. Their saved rankings,
 summaries and implementation fingerprints are in lexical-run-v1.
 The frozen lexical and MiniLM runs can be rescored offline without inference.
+
+## Reproduce the post hoc analyses
+
+These analyses were added after the RQ1 and RQ2 results were known, on a test
+set that had already been inspected. They are diagnostic: they select no model
+and change no archived file. They cover a rescoring check, the head weights
+and update counts, paired and recording-level tests of the +50 continuation,
+200 further orders of the same 50 target requests, the frame effect on the
+100 matched recording-by-style slots, results by request style, and a feature
+ablation with untrained controls.
+
+From the repository root, on CPU and with no model download (about one minute):
+
+    python -m scripts.posthoc_analysis > /tmp/crosstune-posthoc-results.txt
+    diff /tmp/crosstune-posthoc-results.txt \
+      reports/synthetic-evaluation-v1/posthoc-analysis-v1/results.txt
+
+The script re-implements the head with a feature mask and stops if it does
+not reproduce the archived weights and rankings for all three seeds. The
+bootstrap uses a fixed random seed, so the output is deterministic.
+
+The reporting boundaries above still apply. The paired tests describe this
+test set, and the recording-level tests exist because requests share
+recordings. The ablation refits the head on the same inspected test set and
+serves as an explanation of the archived result; the archived runs remain the
+reported result.
 
 ## Remaining handoff steps
 
