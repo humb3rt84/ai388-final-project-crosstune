@@ -1,0 +1,20 @@
+{
+  "source_type": "llm_generated",
+  "request_review": "human_batch_reviewed",
+  "generator_label_declared": "GPT-6.2 Astra Medium",
+  "request_count": 296,
+  "condition_counts": {
+    "EN_cmd_EN_title": 96,
+    "EN_cmd_ES_title": 100,
+    "ES_cmd_ES_title": 100
+  },
+  "catalog_sha256": "55f53a6233014a59780fa348aa2f98ae0d6baa1b7b67e7e0ccce9bfd3ac41e53",
+  "review_sha256": "d0d685e963149728ec956694f5ae01a6e644a4995ecf900b65ebbb89bc50d9d6",
+  "files_sha256": {
+    "blind-prompts.jsonl": "0a499ad735a4b51ef476746cfa1f0cc22a4504ce5ac3313ed6408e9aace98976",
+    "gold.jsonl": "724e05ab8cea11ec7c121fb877c8211c519d1afd6c360ed1ec6c2f41cd5f2b77"
+  },
+  "family_screening": "heuristic; zero detected train/dev overlaps",
+  "evaluation_role_approval": "pending",
+  "inference_performed": false
+}

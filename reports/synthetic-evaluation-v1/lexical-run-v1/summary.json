@@ -1,0 +1,56 @@
+[
+  {
+    "method": "exact",
+    "condition": "EN_cmd_EN_title",
+    "n": 96,
+    "top1_hits": 71,
+    "top5_hits": 71,
+    "top1_accuracy": 0.7395833333333334,
+    "hit_at_5": 0.7395833333333334
+  },
+  {
+    "method": "exact",
+    "condition": "EN_cmd_ES_title",
+    "n": 100,
+    "top1_hits": 69,
+    "top5_hits": 69,
+    "top1_accuracy": 0.69,
+    "hit_at_5": 0.69
+  },
+  {
+    "method": "exact",
+    "condition": "ES_cmd_ES_title",
+    "n": 100,
+    "top1_hits": 68,
+    "top5_hits": 68,
+    "top1_accuracy": 0.68,
+    "hit_at_5": 0.68
+  },
+  {
+    "method": "fuzzy",
+    "condition": "EN_cmd_EN_title",
+    "n": 96,
+    "top1_hits": 80,
+    "top5_hits": 83,
+    "top1_accuracy": 0.8333333333333334,
+    "hit_at_5": 0.8645833333333334
+  },
+  {
+    "method": "fuzzy",
+    "condition": "EN_cmd_ES_title",
+    "n": 100,
+    "top1_hits": 85,
+    "top5_hits": 87,
+    "top1_accuracy": 0.85,
+    "hit_at_5": 0.87
+  },
+  {
+    "method": "fuzzy",
+    "condition": "ES_cmd_ES_title",
+    "n": 100,
+    "top1_hits": 80,
+    "top5_hits": 88,
+    "top1_accuracy": 0.8,
+    "hit_at_5": 0.88
+  }
+]

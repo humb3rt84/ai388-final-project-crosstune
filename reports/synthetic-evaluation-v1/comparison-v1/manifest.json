@@ -1,0 +1,8 @@
+{
+  "evaluation_scope": "human_reviewed_synthetic_test",
+  "test_role_freeze_sha256": "a53766f5ae37d7db1605aa8d7e091877233ed7fe8ebbead6a7fef018e5872b93",
+  "minilm_manifest_sha256": "606d926c1eff7f57dc2c0f806a751e24c87da7276a207dfe254cc00d0819b7e7",
+  "lexical_manifest_sha256": "5e5ae814837db4e3c248b0414b4fc8d8755493afd23ee142dc83edab482d8b1c",
+  "evaluator_sha256": "571d26890fb7181f7e8f487c94afb6cecbeba08d5946e0b798de030b4bef8fa3",
+  "summary_sha256": "e9590e381d062724c742751cd308541cd2f93888730cddf8d9f3279e10ded1c8"
+}

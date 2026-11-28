@@ -1,0 +1,25 @@
+{
+  "evaluation_scope": "human_reviewed_synthetic_test",
+  "request_count": 296,
+  "catalog_count": 795,
+  "test_role_freeze_sha256": "a53766f5ae37d7db1605aa8d7e091877233ed7fe8ebbead6a7fef018e5872b93",
+  "catalog_sha256": "55f53a6233014a59780fa348aa2f98ae0d6baa1b7b67e7e0ccce9bfd3ac41e53",
+  "input_files_sha256": {
+    "blind-prompts.jsonl": "0a499ad735a4b51ef476746cfa1f0cc22a4504ce5ac3313ed6408e9aace98976",
+    "gold.jsonl": "724e05ab8cea11ec7c121fb877c8211c519d1afd6c360ed1ec6c2f41cd5f2b77"
+  },
+  "implementation_sha256": {
+    "retrieval_baselines.py": "510a022c5155ea1c2a04b986f66844a4d2cac8982d7b1e3e5f6b19c549b56816",
+    "evaluate_retrieval.py": "571d26890fb7181f7e8f487c94afb6cecbeba08d5946e0b798de030b4bef8fa3"
+  },
+  "ranking_seconds": {
+    "exact": 2.777062121999734,
+    "fuzzy": 59.311541774000034
+  },
+  "output_files_sha256": {
+    "exact-predictions.jsonl": "0c8b2a2b2cbb09106520fa1044a9fcd9e51022263ae9eb7eccc635050c018ecc",
+    "fuzzy-predictions.jsonl": "2069384a32c26f816daf65a21ba8ebf8163542fbfaa49e144dcb673c951902d8",
+    "summary.json": "41247505daf6b09612924c836ae59d0adfd009d85fdc4f3131a746620ae6285a"
+  },
+  "family_screening": "Heuristic grouping; zero detected overlaps with proposed train/dev. Not an independently verified complete family map."
+}
