@@ -1,0 +1,3 @@
+example_id,query_text_sha256,accepted_song_ids,answer_review_status,reviewer_id,notes,evaluation_role_approval
+SYN-EVAL-ENES-007,91e93753995a3bdbc8a14897dba1dfbe73ee20db2e2ffbeaad30dc25383935db,"[""CT-7721e36faf8ccc82f178fd8e""]",answer_set_accepted,ashka-pandya,Completes the previously agreed alternative check: the catalog contains DESPECHA and DESPECHA RMX; the request explicitly specifies remix/RMX.,pending
+SYN-EVAL-ESES-007,3aa34371f7009676b0ad2b6f50dacca882f4abe92eb3ec82cf7009d43109b669,"[""CT-7721e36faf8ccc82f178fd8e""]",answer_set_accepted,ashka-pandya,Completes the previously agreed alternative check: the catalog contains DESPECHA and DESPECHA RMX; the request explicitly specifies remix/RMX.,pending
