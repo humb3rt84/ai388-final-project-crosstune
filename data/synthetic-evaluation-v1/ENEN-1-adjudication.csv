@@ -1,0 +1,51 @@
+example_id,intended_song_id,accepted_song_ids,answer_review_status,reviewer_id,notes,evaluation_role_approval
+SYN-EVAL-ENEN-001,CT-21cd93445072e4af7cd87ec7,[],pending_semantic_review,,No final answer-set decision recorded yet.,pending
+SYN-EVAL-ENEN-002,CT-21cd93445072e4af7cd87ec7,[],pending_semantic_review,,No final answer-set decision recorded yet.,pending
+SYN-EVAL-ENEN-003,CT-21cd93445072e4af7cd87ec7,[],pending_semantic_review,,No final answer-set decision recorded yet.,pending
+SYN-EVAL-ENEN-004,CT-6ca64426a0a164840fcabc7d,[],pending_recording_alternative,ashka-pandya,Intended recording has archived title/artist corroboration. Whether the '(new song)' recording is acceptable remains unresolved.,pending
+SYN-EVAL-ENEN-005,CT-6ca64426a0a164840fcabc7d,[],pending_recording_alternative,ashka-pandya,Intended recording has archived title/artist corroboration. Whether the '(new song)' recording is acceptable remains unresolved.,pending
+SYN-EVAL-ENEN-006,CT-6ca64426a0a164840fcabc7d,[],pending_recording_alternative,ashka-pandya,Intended recording has archived title/artist corroboration. Whether the '(new song)' recording is acceptable remains unresolved.,pending
+SYN-EVAL-ENEN-007,CT-1552ab2db8fb7bce1217e65c,[],pending_semantic_review,,No final answer-set decision recorded yet.,pending
+SYN-EVAL-ENEN-008,CT-1552ab2db8fb7bce1217e65c,[],pending_semantic_review,,No final answer-set decision recorded yet.,pending
+SYN-EVAL-ENEN-009,CT-1552ab2db8fb7bce1217e65c,[],pending_semantic_review,,No final answer-set decision recorded yet.,pending
+SYN-EVAL-ENEN-010,CT-7a570ce49090fa2e935055b5,[],pending_semantic_review,,No final answer-set decision recorded yet.,pending
+SYN-EVAL-ENEN-011,CT-7a570ce49090fa2e935055b5,[],pending_semantic_review,,No final answer-set decision recorded yet.,pending
+SYN-EVAL-ENEN-012,CT-7a570ce49090fa2e935055b5,[],pending_semantic_review,,No final answer-set decision recorded yet.,pending
+SYN-EVAL-ENEN-013,CT-e6d80ec71327b53f905e0faf,[],pending_semantic_review,,No final answer-set decision recorded yet.,pending
+SYN-EVAL-ENEN-014,CT-e6d80ec71327b53f905e0faf,[],pending_semantic_review,,No final answer-set decision recorded yet.,pending
+SYN-EVAL-ENEN-015,CT-e6d80ec71327b53f905e0faf,[],pending_semantic_review,,No final answer-set decision recorded yet.,pending
+SYN-EVAL-ENEN-016,CT-9e6851977e6c9e87fa6ecbcd,[],pending_semantic_review,,No final answer-set decision recorded yet.,pending
+SYN-EVAL-ENEN-017,CT-9e6851977e6c9e87fa6ecbcd,[],pending_semantic_review,,No final answer-set decision recorded yet.,pending
+SYN-EVAL-ENEN-018,CT-9e6851977e6c9e87fa6ecbcd,[],pending_semantic_review,,No final answer-set decision recorded yet.,pending
+SYN-EVAL-ENEN-019,CT-4a710f876e71ccbc5eb29b79,[],pending_semantic_review,,No final answer-set decision recorded yet.,pending
+SYN-EVAL-ENEN-020,CT-4a710f876e71ccbc5eb29b79,[],pending_semantic_review,,No final answer-set decision recorded yet.,pending
+SYN-EVAL-ENEN-021,CT-4a710f876e71ccbc5eb29b79,[],pending_semantic_review,,No final answer-set decision recorded yet.,pending
+SYN-EVAL-ENEN-022,CT-da5ea17cc79841c25057efed,"[""CT-da5ea17cc79841c25057efed"", ""CT-acf93869b231548887afdadc""]",answer_set_accepted,ashka-pandya,Version unspecified; standard and extended recordings accepted by reviewer. Final family/split validation remains pending.,pending
+SYN-EVAL-ENEN-023,CT-da5ea17cc79841c25057efed,"[""CT-da5ea17cc79841c25057efed"", ""CT-acf93869b231548887afdadc""]",answer_set_accepted,ashka-pandya,Version unspecified; standard and extended recordings accepted by reviewer. Final family/split validation remains pending.,pending
+SYN-EVAL-ENEN-024,CT-da5ea17cc79841c25057efed,"[""CT-da5ea17cc79841c25057efed"", ""CT-acf93869b231548887afdadc""]",answer_set_accepted,ashka-pandya,Version unspecified; standard and extended recordings accepted by reviewer. Final family/split validation remains pending.,pending
+SYN-EVAL-ENEN-025,CT-dad833eb689937b9770dac40,[],pending_semantic_review,,No final answer-set decision recorded yet.,pending
+SYN-EVAL-ENEN-026,CT-dad833eb689937b9770dac40,[],pending_semantic_review,,No final answer-set decision recorded yet.,pending
+SYN-EVAL-ENEN-027,CT-dad833eb689937b9770dac40,[],pending_semantic_review,,No final answer-set decision recorded yet.,pending
+SYN-EVAL-ENEN-028,CT-fb39138f160cd169e335ec08,[],pending_semantic_review,,No final answer-set decision recorded yet.,pending
+SYN-EVAL-ENEN-029,CT-fb39138f160cd169e335ec08,[],pending_semantic_review,,No final answer-set decision recorded yet.,pending
+SYN-EVAL-ENEN-030,CT-fb39138f160cd169e335ec08,[],pending_semantic_review,,No final answer-set decision recorded yet.,pending
+SYN-EVAL-ENEN-031,CT-9927cb8faf41f47f3ccbd943,[],pending_semantic_review,,No final answer-set decision recorded yet.,pending
+SYN-EVAL-ENEN-032,CT-9927cb8faf41f47f3ccbd943,[],pending_semantic_review,,No final answer-set decision recorded yet.,pending
+SYN-EVAL-ENEN-033,CT-9927cb8faf41f47f3ccbd943,[],pending_semantic_review,,No final answer-set decision recorded yet.,pending
+SYN-EVAL-ENEN-034,CT-62e5e9bd46a19a1b6f9a69b7,[],pending_semantic_review,,No final answer-set decision recorded yet.,pending
+SYN-EVAL-ENEN-035,CT-62e5e9bd46a19a1b6f9a69b7,[],pending_semantic_review,,No final answer-set decision recorded yet.,pending
+SYN-EVAL-ENEN-036,CT-62e5e9bd46a19a1b6f9a69b7,[],pending_semantic_review,,No final answer-set decision recorded yet.,pending
+SYN-EVAL-ENEN-037,CT-0b1eb9da1ab6a3c8fe284468,[],pending_semantic_review,,No final answer-set decision recorded yet.,pending
+SYN-EVAL-ENEN-038,CT-0b1eb9da1ab6a3c8fe284468,[],pending_semantic_review,,No final answer-set decision recorded yet.,pending
+SYN-EVAL-ENEN-039,CT-0b1eb9da1ab6a3c8fe284468,[],pending_semantic_review,,No final answer-set decision recorded yet.,pending
+SYN-EVAL-ENEN-040,CT-a4b490b8e029751155cf60dc,[],pending_semantic_review,,No final answer-set decision recorded yet.,pending
+SYN-EVAL-ENEN-041,CT-a4b490b8e029751155cf60dc,[],pending_semantic_review,,No final answer-set decision recorded yet.,pending
+SYN-EVAL-ENEN-042,CT-a4b490b8e029751155cf60dc,[],pending_semantic_review,,No final answer-set decision recorded yet.,pending
+SYN-EVAL-ENEN-043,CT-237bb5c76f13c7036234a4bc,[],pending_semantic_review,,No final answer-set decision recorded yet.,pending
+SYN-EVAL-ENEN-044,CT-237bb5c76f13c7036234a4bc,[],pending_semantic_review,,No final answer-set decision recorded yet.,pending
+SYN-EVAL-ENEN-045,CT-237bb5c76f13c7036234a4bc,[],pending_semantic_review,,No final answer-set decision recorded yet.,pending
+SYN-EVAL-ENEN-046,CT-271f708606f627066560f121,[],pending_semantic_review,,No final answer-set decision recorded yet.,pending
+SYN-EVAL-ENEN-047,CT-271f708606f627066560f121,[],pending_semantic_review,,No final answer-set decision recorded yet.,pending
+SYN-EVAL-ENEN-048,CT-271f708606f627066560f121,[],pending_semantic_review,,No final answer-set decision recorded yet.,pending
+SYN-EVAL-ENEN-049,CT-b6de56d469715345a5eaa1cf,[],pending_semantic_review,,No final answer-set decision recorded yet.,pending
+SYN-EVAL-ENEN-050,CT-b6de56d469715345a5eaa1cf,[],pending_semantic_review,,No final answer-set decision recorded yet.,pending

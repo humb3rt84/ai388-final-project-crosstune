@@ -1,0 +1,50 @@
+{"example_id":"SYN-EVAL-ENEN-051","query_text":"Play the Imagine Dragons song with “Need a Minute” in the title.","condition":"EN_cmd_EN_title","intended_song_id":"CT-b6de56d469715345a5eaa1cf"}
+{"example_id":"SYN-EVAL-ENEN-052","query_text":"Can you find Ed Sheeran’s “rapture”?","condition":"EN_cmd_EN_title","intended_song_id":"CT-5128782e6f44ef76743213c9"}
+{"example_id":"SYN-EVAL-ENEN-053","query_text":"Put on Rapture by Ed Sheeran.","condition":"EN_cmd_EN_title","intended_song_id":"CT-5128782e6f44ef76743213c9"}
+{"example_id":"SYN-EVAL-ENEN-054","query_text":"I’d like to hear Rapture.","condition":"EN_cmd_EN_title","intended_song_id":"CT-5128782e6f44ef76743213c9"}
+{"example_id":"SYN-EVAL-ENEN-055","query_text":"Find the MIKE DEAN remix of that “Starry” track by The Weeknd.","condition":"EN_cmd_EN_title","intended_song_id":"CT-90fc4e6a35e85863a5139283"}
+{"example_id":"SYN-EVAL-ENEN-056","query_text":"Play The Weeknd’s Starry Eyes, Mike Dean remix.","condition":"EN_cmd_EN_title","intended_song_id":"CT-90fc4e6a35e85863a5139283"}
+{"example_id":"SYN-EVAL-ENEN-057","query_text":"I’m looking for Starry Eyes (MIKE DEAN remix) by The Weeknd.","condition":"EN_cmd_EN_title","intended_song_id":"CT-90fc4e6a35e85863a5139283"}
+{"example_id":"SYN-EVAL-ENEN-058","query_text":"Shots (Astrolith remix), please.","condition":"EN_cmd_EN_title","intended_song_id":"CT-70420d0fcef1c47377863418"}
+{"example_id":"SYN-EVAL-ENEN-059","query_text":"Can I hear the Astrolith remix of the Imagine Dragons track?","condition":"EN_cmd_EN_title","intended_song_id":"CT-70420d0fcef1c47377863418"}
+{"example_id":"SYN-EVAL-ENEN-060","query_text":"Put on shots (astrolith remix) by Imagine Dragons.","condition":"EN_cmd_EN_title","intended_song_id":"CT-70420d0fcef1c47377863418"}
+{"example_id":"SYN-EVAL-ENEN-061","query_text":"Could you play Dua Lipa’s Future Nostalgia (Joe Goddard remix)?","condition":"EN_cmd_EN_title","intended_song_id":"CT-c131db01b44ec0eeed55652e"}
+{"example_id":"SYN-EVAL-ENEN-062","query_text":"Find Future Nostalgia (Joe Goddard remix) for me.","condition":"EN_cmd_EN_title","intended_song_id":"CT-c131db01b44ec0eeed55652e"}
+{"example_id":"SYN-EVAL-ENEN-063","query_text":"Find the Taylor Swift song whose title starts with “Super”.","condition":"EN_cmd_EN_title","intended_song_id":"CT-cc35719b8c6c21411c11bee3"}
+{"example_id":"SYN-EVAL-ENEN-064","query_text":"I’d like to hear superstar by Taylor Swift.","condition":"EN_cmd_EN_title","intended_song_id":"CT-cc35719b8c6c21411c11bee3"}
+{"example_id":"SYN-EVAL-ENEN-065","query_text":"Play You Are in Love by Taylor Swift.","condition":"EN_cmd_EN_title","intended_song_id":"CT-7e03fb1f98591c3c7b81b4e6"}
+{"example_id":"SYN-EVAL-ENEN-066","query_text":"Could you put on You Are in Love?","condition":"EN_cmd_EN_title","intended_song_id":"CT-7e03fb1f98591c3c7b81b4e6"}
+{"example_id":"SYN-EVAL-ENEN-067","query_text":"I’m looking for the Luis Fonsi song that ends in “It Snow”.","condition":"EN_cmd_EN_title","intended_song_id":"CT-c53a96ebafb337b9fcfa291f"}
+{"example_id":"SYN-EVAL-ENEN-068","query_text":"Put on let it snow by Luis Fonsi.","condition":"EN_cmd_EN_title","intended_song_id":"CT-c53a96ebafb337b9fcfa291f"}
+{"example_id":"SYN-EVAL-ENEN-069","query_text":"I want to hear Bruno Mars’s Risk It All.","condition":"EN_cmd_EN_title","intended_song_id":"CT-c07febad8e7adc7f0ada7d3b"}
+{"example_id":"SYN-EVAL-ENEN-070","query_text":"Risk It All, please.","condition":"EN_cmd_EN_title","intended_song_id":"CT-c07febad8e7adc7f0ada7d3b"}
+{"example_id":"SYN-EVAL-ENEN-071","query_text":"Find Ed Sheeran’s live track with a title that starts with “Div”.","condition":"EN_cmd_EN_title","intended_song_id":"CT-2d983109c1e061f2adadef6c"}
+{"example_id":"SYN-EVAL-ENEN-072","query_text":"Play dive (live) by Ed Sheeran.","condition":"EN_cmd_EN_title","intended_song_id":"CT-2d983109c1e061f2adadef6c"}
+{"example_id":"SYN-EVAL-ENEN-073","query_text":"Can I hear Wildest Dreams (Taylor’s version) by Taylor Swift?","condition":"EN_cmd_EN_title","intended_song_id":"CT-5efcc17fd1573386afaf8ef6"}
+{"example_id":"SYN-EVAL-ENEN-074","query_text":"Put on Wildest Dreams (Taylor’s version).","condition":"EN_cmd_EN_title","intended_song_id":"CT-5efcc17fd1573386afaf8ef6"}
+{"example_id":"SYN-EVAL-ENEN-075","query_text":"Find the Steve Smart & Westfunk club mix of that “Way You Are” song by Bruno Mars.","condition":"EN_cmd_EN_title","intended_song_id":"CT-4d6d15235fef138103518789"}
+{"example_id":"SYN-EVAL-ENEN-076","query_text":"Play Bruno Mars’s Just the Way You Are — Steve Smart & Westfunk club mix.","condition":"EN_cmd_EN_title","intended_song_id":"CT-4d6d15235fef138103518789"}
+{"example_id":"SYN-EVAL-ENEN-077","query_text":"I’d like to hear My Universe (Galantis remix) by Coldplay.","condition":"EN_cmd_EN_title","intended_song_id":"CT-90b542c5c6e48b2f5b214f47"}
+{"example_id":"SYN-EVAL-ENEN-078","query_text":"Can you find My Universe (Galantis remix)?","condition":"EN_cmd_EN_title","intended_song_id":"CT-90b542c5c6e48b2f5b214f47"}
+{"example_id":"SYN-EVAL-ENEN-079","query_text":"I’m looking for the Imagine Dragons recording marked “acoustic live in London”.","condition":"EN_cmd_EN_title","intended_song_id":"CT-5c027b5fa89ab759e64b4038"}
+{"example_id":"SYN-EVAL-ENEN-080","query_text":"Put on demons (acoustic live in london) by Imagine Dragons.","condition":"EN_cmd_EN_title","intended_song_id":"CT-5c027b5fa89ab759e64b4038"}
+{"example_id":"SYN-EVAL-ENEN-081","query_text":"Let’s hear Easy Come Easy Go by Imagine Dragons.","condition":"EN_cmd_EN_title","intended_song_id":"CT-f9f36ecdb5fa60a2b83f4847"}
+{"example_id":"SYN-EVAL-ENEN-082","query_text":"Play Easy Come Easy Go next.","condition":"EN_cmd_EN_title","intended_song_id":"CT-f9f36ecdb5fa60a2b83f4847"}
+{"example_id":"SYN-EVAL-ENEN-083","query_text":"Can you find the Imagine Dragons track labeled “Inner City Youth Orchestra of Los Angeles version”?","condition":"EN_cmd_EN_title","intended_song_id":"CT-f301895060bf199640472432"}
+{"example_id":"SYN-EVAL-ENEN-084","query_text":"Play Symphony — Inner City Youth Orchestra of Los Angeles version — by Imagine Dragons.","condition":"EN_cmd_EN_title","intended_song_id":"CT-f301895060bf199640472432"}
+{"example_id":"SYN-EVAL-ENEN-085","query_text":"Put on Ed Sheeran’s Antisocial (MK remix).","condition":"EN_cmd_EN_title","intended_song_id":"CT-ec56833a7392c5d3b20534fa"}
+{"example_id":"SYN-EVAL-ENEN-086","query_text":"I’m looking for Antisocial (MK remix).","condition":"EN_cmd_EN_title","intended_song_id":"CT-ec56833a7392c5d3b20534fa"}
+{"example_id":"SYN-EVAL-ENEN-087","query_text":"Could you play the radio single remix of Taylor Swift’s “Teardrops” song?","condition":"EN_cmd_EN_title","intended_song_id":"CT-f5e472a35fbc6b97c97bec95"}
+{"example_id":"SYN-EVAL-ENEN-088","query_text":"I’d like to hear teardrops on my guitar (radio single remix) by Taylor Swift.","condition":"EN_cmd_EN_title","intended_song_id":"CT-f5e472a35fbc6b97c97bec95"}
+{"example_id":"SYN-EVAL-ENEN-089","query_text":"Play Adele’s Many Shades of Black.","condition":"EN_cmd_EN_title","intended_song_id":"CT-5866a737730de429f6b64306"}
+{"example_id":"SYN-EVAL-ENEN-090","query_text":"Can I listen to Many Shades of Black?","condition":"EN_cmd_EN_title","intended_song_id":"CT-5866a737730de429f6b64306"}
+{"example_id":"SYN-EVAL-ENEN-091","query_text":"Find the Dua Lipa song with “Walls” in the title.","condition":"EN_cmd_EN_title","intended_song_id":"CT-2cf6ef74829e79db9781290f"}
+{"example_id":"SYN-EVAL-ENEN-092","query_text":"Put on these walls by Dua Lipa.","condition":"EN_cmd_EN_title","intended_song_id":"CT-2cf6ef74829e79db9781290f"}
+{"example_id":"SYN-EVAL-ENEN-093","query_text":"I’d like to hear KAROL G’s Baby.","condition":"EN_cmd_EN_title","intended_song_id":"CT-4d8dfddd4417455416f2276b"}
+{"example_id":"SYN-EVAL-ENEN-094","query_text":"Play the song called Baby.","condition":"EN_cmd_EN_title","intended_song_id":"CT-4d8dfddd4417455416f2276b"}
+{"example_id":"SYN-EVAL-ENEN-095","query_text":"Can you find the edit of that Billie Eilish song that starts with “Happier”?","condition":"EN_cmd_EN_title","intended_song_id":"CT-0c388ab8d7face590546b171"}
+{"example_id":"SYN-EVAL-ENEN-096","query_text":"Let’s hear Billie Eilish’s happier than ever (edit).","condition":"EN_cmd_EN_title","intended_song_id":"CT-0c388ab8d7face590546b171"}
+{"example_id":"SYN-EVAL-ENEN-097","query_text":"Put on bye by Ariana Grande.","condition":"EN_cmd_EN_title","intended_song_id":"CT-a2122083b4503ad5c39f4171"}
+{"example_id":"SYN-EVAL-ENEN-098","query_text":"I’m looking for a song called “bye”.","condition":"EN_cmd_EN_title","intended_song_id":"CT-a2122083b4503ad5c39f4171"}
+{"example_id":"SYN-EVAL-ENEN-099","query_text":"Find that ROSALÍA track that starts with “Thank”.","condition":"EN_cmd_EN_title","intended_song_id":"CT-75e9fbb7fe99912a8a024978"}
+{"example_id":"SYN-EVAL-ENEN-100","query_text":"Play thank yu :) by ROSALÍA.","condition":"EN_cmd_EN_title","intended_song_id":"CT-75e9fbb7fe99912a8a024978"}
