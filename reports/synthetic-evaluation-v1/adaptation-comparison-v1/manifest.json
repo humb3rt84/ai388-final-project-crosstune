@@ -1,0 +1,29 @@
+{
+  "scope": "Follow-up synthetic-test evaluation",
+  "encoder_updated": false,
+  "target_budgets": [
+    0,
+    50
+  ],
+  "seeds": [
+    13,
+    37,
+    73
+  ],
+  "run_manifest_sha256": {
+    "seed-13/en": "19a571df1b6f41a0f5d5e6508ab9ff6d52e6a757249b91c83b7ff152ad75bfad",
+    "seed-13/k50": "ddc23343c80ebb99aeed1d201655c72d83171ed8320f1beb1cdeb10a969c6179",
+    "seed-37/en": "d357d4d25a16087150c20f457e0f583b475830e26906f9dccc94e5d55fbb3df4",
+    "seed-37/k50": "238b9a9a9ef35f7fe444bcc6887dd4b7bbe9a0b18c0a12eb58de072404c65fd8",
+    "seed-73/en": "d3dcae32154817b0f5cd022c996d791f513ae8aae77126520acdf0e3f04fe411",
+    "seed-73/k50": "998af23e16791ef34f35c6b831010acf9f6a5d461fac7daac33450c27adae54a"
+  },
+  "export_manifest_sha256": "fae02c61b1edf873fd6e81b7e452984586afacf014135265b26825c1f5d18bc7",
+  "evaluator_sha256": "571d26890fb7181f7e8f487c94afb6cecbeba08d5946e0b798de030b4bef8fa3",
+  "output_sha256": {
+    "per-seed-summary.csv": "1df8bbb8804a1e3e2f95ac9fe2854ad65cca504be1aea677bedc3cfc3e8543bc",
+    "per-request-ranks.csv": "2a05321d386bc780515bdb7be4b103e46560fefc4f193a36d595274871388167",
+    "aggregate-summary.csv": "6b16c7b1eb341e67242399e09c0d83e352c35a391f24ecb065ff03aa35d43429"
+  },
+  "variation_note": "SD describes training-order variation, not a confidence interval."
+}

@@ -1,0 +1,432 @@
+Generate synthetic music-retrieval request candidates.
+
+Use only the supplied catalog metadata. Do not retrieve or infer song facts,
+lyrics, moods, dates or album details. Do not imitate an existing benchmark.
+
+Conditions:
+- EN_cmd_EN_title: English command, English title.
+- EN_cmd_ES_title: English command, Spanish title left untranslated.
+- ES_cmd_ES_title: Spanish command, Spanish title left untranslated.
+
+Follow each slot's style:
+- full_title_with_artist: include the full title and artist.
+- full_title_without_artist: include the full title but omit the artist.
+- partial_title_with_artist: use an identifying title phrase and the artist.
+- light_text_variation_with_artist: keep the artist and recognizable title;
+  vary capitalization, punctuation or accents. Do not simulate speech/ASR.
+
+For every style, retain any remix, live, edit or other version qualifier
+needed to identify the supplied recording. Never translate song titles.
+Use varied, natural requests to play or find music. Avoid mechanical
+templates and repeated sentence openings. Do not add unrelated instructions.
+
+Return exactly one JSON object per slot, one physical line per object.
+No Markdown fences or explanatory text.
+Each object must contain exactly:
+example_id, query_text, condition, intended_song_id.
+Copy IDs and conditions exactly. Generate only query_text.
+The intended ID is a proposed answer, not an exhaustive gold answer set.
+
+SLOTS:
+[
+  {
+    "example_id": "SYN-EVAL-ESES-001",
+    "condition": "ES_cmd_ES_title",
+    "style": "full_title_with_artist",
+    "intended_song_id": "CT-7498b71e63cf07e345ffbae3",
+    "artist": "Carlos Vives",
+    "title": "Y entonces pa' qué estoy yo"
+  },
+  {
+    "example_id": "SYN-EVAL-ESES-002",
+    "condition": "ES_cmd_ES_title",
+    "style": "full_title_without_artist",
+    "intended_song_id": "CT-7498b71e63cf07e345ffbae3",
+    "artist": "Carlos Vives",
+    "title": "Y entonces pa' qué estoy yo"
+  },
+  {
+    "example_id": "SYN-EVAL-ESES-003",
+    "condition": "ES_cmd_ES_title",
+    "style": "partial_title_with_artist",
+    "intended_song_id": "CT-7498b71e63cf07e345ffbae3",
+    "artist": "Carlos Vives",
+    "title": "Y entonces pa' qué estoy yo"
+  },
+  {
+    "example_id": "SYN-EVAL-ESES-004",
+    "condition": "ES_cmd_ES_title",
+    "style": "light_text_variation_with_artist",
+    "intended_song_id": "CT-ec70ba80e2f2faf6e63c3c25",
+    "artist": "KAROL G",
+    "title": "QLONA"
+  },
+  {
+    "example_id": "SYN-EVAL-ESES-005",
+    "condition": "ES_cmd_ES_title",
+    "style": "full_title_with_artist",
+    "intended_song_id": "CT-ec70ba80e2f2faf6e63c3c25",
+    "artist": "KAROL G",
+    "title": "QLONA"
+  },
+  {
+    "example_id": "SYN-EVAL-ESES-006",
+    "condition": "ES_cmd_ES_title",
+    "style": "full_title_without_artist",
+    "intended_song_id": "CT-ec70ba80e2f2faf6e63c3c25",
+    "artist": "KAROL G",
+    "title": "QLONA"
+  },
+  {
+    "example_id": "SYN-EVAL-ESES-007",
+    "condition": "ES_cmd_ES_title",
+    "style": "partial_title_with_artist",
+    "intended_song_id": "CT-7721e36faf8ccc82f178fd8e",
+    "artist": "ROSALÍA",
+    "title": "DESPECHÁ RMX"
+  },
+  {
+    "example_id": "SYN-EVAL-ESES-008",
+    "condition": "ES_cmd_ES_title",
+    "style": "light_text_variation_with_artist",
+    "intended_song_id": "CT-7721e36faf8ccc82f178fd8e",
+    "artist": "ROSALÍA",
+    "title": "DESPECHÁ RMX"
+  },
+  {
+    "example_id": "SYN-EVAL-ESES-009",
+    "condition": "ES_cmd_ES_title",
+    "style": "full_title_with_artist",
+    "intended_song_id": "CT-7721e36faf8ccc82f178fd8e",
+    "artist": "ROSALÍA",
+    "title": "DESPECHÁ RMX"
+  },
+  {
+    "example_id": "SYN-EVAL-ESES-010",
+    "condition": "ES_cmd_ES_title",
+    "style": "full_title_without_artist",
+    "intended_song_id": "CT-678d7e8068fbf47283f55d19",
+    "artist": "KAROL G",
+    "title": "MATADORA"
+  },
+  {
+    "example_id": "SYN-EVAL-ESES-011",
+    "condition": "ES_cmd_ES_title",
+    "style": "partial_title_with_artist",
+    "intended_song_id": "CT-678d7e8068fbf47283f55d19",
+    "artist": "KAROL G",
+    "title": "MATADORA"
+  },
+  {
+    "example_id": "SYN-EVAL-ESES-012",
+    "condition": "ES_cmd_ES_title",
+    "style": "light_text_variation_with_artist",
+    "intended_song_id": "CT-678d7e8068fbf47283f55d19",
+    "artist": "KAROL G",
+    "title": "MATADORA"
+  },
+  {
+    "example_id": "SYN-EVAL-ESES-013",
+    "condition": "ES_cmd_ES_title",
+    "style": "full_title_with_artist",
+    "intended_song_id": "CT-6151fdd8a4b4dcca47801141",
+    "artist": "Luis Fonsi",
+    "title": "Por una mujer"
+  },
+  {
+    "example_id": "SYN-EVAL-ESES-014",
+    "condition": "ES_cmd_ES_title",
+    "style": "full_title_without_artist",
+    "intended_song_id": "CT-6151fdd8a4b4dcca47801141",
+    "artist": "Luis Fonsi",
+    "title": "Por una mujer"
+  },
+  {
+    "example_id": "SYN-EVAL-ESES-015",
+    "condition": "ES_cmd_ES_title",
+    "style": "partial_title_with_artist",
+    "intended_song_id": "CT-6151fdd8a4b4dcca47801141",
+    "artist": "Luis Fonsi",
+    "title": "Por una mujer"
+  },
+  {
+    "example_id": "SYN-EVAL-ESES-016",
+    "condition": "ES_cmd_ES_title",
+    "style": "light_text_variation_with_artist",
+    "intended_song_id": "CT-79092b5d4b3dac9628da0a56",
+    "artist": "Natalia Lafourcade",
+    "title": "Que la vida vale"
+  },
+  {
+    "example_id": "SYN-EVAL-ESES-017",
+    "condition": "ES_cmd_ES_title",
+    "style": "full_title_with_artist",
+    "intended_song_id": "CT-79092b5d4b3dac9628da0a56",
+    "artist": "Natalia Lafourcade",
+    "title": "Que la vida vale"
+  },
+  {
+    "example_id": "SYN-EVAL-ESES-018",
+    "condition": "ES_cmd_ES_title",
+    "style": "full_title_without_artist",
+    "intended_song_id": "CT-79092b5d4b3dac9628da0a56",
+    "artist": "Natalia Lafourcade",
+    "title": "Que la vida vale"
+  },
+  {
+    "example_id": "SYN-EVAL-ESES-019",
+    "condition": "ES_cmd_ES_title",
+    "style": "partial_title_with_artist",
+    "intended_song_id": "CT-1f2b15ecb7fb5bd6876cdb76",
+    "artist": "Carlos Vives",
+    "title": "El destierro de Simón"
+  },
+  {
+    "example_id": "SYN-EVAL-ESES-020",
+    "condition": "ES_cmd_ES_title",
+    "style": "light_text_variation_with_artist",
+    "intended_song_id": "CT-1f2b15ecb7fb5bd6876cdb76",
+    "artist": "Carlos Vives",
+    "title": "El destierro de Simón"
+  },
+  {
+    "example_id": "SYN-EVAL-ESES-021",
+    "condition": "ES_cmd_ES_title",
+    "style": "full_title_with_artist",
+    "intended_song_id": "CT-1f2b15ecb7fb5bd6876cdb76",
+    "artist": "Carlos Vives",
+    "title": "El destierro de Simón"
+  },
+  {
+    "example_id": "SYN-EVAL-ESES-022",
+    "condition": "ES_cmd_ES_title",
+    "style": "full_title_without_artist",
+    "intended_song_id": "CT-d5d50cecd4b9724553a6d9bd",
+    "artist": "Luis Fonsi",
+    "title": "Yo frente al amor"
+  },
+  {
+    "example_id": "SYN-EVAL-ESES-023",
+    "condition": "ES_cmd_ES_title",
+    "style": "partial_title_with_artist",
+    "intended_song_id": "CT-d5d50cecd4b9724553a6d9bd",
+    "artist": "Luis Fonsi",
+    "title": "Yo frente al amor"
+  },
+  {
+    "example_id": "SYN-EVAL-ESES-024",
+    "condition": "ES_cmd_ES_title",
+    "style": "light_text_variation_with_artist",
+    "intended_song_id": "CT-d5d50cecd4b9724553a6d9bd",
+    "artist": "Luis Fonsi",
+    "title": "Yo frente al amor"
+  },
+  {
+    "example_id": "SYN-EVAL-ESES-025",
+    "condition": "ES_cmd_ES_title",
+    "style": "full_title_with_artist",
+    "intended_song_id": "CT-7c8a99690489c606e245f3f4",
+    "artist": "Sebastián Yatra",
+    "title": "Vuelve"
+  },
+  {
+    "example_id": "SYN-EVAL-ESES-026",
+    "condition": "ES_cmd_ES_title",
+    "style": "full_title_without_artist",
+    "intended_song_id": "CT-7c8a99690489c606e245f3f4",
+    "artist": "Sebastián Yatra",
+    "title": "Vuelve"
+  },
+  {
+    "example_id": "SYN-EVAL-ESES-027",
+    "condition": "ES_cmd_ES_title",
+    "style": "partial_title_with_artist",
+    "intended_song_id": "CT-7c8a99690489c606e245f3f4",
+    "artist": "Sebastián Yatra",
+    "title": "Vuelve"
+  },
+  {
+    "example_id": "SYN-EVAL-ESES-028",
+    "condition": "ES_cmd_ES_title",
+    "style": "light_text_variation_with_artist",
+    "intended_song_id": "CT-b465ef307724d0464b002e36",
+    "artist": "KAROL G",
+    "title": "Amiga mía"
+  },
+  {
+    "example_id": "SYN-EVAL-ESES-029",
+    "condition": "ES_cmd_ES_title",
+    "style": "full_title_with_artist",
+    "intended_song_id": "CT-b465ef307724d0464b002e36",
+    "artist": "KAROL G",
+    "title": "Amiga mía"
+  },
+  {
+    "example_id": "SYN-EVAL-ESES-030",
+    "condition": "ES_cmd_ES_title",
+    "style": "full_title_without_artist",
+    "intended_song_id": "CT-b465ef307724d0464b002e36",
+    "artist": "KAROL G",
+    "title": "Amiga mía"
+  },
+  {
+    "example_id": "SYN-EVAL-ESES-031",
+    "condition": "ES_cmd_ES_title",
+    "style": "partial_title_with_artist",
+    "intended_song_id": "CT-547cdc55425b1d42d09b3a5c",
+    "artist": "Natalia Lafourcade",
+    "title": "Que te vaya bonito Nicolás"
+  },
+  {
+    "example_id": "SYN-EVAL-ESES-032",
+    "condition": "ES_cmd_ES_title",
+    "style": "light_text_variation_with_artist",
+    "intended_song_id": "CT-547cdc55425b1d42d09b3a5c",
+    "artist": "Natalia Lafourcade",
+    "title": "Que te vaya bonito Nicolás"
+  },
+  {
+    "example_id": "SYN-EVAL-ESES-033",
+    "condition": "ES_cmd_ES_title",
+    "style": "full_title_with_artist",
+    "intended_song_id": "CT-547cdc55425b1d42d09b3a5c",
+    "artist": "Natalia Lafourcade",
+    "title": "Que te vaya bonito Nicolás"
+  },
+  {
+    "example_id": "SYN-EVAL-ESES-034",
+    "condition": "ES_cmd_ES_title",
+    "style": "full_title_without_artist",
+    "intended_song_id": "CT-0c75507cef1e25032c135c0f",
+    "artist": "Sebastián Yatra",
+    "title": "Lo que me pasa con vos"
+  },
+  {
+    "example_id": "SYN-EVAL-ESES-035",
+    "condition": "ES_cmd_ES_title",
+    "style": "partial_title_with_artist",
+    "intended_song_id": "CT-0c75507cef1e25032c135c0f",
+    "artist": "Sebastián Yatra",
+    "title": "Lo que me pasa con vos"
+  },
+  {
+    "example_id": "SYN-EVAL-ESES-036",
+    "condition": "ES_cmd_ES_title",
+    "style": "light_text_variation_with_artist",
+    "intended_song_id": "CT-0c75507cef1e25032c135c0f",
+    "artist": "Sebastián Yatra",
+    "title": "Lo que me pasa con vos"
+  },
+  {
+    "example_id": "SYN-EVAL-ESES-037",
+    "condition": "ES_cmd_ES_title",
+    "style": "full_title_with_artist",
+    "intended_song_id": "CT-b91d2d982671b17d0f77aa54",
+    "artist": "Juanes",
+    "title": "Amigos"
+  },
+  {
+    "example_id": "SYN-EVAL-ESES-038",
+    "condition": "ES_cmd_ES_title",
+    "style": "full_title_without_artist",
+    "intended_song_id": "CT-b91d2d982671b17d0f77aa54",
+    "artist": "Juanes",
+    "title": "Amigos"
+  },
+  {
+    "example_id": "SYN-EVAL-ESES-039",
+    "condition": "ES_cmd_ES_title",
+    "style": "partial_title_with_artist",
+    "intended_song_id": "CT-b91d2d982671b17d0f77aa54",
+    "artist": "Juanes",
+    "title": "Amigos"
+  },
+  {
+    "example_id": "SYN-EVAL-ESES-040",
+    "condition": "ES_cmd_ES_title",
+    "style": "light_text_variation_with_artist",
+    "intended_song_id": "CT-89655e70b1015289eb132c54",
+    "artist": "Sebastián Yatra",
+    "title": "A dónde van"
+  },
+  {
+    "example_id": "SYN-EVAL-ESES-041",
+    "condition": "ES_cmd_ES_title",
+    "style": "full_title_with_artist",
+    "intended_song_id": "CT-89655e70b1015289eb132c54",
+    "artist": "Sebastián Yatra",
+    "title": "A dónde van"
+  },
+  {
+    "example_id": "SYN-EVAL-ESES-042",
+    "condition": "ES_cmd_ES_title",
+    "style": "full_title_without_artist",
+    "intended_song_id": "CT-89655e70b1015289eb132c54",
+    "artist": "Sebastián Yatra",
+    "title": "A dónde van"
+  },
+  {
+    "example_id": "SYN-EVAL-ESES-043",
+    "condition": "ES_cmd_ES_title",
+    "style": "partial_title_with_artist",
+    "intended_song_id": "CT-2a35855a727ada9636a5f832",
+    "artist": "Luis Fonsi",
+    "title": "Fuera de control"
+  },
+  {
+    "example_id": "SYN-EVAL-ESES-044",
+    "condition": "ES_cmd_ES_title",
+    "style": "light_text_variation_with_artist",
+    "intended_song_id": "CT-2a35855a727ada9636a5f832",
+    "artist": "Luis Fonsi",
+    "title": "Fuera de control"
+  },
+  {
+    "example_id": "SYN-EVAL-ESES-045",
+    "condition": "ES_cmd_ES_title",
+    "style": "full_title_with_artist",
+    "intended_song_id": "CT-2a35855a727ada9636a5f832",
+    "artist": "Luis Fonsi",
+    "title": "Fuera de control"
+  },
+  {
+    "example_id": "SYN-EVAL-ESES-046",
+    "condition": "ES_cmd_ES_title",
+    "style": "full_title_without_artist",
+    "intended_song_id": "CT-881db5ec5a07cef899526eb1",
+    "artist": "Juanes",
+    "title": "Hermosa ingrata (Bruno Martini remix)"
+  },
+  {
+    "example_id": "SYN-EVAL-ESES-047",
+    "condition": "ES_cmd_ES_title",
+    "style": "partial_title_with_artist",
+    "intended_song_id": "CT-881db5ec5a07cef899526eb1",
+    "artist": "Juanes",
+    "title": "Hermosa ingrata (Bruno Martini remix)"
+  },
+  {
+    "example_id": "SYN-EVAL-ESES-048",
+    "condition": "ES_cmd_ES_title",
+    "style": "light_text_variation_with_artist",
+    "intended_song_id": "CT-881db5ec5a07cef899526eb1",
+    "artist": "Juanes",
+    "title": "Hermosa ingrata (Bruno Martini remix)"
+  },
+  {
+    "example_id": "SYN-EVAL-ESES-049",
+    "condition": "ES_cmd_ES_title",
+    "style": "full_title_with_artist",
+    "intended_song_id": "CT-b671e81b94619c40e70aa52d",
+    "artist": "Sebastián Yatra",
+    "title": "Chica ideal"
+  },
+  {
+    "example_id": "SYN-EVAL-ESES-050",
+    "condition": "ES_cmd_ES_title",
+    "style": "full_title_without_artist",
+    "intended_song_id": "CT-b671e81b94619c40e70aa52d",
+    "artist": "Sebastián Yatra",
+    "title": "Chica ideal"
+  }
+]

@@ -1,0 +1,432 @@
+Generate synthetic music-retrieval request candidates.
+
+Use only the supplied catalog metadata. Do not retrieve or infer song facts,
+lyrics, moods, dates or album details. Do not imitate an existing benchmark.
+
+Conditions:
+- EN_cmd_EN_title: English command, English title.
+- EN_cmd_ES_title: English command, Spanish title left untranslated.
+- ES_cmd_ES_title: Spanish command, Spanish title left untranslated.
+
+Follow each slot's style:
+- full_title_with_artist: include the full title and artist.
+- full_title_without_artist: include the full title but omit the artist.
+- partial_title_with_artist: use an identifying title phrase and the artist.
+- light_text_variation_with_artist: keep the artist and recognizable title;
+  vary capitalization, punctuation or accents. Do not simulate speech/ASR.
+
+For every style, retain any remix, live, edit or other version qualifier
+needed to identify the supplied recording. Never translate song titles.
+Use varied, natural requests to play or find music. Avoid mechanical
+templates and repeated sentence openings. Do not add unrelated instructions.
+
+Return exactly one JSON object per slot, one physical line per object.
+No Markdown fences or explanatory text.
+Each object must contain exactly:
+example_id, query_text, condition, intended_song_id.
+Copy IDs and conditions exactly. Generate only query_text.
+The intended ID is a proposed answer, not an exhaustive gold answer set.
+
+SLOTS:
+[
+  {
+    "example_id": "SYN-EVAL-ESES-051",
+    "condition": "ES_cmd_ES_title",
+    "style": "partial_title_with_artist",
+    "intended_song_id": "CT-b671e81b94619c40e70aa52d",
+    "artist": "Sebastián Yatra",
+    "title": "Chica ideal"
+  },
+  {
+    "example_id": "SYN-EVAL-ESES-052",
+    "condition": "ES_cmd_ES_title",
+    "style": "light_text_variation_with_artist",
+    "intended_song_id": "CT-ac02ef3e61930c7a0bd9cccd",
+    "artist": "Sebastián Yatra",
+    "title": "Quiero decirte"
+  },
+  {
+    "example_id": "SYN-EVAL-ESES-053",
+    "condition": "ES_cmd_ES_title",
+    "style": "full_title_with_artist",
+    "intended_song_id": "CT-ac02ef3e61930c7a0bd9cccd",
+    "artist": "Sebastián Yatra",
+    "title": "Quiero decirte"
+  },
+  {
+    "example_id": "SYN-EVAL-ESES-054",
+    "condition": "ES_cmd_ES_title",
+    "style": "full_title_without_artist",
+    "intended_song_id": "CT-ac02ef3e61930c7a0bd9cccd",
+    "artist": "Sebastián Yatra",
+    "title": "Quiero decirte"
+  },
+  {
+    "example_id": "SYN-EVAL-ESES-055",
+    "condition": "ES_cmd_ES_title",
+    "style": "partial_title_with_artist",
+    "intended_song_id": "CT-f2b729d64e0a34247ceafc24",
+    "artist": "Carlos Vives",
+    "title": "La mona del Cañaguate"
+  },
+  {
+    "example_id": "SYN-EVAL-ESES-056",
+    "condition": "ES_cmd_ES_title",
+    "style": "light_text_variation_with_artist",
+    "intended_song_id": "CT-f2b729d64e0a34247ceafc24",
+    "artist": "Carlos Vives",
+    "title": "La mona del Cañaguate"
+  },
+  {
+    "example_id": "SYN-EVAL-ESES-057",
+    "condition": "ES_cmd_ES_title",
+    "style": "full_title_with_artist",
+    "intended_song_id": "CT-f2b729d64e0a34247ceafc24",
+    "artist": "Carlos Vives",
+    "title": "La mona del Cañaguate"
+  },
+  {
+    "example_id": "SYN-EVAL-ESES-058",
+    "condition": "ES_cmd_ES_title",
+    "style": "full_title_without_artist",
+    "intended_song_id": "CT-772cec4b8ea6551bcd428fda",
+    "artist": "KAROL G",
+    "title": "QUE CHIMBA DE VIDA"
+  },
+  {
+    "example_id": "SYN-EVAL-ESES-059",
+    "condition": "ES_cmd_ES_title",
+    "style": "partial_title_with_artist",
+    "intended_song_id": "CT-772cec4b8ea6551bcd428fda",
+    "artist": "KAROL G",
+    "title": "QUE CHIMBA DE VIDA"
+  },
+  {
+    "example_id": "SYN-EVAL-ESES-060",
+    "condition": "ES_cmd_ES_title",
+    "style": "light_text_variation_with_artist",
+    "intended_song_id": "CT-772cec4b8ea6551bcd428fda",
+    "artist": "KAROL G",
+    "title": "QUE CHIMBA DE VIDA"
+  },
+  {
+    "example_id": "SYN-EVAL-ESES-061",
+    "condition": "ES_cmd_ES_title",
+    "style": "full_title_with_artist",
+    "intended_song_id": "CT-8092516ed0a0cd7a643a73e1",
+    "artist": "ROSALÍA",
+    "title": "Te venero"
+  },
+  {
+    "example_id": "SYN-EVAL-ESES-062",
+    "condition": "ES_cmd_ES_title",
+    "style": "full_title_without_artist",
+    "intended_song_id": "CT-8092516ed0a0cd7a643a73e1",
+    "artist": "ROSALÍA",
+    "title": "Te venero"
+  },
+  {
+    "example_id": "SYN-EVAL-ESES-063",
+    "condition": "ES_cmd_ES_title",
+    "style": "partial_title_with_artist",
+    "intended_song_id": "CT-5050f1172d4cb6f4106ed2ba",
+    "artist": "Carlos Vives",
+    "title": "Tuyo y nada más"
+  },
+  {
+    "example_id": "SYN-EVAL-ESES-064",
+    "condition": "ES_cmd_ES_title",
+    "style": "light_text_variation_with_artist",
+    "intended_song_id": "CT-5050f1172d4cb6f4106ed2ba",
+    "artist": "Carlos Vives",
+    "title": "Tuyo y nada más"
+  },
+  {
+    "example_id": "SYN-EVAL-ESES-065",
+    "condition": "ES_cmd_ES_title",
+    "style": "full_title_with_artist",
+    "intended_song_id": "CT-4c61e77191d1aa276a5dc3fd",
+    "artist": "Luis Fonsi",
+    "title": "Por ella"
+  },
+  {
+    "example_id": "SYN-EVAL-ESES-066",
+    "condition": "ES_cmd_ES_title",
+    "style": "full_title_without_artist",
+    "intended_song_id": "CT-4c61e77191d1aa276a5dc3fd",
+    "artist": "Luis Fonsi",
+    "title": "Por ella"
+  },
+  {
+    "example_id": "SYN-EVAL-ESES-067",
+    "condition": "ES_cmd_ES_title",
+    "style": "partial_title_with_artist",
+    "intended_song_id": "CT-b86eb18aee65755cfd438d79",
+    "artist": "Camilo",
+    "title": "De adentro pa afuera (en vivo desde la Puerta de Alcalá)"
+  },
+  {
+    "example_id": "SYN-EVAL-ESES-068",
+    "condition": "ES_cmd_ES_title",
+    "style": "light_text_variation_with_artist",
+    "intended_song_id": "CT-b86eb18aee65755cfd438d79",
+    "artist": "Camilo",
+    "title": "De adentro pa afuera (en vivo desde la Puerta de Alcalá)"
+  },
+  {
+    "example_id": "SYN-EVAL-ESES-069",
+    "condition": "ES_cmd_ES_title",
+    "style": "full_title_with_artist",
+    "intended_song_id": "CT-08aaf4e32ed4e1dbb81d878b",
+    "artist": "Bad Bunny",
+    "title": "100 MILLONES"
+  },
+  {
+    "example_id": "SYN-EVAL-ESES-070",
+    "condition": "ES_cmd_ES_title",
+    "style": "full_title_without_artist",
+    "intended_song_id": "CT-08aaf4e32ed4e1dbb81d878b",
+    "artist": "Bad Bunny",
+    "title": "100 MILLONES"
+  },
+  {
+    "example_id": "SYN-EVAL-ESES-071",
+    "condition": "ES_cmd_ES_title",
+    "style": "partial_title_with_artist",
+    "intended_song_id": "CT-346376aabd2e3b7448912e74",
+    "artist": "Juanes",
+    "title": "El pueblo"
+  },
+  {
+    "example_id": "SYN-EVAL-ESES-072",
+    "condition": "ES_cmd_ES_title",
+    "style": "light_text_variation_with_artist",
+    "intended_song_id": "CT-346376aabd2e3b7448912e74",
+    "artist": "Juanes",
+    "title": "El pueblo"
+  },
+  {
+    "example_id": "SYN-EVAL-ESES-073",
+    "condition": "ES_cmd_ES_title",
+    "style": "full_title_with_artist",
+    "intended_song_id": "CT-44cedab5ae6e7ab0ec84f3e8",
+    "artist": "Camilo",
+    "title": "Pesadilla"
+  },
+  {
+    "example_id": "SYN-EVAL-ESES-074",
+    "condition": "ES_cmd_ES_title",
+    "style": "full_title_without_artist",
+    "intended_song_id": "CT-44cedab5ae6e7ab0ec84f3e8",
+    "artist": "Camilo",
+    "title": "Pesadilla"
+  },
+  {
+    "example_id": "SYN-EVAL-ESES-075",
+    "condition": "ES_cmd_ES_title",
+    "style": "partial_title_with_artist",
+    "intended_song_id": "CT-48b6198c8bc2587cb540f6a6",
+    "artist": "Juanes",
+    "title": "Mis planes son amarte"
+  },
+  {
+    "example_id": "SYN-EVAL-ESES-076",
+    "condition": "ES_cmd_ES_title",
+    "style": "light_text_variation_with_artist",
+    "intended_song_id": "CT-48b6198c8bc2587cb540f6a6",
+    "artist": "Juanes",
+    "title": "Mis planes son amarte"
+  },
+  {
+    "example_id": "SYN-EVAL-ESES-077",
+    "condition": "ES_cmd_ES_title",
+    "style": "full_title_with_artist",
+    "intended_song_id": "CT-19d229648ebc0964a394e271",
+    "artist": "Juanes",
+    "title": "Ahí le va"
+  },
+  {
+    "example_id": "SYN-EVAL-ESES-078",
+    "condition": "ES_cmd_ES_title",
+    "style": "full_title_without_artist",
+    "intended_song_id": "CT-19d229648ebc0964a394e271",
+    "artist": "Juanes",
+    "title": "Ahí le va"
+  },
+  {
+    "example_id": "SYN-EVAL-ESES-079",
+    "condition": "ES_cmd_ES_title",
+    "style": "partial_title_with_artist",
+    "intended_song_id": "CT-a2563c73a8f1e4e64c511441",
+    "artist": "Natalia Lafourcade",
+    "title": "Recuérdame (solo) (inspirado en “Coco”)"
+  },
+  {
+    "example_id": "SYN-EVAL-ESES-080",
+    "condition": "ES_cmd_ES_title",
+    "style": "light_text_variation_with_artist",
+    "intended_song_id": "CT-a2563c73a8f1e4e64c511441",
+    "artist": "Natalia Lafourcade",
+    "title": "Recuérdame (solo) (inspirado en “Coco”)"
+  },
+  {
+    "example_id": "SYN-EVAL-ESES-081",
+    "condition": "ES_cmd_ES_title",
+    "style": "full_title_with_artist",
+    "intended_song_id": "CT-fbb0dcdcefd054a9a276b23d",
+    "artist": "Camilo",
+    "title": "Medialuna"
+  },
+  {
+    "example_id": "SYN-EVAL-ESES-082",
+    "condition": "ES_cmd_ES_title",
+    "style": "full_title_without_artist",
+    "intended_song_id": "CT-fbb0dcdcefd054a9a276b23d",
+    "artist": "Camilo",
+    "title": "Medialuna"
+  },
+  {
+    "example_id": "SYN-EVAL-ESES-083",
+    "condition": "ES_cmd_ES_title",
+    "style": "partial_title_with_artist",
+    "intended_song_id": "CT-51a0d8d01a897a4487ff88ef",
+    "artist": "Luis Fonsi",
+    "title": "Me lo dice el alma"
+  },
+  {
+    "example_id": "SYN-EVAL-ESES-084",
+    "condition": "ES_cmd_ES_title",
+    "style": "light_text_variation_with_artist",
+    "intended_song_id": "CT-51a0d8d01a897a4487ff88ef",
+    "artist": "Luis Fonsi",
+    "title": "Me lo dice el alma"
+  },
+  {
+    "example_id": "SYN-EVAL-ESES-085",
+    "condition": "ES_cmd_ES_title",
+    "style": "full_title_with_artist",
+    "intended_song_id": "CT-c1bdeed01fe233e58eaba260",
+    "artist": "Camilo",
+    "title": "Pegao"
+  },
+  {
+    "example_id": "SYN-EVAL-ESES-086",
+    "condition": "ES_cmd_ES_title",
+    "style": "full_title_without_artist",
+    "intended_song_id": "CT-c1bdeed01fe233e58eaba260",
+    "artist": "Camilo",
+    "title": "Pegao"
+  },
+  {
+    "example_id": "SYN-EVAL-ESES-087",
+    "condition": "ES_cmd_ES_title",
+    "style": "partial_title_with_artist",
+    "intended_song_id": "CT-cb80772cc088e3c8bf8b2732",
+    "artist": "ROSALÍA",
+    "title": "DI MI NOMBRE (Cap.8: Éxtasis)"
+  },
+  {
+    "example_id": "SYN-EVAL-ESES-088",
+    "condition": "ES_cmd_ES_title",
+    "style": "light_text_variation_with_artist",
+    "intended_song_id": "CT-cb80772cc088e3c8bf8b2732",
+    "artist": "ROSALÍA",
+    "title": "DI MI NOMBRE (Cap.8: Éxtasis)"
+  },
+  {
+    "example_id": "SYN-EVAL-ESES-089",
+    "condition": "ES_cmd_ES_title",
+    "style": "full_title_with_artist",
+    "intended_song_id": "CT-94bfab10fc111026fa8c7441",
+    "artist": "Natalia Lafourcade",
+    "title": "Soy lo prohibido"
+  },
+  {
+    "example_id": "SYN-EVAL-ESES-090",
+    "condition": "ES_cmd_ES_title",
+    "style": "full_title_without_artist",
+    "intended_song_id": "CT-94bfab10fc111026fa8c7441",
+    "artist": "Natalia Lafourcade",
+    "title": "Soy lo prohibido"
+  },
+  {
+    "example_id": "SYN-EVAL-ESES-091",
+    "condition": "ES_cmd_ES_title",
+    "style": "partial_title_with_artist",
+    "intended_song_id": "CT-99a064fd25b4479fe9e36cbf",
+    "artist": "ROSALÍA",
+    "title": "Dolerme"
+  },
+  {
+    "example_id": "SYN-EVAL-ESES-092",
+    "condition": "ES_cmd_ES_title",
+    "style": "light_text_variation_with_artist",
+    "intended_song_id": "CT-99a064fd25b4479fe9e36cbf",
+    "artist": "ROSALÍA",
+    "title": "Dolerme"
+  },
+  {
+    "example_id": "SYN-EVAL-ESES-093",
+    "condition": "ES_cmd_ES_title",
+    "style": "full_title_with_artist",
+    "intended_song_id": "CT-3ebbc7943bdf0a6cdf884b38",
+    "artist": "Bad Bunny",
+    "title": "PIToRRO DE COCO"
+  },
+  {
+    "example_id": "SYN-EVAL-ESES-094",
+    "condition": "ES_cmd_ES_title",
+    "style": "full_title_without_artist",
+    "intended_song_id": "CT-3ebbc7943bdf0a6cdf884b38",
+    "artist": "Bad Bunny",
+    "title": "PIToRRO DE COCO"
+  },
+  {
+    "example_id": "SYN-EVAL-ESES-095",
+    "condition": "ES_cmd_ES_title",
+    "style": "partial_title_with_artist",
+    "intended_song_id": "CT-0f887eb976321af598f12de7",
+    "artist": "Shakira",
+    "title": "Las de la intuición"
+  },
+  {
+    "example_id": "SYN-EVAL-ESES-096",
+    "condition": "ES_cmd_ES_title",
+    "style": "light_text_variation_with_artist",
+    "intended_song_id": "CT-0f887eb976321af598f12de7",
+    "artist": "Shakira",
+    "title": "Las de la intuición"
+  },
+  {
+    "example_id": "SYN-EVAL-ESES-097",
+    "condition": "ES_cmd_ES_title",
+    "style": "full_title_with_artist",
+    "intended_song_id": "CT-d2d16d31fcf112839d86bed4",
+    "artist": "Bad Bunny",
+    "title": "LA NOCHE DE ANOCHE"
+  },
+  {
+    "example_id": "SYN-EVAL-ESES-098",
+    "condition": "ES_cmd_ES_title",
+    "style": "full_title_without_artist",
+    "intended_song_id": "CT-d2d16d31fcf112839d86bed4",
+    "artist": "Bad Bunny",
+    "title": "LA NOCHE DE ANOCHE"
+  },
+  {
+    "example_id": "SYN-EVAL-ESES-099",
+    "condition": "ES_cmd_ES_title",
+    "style": "partial_title_with_artist",
+    "intended_song_id": "CT-9d4ff918d550c0ffe4b51f96",
+    "artist": "Bad Bunny",
+    "title": "Como antes"
+  },
+  {
+    "example_id": "SYN-EVAL-ESES-100",
+    "condition": "ES_cmd_ES_title",
+    "style": "light_text_variation_with_artist",
+    "intended_song_id": "CT-9d4ff918d550c0ffe4b51f96",
+    "artist": "Bad Bunny",
+    "title": "Como antes"
+  }
+]

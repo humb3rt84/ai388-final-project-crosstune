@@ -1,0 +1,50 @@
+{"example_id":"SYN-EVAL-ENEN-001","query_text":"Put on Don’t Start Now (Regard remix) by Dua Lipa.","condition":"EN_cmd_EN_title","intended_song_id":"CT-21cd93445072e4af7cd87ec7"}
+{"example_id":"SYN-EVAL-ENEN-002","query_text":"Could you find Don’t Start Now (Regard remix) for me?","condition":"EN_cmd_EN_title","intended_song_id":"CT-21cd93445072e4af7cd87ec7"}
+{"example_id":"SYN-EVAL-ENEN-003","query_text":"I’m looking for the Regard remix of that Dua Lipa song with “Start Now” in the title.","condition":"EN_cmd_EN_title","intended_song_id":"CT-21cd93445072e4af7cd87ec7"}
+{"example_id":"SYN-EVAL-ENEN-004","query_text":"Play Coldplay’s “no more keeping my feet on the ground.”","condition":"EN_cmd_EN_title","intended_song_id":"CT-6ca64426a0a164840fcabc7d"}
+{"example_id":"SYN-EVAL-ENEN-005","query_text":"I’d like to hear No More Keeping My Feet on the Ground by Coldplay.","condition":"EN_cmd_EN_title","intended_song_id":"CT-6ca64426a0a164840fcabc7d"}
+{"example_id":"SYN-EVAL-ENEN-006","query_text":"No More Keeping My Feet on the Ground, please.","condition":"EN_cmd_EN_title","intended_song_id":"CT-6ca64426a0a164840fcabc7d"}
+{"example_id":"SYN-EVAL-ENEN-007","query_text":"Find the Natalia Lafourcade track that starts with “Slow” in the title.","condition":"EN_cmd_EN_title","intended_song_id":"CT-1552ab2db8fb7bce1217e65c"}
+{"example_id":"SYN-EVAL-ENEN-008","query_text":"Can you put on “slowly” by Natalia Lafourcade?","condition":"EN_cmd_EN_title","intended_song_id":"CT-1552ab2db8fb7bce1217e65c"}
+{"example_id":"SYN-EVAL-ENEN-009","query_text":"Let’s hear Natalia Lafourcade’s Slowly.","condition":"EN_cmd_EN_title","intended_song_id":"CT-1552ab2db8fb7bce1217e65c"}
+{"example_id":"SYN-EVAL-ENEN-010","query_text":"Believer (Kaskade remix) is the one I want to hear.","condition":"EN_cmd_EN_title","intended_song_id":"CT-7a570ce49090fa2e935055b5"}
+{"example_id":"SYN-EVAL-ENEN-011","query_text":"Pull up the Kaskade remix of Believer by Imagine Dragons.","condition":"EN_cmd_EN_title","intended_song_id":"CT-7a570ce49090fa2e935055b5"}
+{"example_id":"SYN-EVAL-ENEN-012","query_text":"Play Imagine Dragons’ Believer – Kaskade Remix.","condition":"EN_cmd_EN_title","intended_song_id":"CT-7a570ce49090fa2e935055b5"}
+{"example_id":"SYN-EVAL-ENEN-013","query_text":"Could I hear intro (end of the world) (a cappella) by Ariana Grande?","condition":"EN_cmd_EN_title","intended_song_id":"CT-e6d80ec71327b53f905e0faf"}
+{"example_id":"SYN-EVAL-ENEN-014","query_text":"Find me the track called intro (end of the world) (a cappella).","condition":"EN_cmd_EN_title","intended_song_id":"CT-e6d80ec71327b53f905e0faf"}
+{"example_id":"SYN-EVAL-ENEN-015","query_text":"Put on Ariana Grande’s a cappella version of “end of the world.”","condition":"EN_cmd_EN_title","intended_song_id":"CT-e6d80ec71327b53f905e0faf"}
+{"example_id":"SYN-EVAL-ENEN-016","query_text":"Dua Lipa’s Sunshine, live from the Royal Albert Hall, please.","condition":"EN_cmd_EN_title","intended_song_id":"CT-9e6851977e6c9e87fa6ecbcd"}
+{"example_id":"SYN-EVAL-ENEN-017","query_text":"I want to listen to Sunshine (live from the Royal Albert Hall) by Dua Lipa.","condition":"EN_cmd_EN_title","intended_song_id":"CT-9e6851977e6c9e87fa6ecbcd"}
+{"example_id":"SYN-EVAL-ENEN-018","query_text":"Can you play Sunshine (live from the Royal Albert Hall)?","condition":"EN_cmd_EN_title","intended_song_id":"CT-9e6851977e6c9e87fa6ecbcd"}
+{"example_id":"SYN-EVAL-ENEN-019","query_text":"What’s the KAROL G song with “BOY” in the title? Play that one.","condition":"EN_cmd_EN_title","intended_song_id":"CT-4a710f876e71ccbc5eb29b79"}
+{"example_id":"SYN-EVAL-ENEN-020","query_text":"Let me hear Beautiful Boy by KAROL G.","condition":"EN_cmd_EN_title","intended_song_id":"CT-4a710f876e71ccbc5eb29b79"}
+{"example_id":"SYN-EVAL-ENEN-021","query_text":"I’m looking for KAROL G’s BEAUTIFUL BOY.","condition":"EN_cmd_EN_title","intended_song_id":"CT-4a710f876e71ccbc5eb29b79"}
+{"example_id":"SYN-EVAL-ENEN-022","query_text":"Put End of an Era on next.","condition":"EN_cmd_EN_title","intended_song_id":"CT-da5ea17cc79841c25057efed"}
+{"example_id":"SYN-EVAL-ENEN-023","query_text":"Find that Dua Lipa track with “an Era” at the end of the title.","condition":"EN_cmd_EN_title","intended_song_id":"CT-da5ea17cc79841c25057efed"}
+{"example_id":"SYN-EVAL-ENEN-024","query_text":"Could you play “end of an era” by Dua Lipa?","condition":"EN_cmd_EN_title","intended_song_id":"CT-da5ea17cc79841c25057efed"}
+{"example_id":"SYN-EVAL-ENEN-025","query_text":"Let’s put on The A Team (Shy FX's Akke and Saltfish mix) by Ed Sheeran.","condition":"EN_cmd_EN_title","intended_song_id":"CT-dad833eb689937b9770dac40"}
+{"example_id":"SYN-EVAL-ENEN-026","query_text":"I’d like The A Team (Shy FX's Akke and Saltfish mix), please.","condition":"EN_cmd_EN_title","intended_song_id":"CT-dad833eb689937b9770dac40"}
+{"example_id":"SYN-EVAL-ENEN-027","query_text":"Got Shy FX's Akke and Saltfish mix of Ed Sheeran’s “A Team”?","condition":"EN_cmd_EN_title","intended_song_id":"CT-dad833eb689937b9770dac40"}
+{"example_id":"SYN-EVAL-ENEN-028","query_text":"Play “in your corner” by Imagine Dragons next.","condition":"EN_cmd_EN_title","intended_song_id":"CT-fb39138f160cd169e335ec08"}
+{"example_id":"SYN-EVAL-ENEN-029","query_text":"Do you have In Your Corner by Imagine Dragons?","condition":"EN_cmd_EN_title","intended_song_id":"CT-fb39138f160cd169e335ec08"}
+{"example_id":"SYN-EVAL-ENEN-030","query_text":"In Your Corner sounds good. Put that on.","condition":"EN_cmd_EN_title","intended_song_id":"CT-fb39138f160cd169e335ec08"}
+{"example_id":"SYN-EVAL-ENEN-031","query_text":"Look for the Ed Sheeran song whose title starts with “Crash.”","condition":"EN_cmd_EN_title","intended_song_id":"CT-9927cb8faf41f47f3ccbd943"}
+{"example_id":"SYN-EVAL-ENEN-032","query_text":"Ed Sheeran’s “crashing,” please.","condition":"EN_cmd_EN_title","intended_song_id":"CT-9927cb8faf41f47f3ccbd943"}
+{"example_id":"SYN-EVAL-ENEN-033","query_text":"Can I listen to Crashing by Ed Sheeran?","condition":"EN_cmd_EN_title","intended_song_id":"CT-9927cb8faf41f47f3ccbd943"}
+{"example_id":"SYN-EVAL-ENEN-034","query_text":"I feel like hearing Little Bird.","condition":"EN_cmd_EN_title","intended_song_id":"CT-62e5e9bd46a19a1b6f9a69b7"}
+{"example_id":"SYN-EVAL-ENEN-035","query_text":"Which Ed Sheeran song has “Bird” in the title? I’d like to hear it.","condition":"EN_cmd_EN_title","intended_song_id":"CT-62e5e9bd46a19a1b6f9a69b7"}
+{"example_id":"SYN-EVAL-ENEN-036","query_text":"Put on “little bird” by Ed Sheeran.","condition":"EN_cmd_EN_title","intended_song_id":"CT-62e5e9bd46a19a1b6f9a69b7"}
+{"example_id":"SYN-EVAL-ENEN-037","query_text":"Play Taylor Swift’s willow (90’s trend remix).","condition":"EN_cmd_EN_title","intended_song_id":"CT-0b1eb9da1ab6a3c8fe284468"}
+{"example_id":"SYN-EVAL-ENEN-038","query_text":"Could you pull up willow (90’s trend remix)?","condition":"EN_cmd_EN_title","intended_song_id":"CT-0b1eb9da1ab6a3c8fe284468"}
+{"example_id":"SYN-EVAL-ENEN-039","query_text":"I’m after the 90’s trend remix of Taylor Swift’s willow.","condition":"EN_cmd_EN_title","intended_song_id":"CT-0b1eb9da1ab6a3c8fe284468"}
+{"example_id":"SYN-EVAL-ENEN-040","query_text":"Find “still” by KAROL G for me.","condition":"EN_cmd_EN_title","intended_song_id":"CT-a4b490b8e029751155cf60dc"}
+{"example_id":"SYN-EVAL-ENEN-041","query_text":"I’d like Still by KAROL G next.","condition":"EN_cmd_EN_title","intended_song_id":"CT-a4b490b8e029751155cf60dc"}
+{"example_id":"SYN-EVAL-ENEN-042","query_text":"Can you play the song called Still?","condition":"EN_cmd_EN_title","intended_song_id":"CT-a4b490b8e029751155cf60dc"}
+{"example_id":"SYN-EVAL-ENEN-043","query_text":"There’s an Adele track with “Hometown” in the title. Could I hear the single version?","condition":"EN_cmd_EN_title","intended_song_id":"CT-237bb5c76f13c7036234a4bc"}
+{"example_id":"SYN-EVAL-ENEN-044","query_text":"Hometown Glory by Adele, single version please.","condition":"EN_cmd_EN_title","intended_song_id":"CT-237bb5c76f13c7036234a4bc"}
+{"example_id":"SYN-EVAL-ENEN-045","query_text":"Put Adele’s Hometown Glory (single version) on for me.","condition":"EN_cmd_EN_title","intended_song_id":"CT-237bb5c76f13c7036234a4bc"}
+{"example_id":"SYN-EVAL-ENEN-046","query_text":"Let’s listen to Training Season (live from the Royal Albert Hall).","condition":"EN_cmd_EN_title","intended_song_id":"CT-271f708606f627066560f121"}
+{"example_id":"SYN-EVAL-ENEN-047","query_text":"Find the Dua Lipa song that starts with “Training” in the title. I want the recording live from the Royal Albert Hall.","condition":"EN_cmd_EN_title","intended_song_id":"CT-271f708606f627066560f121"}
+{"example_id":"SYN-EVAL-ENEN-048","query_text":"Play Dua Lipa’s Training Season — Live from the Royal Albert Hall.","condition":"EN_cmd_EN_title","intended_song_id":"CT-271f708606f627066560f121"}
+{"example_id":"SYN-EVAL-ENEN-049","query_text":"Could you put I Need a Minute by Imagine Dragons on next?","condition":"EN_cmd_EN_title","intended_song_id":"CT-b6de56d469715345a5eaa1cf"}
+{"example_id":"SYN-EVAL-ENEN-050","query_text":"I’m looking for a track called I Need a Minute.","condition":"EN_cmd_EN_title","intended_song_id":"CT-b6de56d469715345a5eaa1cf"}

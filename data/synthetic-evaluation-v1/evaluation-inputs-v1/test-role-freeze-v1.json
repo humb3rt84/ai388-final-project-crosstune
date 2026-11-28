@@ -1,0 +1,31 @@
+{
+  "role": "test",
+  "role_approval": "approved",
+  "reviewer_id": "ashka-pandya",
+  "approval_basis": "Explicit approval in conversation",
+  "recorded_at_utc": "2026-11-28T01:17:31.349767+00:00",
+  "source_type": "llm_generated",
+  "request_review": "human_batch_reviewed",
+  "request_count": 296,
+  "condition_counts": {
+    "EN_cmd_EN_title": 96,
+    "EN_cmd_ES_title": 100,
+    "ES_cmd_ES_title": 100
+  },
+  "confirmed_hold_ids": [
+    "SYN-EVAL-ENEN-004",
+    "SYN-EVAL-ENEN-005",
+    "SYN-EVAL-ENEN-006",
+    "SYN-EVAL-ENEN-063"
+  ],
+  "input_manifest_sha256": "53f49b92a36e82ec4110f74b6db6917b36e248d217b69e1a5cb2794e5bd5fc35",
+  "files_sha256": {
+    "blind-prompts.jsonl": "0a499ad735a4b51ef476746cfa1f0cc22a4504ce5ac3313ed6408e9aace98976",
+    "gold.jsonl": "724e05ab8cea11ec7c121fb877c8211c519d1afd6c360ed1ec6c2f41cd5f2b77"
+  },
+  "catalog_sha256": "55f53a6233014a59780fa348aa2f98ae0d6baa1b7b67e7e0ccce9bfd3ac41e53",
+  "review_sha256": "d0d685e963149728ec956694f5ae01a6e644a4995ecf900b65ebbb89bc50d9d6",
+  "usage": "Evaluation only; exclude from training and tuning",
+  "family_screening": "Heuristic grouping; zero detected overlaps with proposed train/dev. Not an independently verified complete family map.",
+  "supersedes": "The pending evaluation_role_approval field in evaluation-inputs-v1/manifest.json; earlier records are preserved."
+}

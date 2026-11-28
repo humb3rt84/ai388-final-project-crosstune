@@ -1,0 +1,432 @@
+Generate synthetic music-retrieval request candidates.
+
+Use only the supplied catalog metadata. Do not retrieve or infer song facts,
+lyrics, moods, dates or album details. Do not imitate an existing benchmark.
+
+Conditions:
+- EN_cmd_EN_title: English command, English title.
+- EN_cmd_ES_title: English command, Spanish title left untranslated.
+- ES_cmd_ES_title: Spanish command, Spanish title left untranslated.
+
+Follow each slot's style:
+- full_title_with_artist: include the full title and artist.
+- full_title_without_artist: include the full title but omit the artist.
+- partial_title_with_artist: use an identifying title phrase and the artist.
+- light_text_variation_with_artist: keep the artist and recognizable title;
+  vary capitalization, punctuation or accents. Do not simulate speech/ASR.
+
+For every style, retain any remix, live, edit or other version qualifier
+needed to identify the supplied recording. Never translate song titles.
+Use varied, natural requests to play or find music. Avoid mechanical
+templates and repeated sentence openings. Do not add unrelated instructions.
+
+Return exactly one JSON object per slot, one physical line per object.
+No Markdown fences or explanatory text.
+Each object must contain exactly:
+example_id, query_text, condition, intended_song_id.
+Copy IDs and conditions exactly. Generate only query_text.
+The intended ID is a proposed answer, not an exhaustive gold answer set.
+
+SLOTS:
+[
+  {
+    "example_id": "SYN-EVAL-ENEN-001",
+    "condition": "EN_cmd_EN_title",
+    "style": "full_title_with_artist",
+    "intended_song_id": "CT-21cd93445072e4af7cd87ec7",
+    "artist": "Dua Lipa",
+    "title": "Don’t Start Now (Regard remix)"
+  },
+  {
+    "example_id": "SYN-EVAL-ENEN-002",
+    "condition": "EN_cmd_EN_title",
+    "style": "full_title_without_artist",
+    "intended_song_id": "CT-21cd93445072e4af7cd87ec7",
+    "artist": "Dua Lipa",
+    "title": "Don’t Start Now (Regard remix)"
+  },
+  {
+    "example_id": "SYN-EVAL-ENEN-003",
+    "condition": "EN_cmd_EN_title",
+    "style": "partial_title_with_artist",
+    "intended_song_id": "CT-21cd93445072e4af7cd87ec7",
+    "artist": "Dua Lipa",
+    "title": "Don’t Start Now (Regard remix)"
+  },
+  {
+    "example_id": "SYN-EVAL-ENEN-004",
+    "condition": "EN_cmd_EN_title",
+    "style": "light_text_variation_with_artist",
+    "intended_song_id": "CT-6ca64426a0a164840fcabc7d",
+    "artist": "Coldplay",
+    "title": "No More Keeping My Feet on the Ground"
+  },
+  {
+    "example_id": "SYN-EVAL-ENEN-005",
+    "condition": "EN_cmd_EN_title",
+    "style": "full_title_with_artist",
+    "intended_song_id": "CT-6ca64426a0a164840fcabc7d",
+    "artist": "Coldplay",
+    "title": "No More Keeping My Feet on the Ground"
+  },
+  {
+    "example_id": "SYN-EVAL-ENEN-006",
+    "condition": "EN_cmd_EN_title",
+    "style": "full_title_without_artist",
+    "intended_song_id": "CT-6ca64426a0a164840fcabc7d",
+    "artist": "Coldplay",
+    "title": "No More Keeping My Feet on the Ground"
+  },
+  {
+    "example_id": "SYN-EVAL-ENEN-007",
+    "condition": "EN_cmd_EN_title",
+    "style": "partial_title_with_artist",
+    "intended_song_id": "CT-1552ab2db8fb7bce1217e65c",
+    "artist": "Natalia Lafourcade",
+    "title": "Slowly"
+  },
+  {
+    "example_id": "SYN-EVAL-ENEN-008",
+    "condition": "EN_cmd_EN_title",
+    "style": "light_text_variation_with_artist",
+    "intended_song_id": "CT-1552ab2db8fb7bce1217e65c",
+    "artist": "Natalia Lafourcade",
+    "title": "Slowly"
+  },
+  {
+    "example_id": "SYN-EVAL-ENEN-009",
+    "condition": "EN_cmd_EN_title",
+    "style": "full_title_with_artist",
+    "intended_song_id": "CT-1552ab2db8fb7bce1217e65c",
+    "artist": "Natalia Lafourcade",
+    "title": "Slowly"
+  },
+  {
+    "example_id": "SYN-EVAL-ENEN-010",
+    "condition": "EN_cmd_EN_title",
+    "style": "full_title_without_artist",
+    "intended_song_id": "CT-7a570ce49090fa2e935055b5",
+    "artist": "Imagine Dragons",
+    "title": "Believer (Kaskade remix)"
+  },
+  {
+    "example_id": "SYN-EVAL-ENEN-011",
+    "condition": "EN_cmd_EN_title",
+    "style": "partial_title_with_artist",
+    "intended_song_id": "CT-7a570ce49090fa2e935055b5",
+    "artist": "Imagine Dragons",
+    "title": "Believer (Kaskade remix)"
+  },
+  {
+    "example_id": "SYN-EVAL-ENEN-012",
+    "condition": "EN_cmd_EN_title",
+    "style": "light_text_variation_with_artist",
+    "intended_song_id": "CT-7a570ce49090fa2e935055b5",
+    "artist": "Imagine Dragons",
+    "title": "Believer (Kaskade remix)"
+  },
+  {
+    "example_id": "SYN-EVAL-ENEN-013",
+    "condition": "EN_cmd_EN_title",
+    "style": "full_title_with_artist",
+    "intended_song_id": "CT-e6d80ec71327b53f905e0faf",
+    "artist": "Ariana Grande",
+    "title": "intro (end of the world) (a cappella)"
+  },
+  {
+    "example_id": "SYN-EVAL-ENEN-014",
+    "condition": "EN_cmd_EN_title",
+    "style": "full_title_without_artist",
+    "intended_song_id": "CT-e6d80ec71327b53f905e0faf",
+    "artist": "Ariana Grande",
+    "title": "intro (end of the world) (a cappella)"
+  },
+  {
+    "example_id": "SYN-EVAL-ENEN-015",
+    "condition": "EN_cmd_EN_title",
+    "style": "partial_title_with_artist",
+    "intended_song_id": "CT-e6d80ec71327b53f905e0faf",
+    "artist": "Ariana Grande",
+    "title": "intro (end of the world) (a cappella)"
+  },
+  {
+    "example_id": "SYN-EVAL-ENEN-016",
+    "condition": "EN_cmd_EN_title",
+    "style": "light_text_variation_with_artist",
+    "intended_song_id": "CT-9e6851977e6c9e87fa6ecbcd",
+    "artist": "Dua Lipa",
+    "title": "Sunshine (live from the Royal Albert Hall)"
+  },
+  {
+    "example_id": "SYN-EVAL-ENEN-017",
+    "condition": "EN_cmd_EN_title",
+    "style": "full_title_with_artist",
+    "intended_song_id": "CT-9e6851977e6c9e87fa6ecbcd",
+    "artist": "Dua Lipa",
+    "title": "Sunshine (live from the Royal Albert Hall)"
+  },
+  {
+    "example_id": "SYN-EVAL-ENEN-018",
+    "condition": "EN_cmd_EN_title",
+    "style": "full_title_without_artist",
+    "intended_song_id": "CT-9e6851977e6c9e87fa6ecbcd",
+    "artist": "Dua Lipa",
+    "title": "Sunshine (live from the Royal Albert Hall)"
+  },
+  {
+    "example_id": "SYN-EVAL-ENEN-019",
+    "condition": "EN_cmd_EN_title",
+    "style": "partial_title_with_artist",
+    "intended_song_id": "CT-4a710f876e71ccbc5eb29b79",
+    "artist": "KAROL G",
+    "title": "BEAUTIFUL BOY"
+  },
+  {
+    "example_id": "SYN-EVAL-ENEN-020",
+    "condition": "EN_cmd_EN_title",
+    "style": "light_text_variation_with_artist",
+    "intended_song_id": "CT-4a710f876e71ccbc5eb29b79",
+    "artist": "KAROL G",
+    "title": "BEAUTIFUL BOY"
+  },
+  {
+    "example_id": "SYN-EVAL-ENEN-021",
+    "condition": "EN_cmd_EN_title",
+    "style": "full_title_with_artist",
+    "intended_song_id": "CT-4a710f876e71ccbc5eb29b79",
+    "artist": "KAROL G",
+    "title": "BEAUTIFUL BOY"
+  },
+  {
+    "example_id": "SYN-EVAL-ENEN-022",
+    "condition": "EN_cmd_EN_title",
+    "style": "full_title_without_artist",
+    "intended_song_id": "CT-da5ea17cc79841c25057efed",
+    "artist": "Dua Lipa",
+    "title": "End of an Era"
+  },
+  {
+    "example_id": "SYN-EVAL-ENEN-023",
+    "condition": "EN_cmd_EN_title",
+    "style": "partial_title_with_artist",
+    "intended_song_id": "CT-da5ea17cc79841c25057efed",
+    "artist": "Dua Lipa",
+    "title": "End of an Era"
+  },
+  {
+    "example_id": "SYN-EVAL-ENEN-024",
+    "condition": "EN_cmd_EN_title",
+    "style": "light_text_variation_with_artist",
+    "intended_song_id": "CT-da5ea17cc79841c25057efed",
+    "artist": "Dua Lipa",
+    "title": "End of an Era"
+  },
+  {
+    "example_id": "SYN-EVAL-ENEN-025",
+    "condition": "EN_cmd_EN_title",
+    "style": "full_title_with_artist",
+    "intended_song_id": "CT-dad833eb689937b9770dac40",
+    "artist": "Ed Sheeran",
+    "title": "The A Team (Shy FX's Akke and Saltfish mix)"
+  },
+  {
+    "example_id": "SYN-EVAL-ENEN-026",
+    "condition": "EN_cmd_EN_title",
+    "style": "full_title_without_artist",
+    "intended_song_id": "CT-dad833eb689937b9770dac40",
+    "artist": "Ed Sheeran",
+    "title": "The A Team (Shy FX's Akke and Saltfish mix)"
+  },
+  {
+    "example_id": "SYN-EVAL-ENEN-027",
+    "condition": "EN_cmd_EN_title",
+    "style": "partial_title_with_artist",
+    "intended_song_id": "CT-dad833eb689937b9770dac40",
+    "artist": "Ed Sheeran",
+    "title": "The A Team (Shy FX's Akke and Saltfish mix)"
+  },
+  {
+    "example_id": "SYN-EVAL-ENEN-028",
+    "condition": "EN_cmd_EN_title",
+    "style": "light_text_variation_with_artist",
+    "intended_song_id": "CT-fb39138f160cd169e335ec08",
+    "artist": "Imagine Dragons",
+    "title": "In Your Corner"
+  },
+  {
+    "example_id": "SYN-EVAL-ENEN-029",
+    "condition": "EN_cmd_EN_title",
+    "style": "full_title_with_artist",
+    "intended_song_id": "CT-fb39138f160cd169e335ec08",
+    "artist": "Imagine Dragons",
+    "title": "In Your Corner"
+  },
+  {
+    "example_id": "SYN-EVAL-ENEN-030",
+    "condition": "EN_cmd_EN_title",
+    "style": "full_title_without_artist",
+    "intended_song_id": "CT-fb39138f160cd169e335ec08",
+    "artist": "Imagine Dragons",
+    "title": "In Your Corner"
+  },
+  {
+    "example_id": "SYN-EVAL-ENEN-031",
+    "condition": "EN_cmd_EN_title",
+    "style": "partial_title_with_artist",
+    "intended_song_id": "CT-9927cb8faf41f47f3ccbd943",
+    "artist": "Ed Sheeran",
+    "title": "Crashing"
+  },
+  {
+    "example_id": "SYN-EVAL-ENEN-032",
+    "condition": "EN_cmd_EN_title",
+    "style": "light_text_variation_with_artist",
+    "intended_song_id": "CT-9927cb8faf41f47f3ccbd943",
+    "artist": "Ed Sheeran",
+    "title": "Crashing"
+  },
+  {
+    "example_id": "SYN-EVAL-ENEN-033",
+    "condition": "EN_cmd_EN_title",
+    "style": "full_title_with_artist",
+    "intended_song_id": "CT-9927cb8faf41f47f3ccbd943",
+    "artist": "Ed Sheeran",
+    "title": "Crashing"
+  },
+  {
+    "example_id": "SYN-EVAL-ENEN-034",
+    "condition": "EN_cmd_EN_title",
+    "style": "full_title_without_artist",
+    "intended_song_id": "CT-62e5e9bd46a19a1b6f9a69b7",
+    "artist": "Ed Sheeran",
+    "title": "Little Bird"
+  },
+  {
+    "example_id": "SYN-EVAL-ENEN-035",
+    "condition": "EN_cmd_EN_title",
+    "style": "partial_title_with_artist",
+    "intended_song_id": "CT-62e5e9bd46a19a1b6f9a69b7",
+    "artist": "Ed Sheeran",
+    "title": "Little Bird"
+  },
+  {
+    "example_id": "SYN-EVAL-ENEN-036",
+    "condition": "EN_cmd_EN_title",
+    "style": "light_text_variation_with_artist",
+    "intended_song_id": "CT-62e5e9bd46a19a1b6f9a69b7",
+    "artist": "Ed Sheeran",
+    "title": "Little Bird"
+  },
+  {
+    "example_id": "SYN-EVAL-ENEN-037",
+    "condition": "EN_cmd_EN_title",
+    "style": "full_title_with_artist",
+    "intended_song_id": "CT-0b1eb9da1ab6a3c8fe284468",
+    "artist": "Taylor Swift",
+    "title": "willow (90’s trend remix)"
+  },
+  {
+    "example_id": "SYN-EVAL-ENEN-038",
+    "condition": "EN_cmd_EN_title",
+    "style": "full_title_without_artist",
+    "intended_song_id": "CT-0b1eb9da1ab6a3c8fe284468",
+    "artist": "Taylor Swift",
+    "title": "willow (90’s trend remix)"
+  },
+  {
+    "example_id": "SYN-EVAL-ENEN-039",
+    "condition": "EN_cmd_EN_title",
+    "style": "partial_title_with_artist",
+    "intended_song_id": "CT-0b1eb9da1ab6a3c8fe284468",
+    "artist": "Taylor Swift",
+    "title": "willow (90’s trend remix)"
+  },
+  {
+    "example_id": "SYN-EVAL-ENEN-040",
+    "condition": "EN_cmd_EN_title",
+    "style": "light_text_variation_with_artist",
+    "intended_song_id": "CT-a4b490b8e029751155cf60dc",
+    "artist": "KAROL G",
+    "title": "Still"
+  },
+  {
+    "example_id": "SYN-EVAL-ENEN-041",
+    "condition": "EN_cmd_EN_title",
+    "style": "full_title_with_artist",
+    "intended_song_id": "CT-a4b490b8e029751155cf60dc",
+    "artist": "KAROL G",
+    "title": "Still"
+  },
+  {
+    "example_id": "SYN-EVAL-ENEN-042",
+    "condition": "EN_cmd_EN_title",
+    "style": "full_title_without_artist",
+    "intended_song_id": "CT-a4b490b8e029751155cf60dc",
+    "artist": "KAROL G",
+    "title": "Still"
+  },
+  {
+    "example_id": "SYN-EVAL-ENEN-043",
+    "condition": "EN_cmd_EN_title",
+    "style": "partial_title_with_artist",
+    "intended_song_id": "CT-237bb5c76f13c7036234a4bc",
+    "artist": "Adele",
+    "title": "Hometown Glory (single version)"
+  },
+  {
+    "example_id": "SYN-EVAL-ENEN-044",
+    "condition": "EN_cmd_EN_title",
+    "style": "light_text_variation_with_artist",
+    "intended_song_id": "CT-237bb5c76f13c7036234a4bc",
+    "artist": "Adele",
+    "title": "Hometown Glory (single version)"
+  },
+  {
+    "example_id": "SYN-EVAL-ENEN-045",
+    "condition": "EN_cmd_EN_title",
+    "style": "full_title_with_artist",
+    "intended_song_id": "CT-237bb5c76f13c7036234a4bc",
+    "artist": "Adele",
+    "title": "Hometown Glory (single version)"
+  },
+  {
+    "example_id": "SYN-EVAL-ENEN-046",
+    "condition": "EN_cmd_EN_title",
+    "style": "full_title_without_artist",
+    "intended_song_id": "CT-271f708606f627066560f121",
+    "artist": "Dua Lipa",
+    "title": "Training Season (live from the Royal Albert Hall)"
+  },
+  {
+    "example_id": "SYN-EVAL-ENEN-047",
+    "condition": "EN_cmd_EN_title",
+    "style": "partial_title_with_artist",
+    "intended_song_id": "CT-271f708606f627066560f121",
+    "artist": "Dua Lipa",
+    "title": "Training Season (live from the Royal Albert Hall)"
+  },
+  {
+    "example_id": "SYN-EVAL-ENEN-048",
+    "condition": "EN_cmd_EN_title",
+    "style": "light_text_variation_with_artist",
+    "intended_song_id": "CT-271f708606f627066560f121",
+    "artist": "Dua Lipa",
+    "title": "Training Season (live from the Royal Albert Hall)"
+  },
+  {
+    "example_id": "SYN-EVAL-ENEN-049",
+    "condition": "EN_cmd_EN_title",
+    "style": "full_title_with_artist",
+    "intended_song_id": "CT-b6de56d469715345a5eaa1cf",
+    "artist": "Imagine Dragons",
+    "title": "I Need a Minute"
+  },
+  {
+    "example_id": "SYN-EVAL-ENEN-050",
+    "condition": "EN_cmd_EN_title",
+    "style": "full_title_without_artist",
+    "intended_song_id": "CT-b6de56d469715345a5eaa1cf",
+    "artist": "Imagine Dragons",
+    "title": "I Need a Minute"
+  }
+]

@@ -1,0 +1,296 @@
+{"example_id": "SYN-EVAL-ENEN-001", "ranked_song_ids": ["CT-21cd93445072e4af7cd87ec7", "CT-2d53a8a0273bfc0765d8875e", "CT-d8add380377d531dd37f9148", "CT-b8586e3a3dfc816c929e99dc", "CT-a2122083b4503ad5c39f4171"]}
+{"example_id": "SYN-EVAL-ENEN-002", "ranked_song_ids": ["CT-21cd93445072e4af7cd87ec7", "CT-2d53a8a0273bfc0765d8875e", "CT-d8add380377d531dd37f9148", "CT-b8586e3a3dfc816c929e99dc", "CT-7436b67e9a5e3caaa7fd2244"]}
+{"example_id": "SYN-EVAL-ENEN-003", "ranked_song_ids": ["CT-9dd5fb4b90f23b3d11c27189"]}
+{"example_id": "SYN-EVAL-ENEN-007", "ranked_song_ids": ["CT-1552ab2db8fb7bce1217e65c", "CT-fb3827ae29b94d796fa78da8", "CT-7436b67e9a5e3caaa7fd2244"]}
+{"example_id": "SYN-EVAL-ENEN-008", "ranked_song_ids": ["CT-1552ab2db8fb7bce1217e65c", "CT-fb3827ae29b94d796fa78da8", "CT-a2122083b4503ad5c39f4171", "CT-46218fd55aa92fb9431c6a2f"]}
+{"example_id": "SYN-EVAL-ENEN-009", "ranked_song_ids": ["CT-1552ab2db8fb7bce1217e65c", "CT-fb3827ae29b94d796fa78da8"]}
+{"example_id": "SYN-EVAL-ENEN-010", "ranked_song_ids": ["CT-7a570ce49090fa2e935055b5", "CT-7adc25f85b0074c368fb568d"]}
+{"example_id": "SYN-EVAL-ENEN-011", "ranked_song_ids": ["CT-a2122083b4503ad5c39f4171", "CT-7a570ce49090fa2e935055b5"]}
+{"example_id": "SYN-EVAL-ENEN-012", "ranked_song_ids": ["CT-7a570ce49090fa2e935055b5"]}
+{"example_id": "SYN-EVAL-ENEN-013", "ranked_song_ids": ["CT-e6d80ec71327b53f905e0faf", "CT-1dc92831a8be0ff5769fc96e", "CT-1162d18bc3ded281392e13d3", "CT-a2122083b4503ad5c39f4171", "CT-dc09fa4a4d9192717f1767e7"]}
+{"example_id": "SYN-EVAL-ENEN-014", "ranked_song_ids": ["CT-e6d80ec71327b53f905e0faf", "CT-1dc92831a8be0ff5769fc96e", "CT-1162d18bc3ded281392e13d3", "CT-7436b67e9a5e3caaa7fd2244"]}
+{"example_id": "SYN-EVAL-ENEN-015", "ranked_song_ids": ["CT-1162d18bc3ded281392e13d3", "CT-dc09fa4a4d9192717f1767e7"]}
+{"example_id": "SYN-EVAL-ENEN-016", "ranked_song_ids": ["CT-9e6851977e6c9e87fa6ecbcd", "CT-271f708606f627066560f121", "CT-b4961c1c9408c37eaf399688"]}
+{"example_id": "SYN-EVAL-ENEN-017", "ranked_song_ids": ["CT-9e6851977e6c9e87fa6ecbcd", "CT-271f708606f627066560f121", "CT-a2122083b4503ad5c39f4171", "CT-d2e737dd6f61712482f69add", "CT-b4961c1c9408c37eaf399688"]}
+{"example_id": "SYN-EVAL-ENEN-018", "ranked_song_ids": ["CT-9e6851977e6c9e87fa6ecbcd", "CT-271f708606f627066560f121", "CT-46218fd55aa92fb9431c6a2f", "CT-b4961c1c9408c37eaf399688"]}
+{"example_id": "SYN-EVAL-ENEN-019", "ranked_song_ids": ["CT-eef7ce5437a9f4a0f238d4dc", "CT-7adc25f85b0074c368fb568d"]}
+{"example_id": "SYN-EVAL-ENEN-020", "ranked_song_ids": ["CT-4a710f876e71ccbc5eb29b79", "CT-a2122083b4503ad5c39f4171"]}
+{"example_id": "SYN-EVAL-ENEN-021", "ranked_song_ids": ["CT-4a710f876e71ccbc5eb29b79", "CT-622de0fdfe2a9257df70c9c5"]}
+{"example_id": "SYN-EVAL-ENEN-022", "ranked_song_ids": ["CT-da5ea17cc79841c25057efed", "CT-acf93869b231548887afdadc"]}
+{"example_id": "SYN-EVAL-ENEN-023", "ranked_song_ids": ["CT-1162d18bc3ded281392e13d3", "CT-7436b67e9a5e3caaa7fd2244"]}
+{"example_id": "SYN-EVAL-ENEN-024", "ranked_song_ids": ["CT-da5ea17cc79841c25057efed", "CT-a2122083b4503ad5c39f4171"]}
+{"example_id": "SYN-EVAL-ENEN-025", "ranked_song_ids": ["CT-dad833eb689937b9770dac40", "CT-85d291484b162aa50e8be125", "CT-a2122083b4503ad5c39f4171"]}
+{"example_id": "SYN-EVAL-ENEN-026", "ranked_song_ids": ["CT-dad833eb689937b9770dac40", "CT-85d291484b162aa50e8be125"]}
+{"example_id": "SYN-EVAL-ENEN-027", "ranked_song_ids": ["CT-dad833eb689937b9770dac40"]}
+{"example_id": "SYN-EVAL-ENEN-028", "ranked_song_ids": ["CT-fb39138f160cd169e335ec08", "CT-8985322a465b0495932dbc29", "CT-a2122083b4503ad5c39f4171"]}
+{"example_id": "SYN-EVAL-ENEN-029", "ranked_song_ids": ["CT-fb39138f160cd169e335ec08", "CT-8985322a465b0495932dbc29", "CT-a2122083b4503ad5c39f4171"]}
+{"example_id": "SYN-EVAL-ENEN-030", "ranked_song_ids": ["CT-fb39138f160cd169e335ec08", "CT-8985322a465b0495932dbc29"]}
+{"example_id": "SYN-EVAL-ENEN-031", "ranked_song_ids": ["CT-9927cb8faf41f47f3ccbd943", "CT-12bedd5dbf9671ad81b2b4e4"]}
+{"example_id": "SYN-EVAL-ENEN-032", "ranked_song_ids": ["CT-9927cb8faf41f47f3ccbd943"]}
+{"example_id": "SYN-EVAL-ENEN-033", "ranked_song_ids": ["CT-9927cb8faf41f47f3ccbd943", "CT-a2122083b4503ad5c39f4171", "CT-46218fd55aa92fb9431c6a2f"]}
+{"example_id": "SYN-EVAL-ENEN-034", "ranked_song_ids": ["CT-62e5e9bd46a19a1b6f9a69b7"]}
+{"example_id": "SYN-EVAL-ENEN-035", "ranked_song_ids": []}
+{"example_id": "SYN-EVAL-ENEN-036", "ranked_song_ids": ["CT-62e5e9bd46a19a1b6f9a69b7", "CT-a2122083b4503ad5c39f4171"]}
+{"example_id": "SYN-EVAL-ENEN-037", "ranked_song_ids": ["CT-0b1eb9da1ab6a3c8fe284468", "CT-eb2a21e35556bb137ad6a6b6"]}
+{"example_id": "SYN-EVAL-ENEN-038", "ranked_song_ids": ["CT-0b1eb9da1ab6a3c8fe284468", "CT-eb2a21e35556bb137ad6a6b6"]}
+{"example_id": "SYN-EVAL-ENEN-039", "ranked_song_ids": ["CT-0b1eb9da1ab6a3c8fe284468", "CT-eb2a21e35556bb137ad6a6b6"]}
+{"example_id": "SYN-EVAL-ENEN-040", "ranked_song_ids": ["CT-a4b490b8e029751155cf60dc", "CT-a2122083b4503ad5c39f4171", "CT-7436b67e9a5e3caaa7fd2244"]}
+{"example_id": "SYN-EVAL-ENEN-041", "ranked_song_ids": ["CT-a4b490b8e029751155cf60dc", "CT-a2122083b4503ad5c39f4171"]}
+{"example_id": "SYN-EVAL-ENEN-042", "ranked_song_ids": ["CT-a4b490b8e029751155cf60dc", "CT-04ab1e37e44ac40e6035294e", "CT-46218fd55aa92fb9431c6a2f"]}
+{"example_id": "SYN-EVAL-ENEN-043", "ranked_song_ids": []}
+{"example_id": "SYN-EVAL-ENEN-044", "ranked_song_ids": ["CT-a2122083b4503ad5c39f4171"]}
+{"example_id": "SYN-EVAL-ENEN-045", "ranked_song_ids": ["CT-237bb5c76f13c7036234a4bc"]}
+{"example_id": "SYN-EVAL-ENEN-046", "ranked_song_ids": ["CT-271f708606f627066560f121", "CT-9e6851977e6c9e87fa6ecbcd", "CT-94a72f5c31ee3d0f50a3d5ca", "CT-d2e737dd6f61712482f69add", "CT-b4961c1c9408c37eaf399688"]}
+{"example_id": "SYN-EVAL-ENEN-047", "ranked_song_ids": ["CT-d2e737dd6f61712482f69add", "CT-9e6851977e6c9e87fa6ecbcd", "CT-271f708606f627066560f121", "CT-9dd5fb4b90f23b3d11c27189", "CT-7436b67e9a5e3caaa7fd2244", "CT-b4961c1c9408c37eaf399688"]}
+{"example_id": "SYN-EVAL-ENEN-048", "ranked_song_ids": ["CT-271f708606f627066560f121", "CT-9e6851977e6c9e87fa6ecbcd", "CT-94a72f5c31ee3d0f50a3d5ca", "CT-d2e737dd6f61712482f69add", "CT-b4961c1c9408c37eaf399688"]}
+{"example_id": "SYN-EVAL-ENEN-049", "ranked_song_ids": ["CT-b6de56d469715345a5eaa1cf", "CT-a2122083b4503ad5c39f4171"]}
+{"example_id": "SYN-EVAL-ENEN-050", "ranked_song_ids": ["CT-b6de56d469715345a5eaa1cf"]}
+{"example_id": "SYN-EVAL-ENEN-051", "ranked_song_ids": ["CT-b6de56d469715345a5eaa1cf"]}
+{"example_id": "SYN-EVAL-ENEN-052", "ranked_song_ids": ["CT-5128782e6f44ef76743213c9", "CT-46218fd55aa92fb9431c6a2f", "CT-7436b67e9a5e3caaa7fd2244"]}
+{"example_id": "SYN-EVAL-ENEN-053", "ranked_song_ids": ["CT-5128782e6f44ef76743213c9", "CT-a2122083b4503ad5c39f4171"]}
+{"example_id": "SYN-EVAL-ENEN-054", "ranked_song_ids": ["CT-5128782e6f44ef76743213c9"]}
+{"example_id": "SYN-EVAL-ENEN-055", "ranked_song_ids": ["CT-a2122083b4503ad5c39f4171", "CT-d2314b773cd28129ff92706a", "CT-7436b67e9a5e3caaa7fd2244"]}
+{"example_id": "SYN-EVAL-ENEN-056", "ranked_song_ids": ["CT-90fc4e6a35e85863a5139283", "CT-d2314b773cd28129ff92706a"]}
+{"example_id": "SYN-EVAL-ENEN-057", "ranked_song_ids": ["CT-90fc4e6a35e85863a5139283", "CT-a2122083b4503ad5c39f4171", "CT-d2314b773cd28129ff92706a"]}
+{"example_id": "SYN-EVAL-ENEN-058", "ranked_song_ids": ["CT-70420d0fcef1c47377863418"]}
+{"example_id": "SYN-EVAL-ENEN-059", "ranked_song_ids": ["CT-70420d0fcef1c47377863418", "CT-46218fd55aa92fb9431c6a2f"]}
+{"example_id": "SYN-EVAL-ENEN-060", "ranked_song_ids": ["CT-70420d0fcef1c47377863418", "CT-a2122083b4503ad5c39f4171"]}
+{"example_id": "SYN-EVAL-ENEN-061", "ranked_song_ids": ["CT-c131db01b44ec0eeed55652e", "CT-c74b3aefef389c5845a26115"]}
+{"example_id": "SYN-EVAL-ENEN-062", "ranked_song_ids": ["CT-c131db01b44ec0eeed55652e", "CT-7436b67e9a5e3caaa7fd2244"]}
+{"example_id": "SYN-EVAL-ENEN-064", "ranked_song_ids": ["CT-cc35719b8c6c21411c11bee3", "CT-a2122083b4503ad5c39f4171"]}
+{"example_id": "SYN-EVAL-ENEN-065", "ranked_song_ids": ["CT-7e03fb1f98591c3c7b81b4e6", "CT-a2122083b4503ad5c39f4171", "CT-32cbbff71dbabe66b285f87d", "CT-d7045cbacd3c8b9d276d97fb"]}
+{"example_id": "SYN-EVAL-ENEN-066", "ranked_song_ids": ["CT-7e03fb1f98591c3c7b81b4e6", "CT-32cbbff71dbabe66b285f87d", "CT-d7045cbacd3c8b9d276d97fb"]}
+{"example_id": "SYN-EVAL-ENEN-067", "ranked_song_ids": ["CT-c53a96ebafb337b9fcfa291f", "CT-8e93691d15b2ed723865b066"]}
+{"example_id": "SYN-EVAL-ENEN-068", "ranked_song_ids": ["CT-c53a96ebafb337b9fcfa291f", "CT-a2122083b4503ad5c39f4171", "CT-8e93691d15b2ed723865b066"]}
+{"example_id": "SYN-EVAL-ENEN-069", "ranked_song_ids": ["CT-c07febad8e7adc7f0ada7d3b", "CT-2be8676c5823de701018d2ba"]}
+{"example_id": "SYN-EVAL-ENEN-070", "ranked_song_ids": ["CT-c07febad8e7adc7f0ada7d3b"]}
+{"example_id": "SYN-EVAL-ENEN-071", "ranked_song_ids": ["CT-7436b67e9a5e3caaa7fd2244"]}
+{"example_id": "SYN-EVAL-ENEN-072", "ranked_song_ids": ["CT-2d983109c1e061f2adadef6c", "CT-a2122083b4503ad5c39f4171", "CT-9b54c8721e8ed1bd7f81bfaf"]}
+{"example_id": "SYN-EVAL-ENEN-073", "ranked_song_ids": ["CT-5efcc17fd1573386afaf8ef6", "CT-6d628a6f7ba634c72bf785a9", "CT-e2fdf4ffe2dfadec5a44e7d7", "CT-a2122083b4503ad5c39f4171", "CT-cf66b01f0d0825abd8e8fef8", "CT-46218fd55aa92fb9431c6a2f"]}
+{"example_id": "SYN-EVAL-ENEN-074", "ranked_song_ids": ["CT-5efcc17fd1573386afaf8ef6", "CT-6d628a6f7ba634c72bf785a9", "CT-e2fdf4ffe2dfadec5a44e7d7", "CT-cf66b01f0d0825abd8e8fef8"]}
+{"example_id": "SYN-EVAL-ENEN-075", "ranked_song_ids": ["CT-2be8676c5823de701018d2ba", "CT-85d291484b162aa50e8be125", "CT-a2122083b4503ad5c39f4171", "CT-d7045cbacd3c8b9d276d97fb", "CT-7436b67e9a5e3caaa7fd2244"]}
+{"example_id": "SYN-EVAL-ENEN-076", "ranked_song_ids": ["CT-4d6d15235fef138103518789", "CT-85d291484b162aa50e8be125", "CT-2be8676c5823de701018d2ba", "CT-36eb8796c5e5feb01ec950d3", "CT-90a54533f65f2890664f0012", "CT-d7045cbacd3c8b9d276d97fb"]}
+{"example_id": "SYN-EVAL-ENEN-077", "ranked_song_ids": ["CT-90b542c5c6e48b2f5b214f47", "CT-a2122083b4503ad5c39f4171"]}
+{"example_id": "SYN-EVAL-ENEN-078", "ranked_song_ids": ["CT-90b542c5c6e48b2f5b214f47", "CT-46218fd55aa92fb9431c6a2f", "CT-7436b67e9a5e3caaa7fd2244"]}
+{"example_id": "SYN-EVAL-ENEN-079", "ranked_song_ids": ["CT-5c027b5fa89ab759e64b4038", "CT-05758cc928ef37be8bc8d1f9", "CT-4790d22d1a4acd7c92ababb0"]}
+{"example_id": "SYN-EVAL-ENEN-080", "ranked_song_ids": ["CT-5c027b5fa89ab759e64b4038", "CT-a2122083b4503ad5c39f4171"]}
+{"example_id": "SYN-EVAL-ENEN-081", "ranked_song_ids": ["CT-f9f36ecdb5fa60a2b83f4847", "CT-a2122083b4503ad5c39f4171"]}
+{"example_id": "SYN-EVAL-ENEN-082", "ranked_song_ids": ["CT-f9f36ecdb5fa60a2b83f4847"]}
+{"example_id": "SYN-EVAL-ENEN-083", "ranked_song_ids": ["CT-f301895060bf199640472432", "CT-46218fd55aa92fb9431c6a2f", "CT-7436b67e9a5e3caaa7fd2244"]}
+{"example_id": "SYN-EVAL-ENEN-084", "ranked_song_ids": ["CT-f301895060bf199640472432", "CT-a2122083b4503ad5c39f4171"]}
+{"example_id": "SYN-EVAL-ENEN-085", "ranked_song_ids": ["CT-ec56833a7392c5d3b20534fa", "CT-084d0589f99207cd6cf6e030"]}
+{"example_id": "SYN-EVAL-ENEN-086", "ranked_song_ids": ["CT-ec56833a7392c5d3b20534fa", "CT-084d0589f99207cd6cf6e030"]}
+{"example_id": "SYN-EVAL-ENEN-087", "ranked_song_ids": []}
+{"example_id": "SYN-EVAL-ENEN-088", "ranked_song_ids": ["CT-f5e472a35fbc6b97c97bec95", "CT-ceba15972596c80142e9a17d", "CT-a2122083b4503ad5c39f4171", "CT-cf2866a5912f3a2734725224"]}
+{"example_id": "SYN-EVAL-ENEN-089", "ranked_song_ids": ["CT-5866a737730de429f6b64306"]}
+{"example_id": "SYN-EVAL-ENEN-090", "ranked_song_ids": ["CT-5866a737730de429f6b64306", "CT-46218fd55aa92fb9431c6a2f"]}
+{"example_id": "SYN-EVAL-ENEN-091", "ranked_song_ids": ["CT-9dd5fb4b90f23b3d11c27189", "CT-2cf6ef74829e79db9781290f", "CT-7436b67e9a5e3caaa7fd2244"]}
+{"example_id": "SYN-EVAL-ENEN-092", "ranked_song_ids": ["CT-2cf6ef74829e79db9781290f", "CT-a2122083b4503ad5c39f4171"]}
+{"example_id": "SYN-EVAL-ENEN-093", "ranked_song_ids": ["CT-4d8dfddd4417455416f2276b"]}
+{"example_id": "SYN-EVAL-ENEN-094", "ranked_song_ids": ["CT-4d8dfddd4417455416f2276b", "CT-04ab1e37e44ac40e6035294e"]}
+{"example_id": "SYN-EVAL-ENEN-095", "ranked_song_ids": ["CT-46218fd55aa92fb9431c6a2f", "CT-7436b67e9a5e3caaa7fd2244"]}
+{"example_id": "SYN-EVAL-ENEN-096", "ranked_song_ids": ["CT-0c388ab8d7face590546b171"]}
+{"example_id": "SYN-EVAL-ENEN-097", "ranked_song_ids": ["CT-a2122083b4503ad5c39f4171", "CT-dc09fa4a4d9192717f1767e7"]}
+{"example_id": "SYN-EVAL-ENEN-098", "ranked_song_ids": ["CT-a2122083b4503ad5c39f4171", "CT-9dd5fb4b90f23b3d11c27189"]}
+{"example_id": "SYN-EVAL-ENEN-099", "ranked_song_ids": ["CT-7436b67e9a5e3caaa7fd2244"]}
+{"example_id": "SYN-EVAL-ENEN-100", "ranked_song_ids": ["CT-75e9fbb7fe99912a8a024978", "CT-a2122083b4503ad5c39f4171"]}
+{"example_id": "SYN-EVAL-ENES-001", "ranked_song_ids": ["CT-7498b71e63cf07e345ffbae3", "CT-200c1556fdf3fceb03fcf631", "CT-a2122083b4503ad5c39f4171"]}
+{"example_id": "SYN-EVAL-ENES-002", "ranked_song_ids": ["CT-7498b71e63cf07e345ffbae3", "CT-200c1556fdf3fceb03fcf631"]}
+{"example_id": "SYN-EVAL-ENES-003", "ranked_song_ids": ["CT-200c1556fdf3fceb03fcf631", "CT-46218fd55aa92fb9431c6a2f", "CT-7436b67e9a5e3caaa7fd2244"]}
+{"example_id": "SYN-EVAL-ENES-004", "ranked_song_ids": ["CT-ec70ba80e2f2faf6e63c3c25", "CT-a2122083b4503ad5c39f4171"]}
+{"example_id": "SYN-EVAL-ENES-005", "ranked_song_ids": ["CT-ec70ba80e2f2faf6e63c3c25", "CT-a2122083b4503ad5c39f4171"]}
+{"example_id": "SYN-EVAL-ENES-006", "ranked_song_ids": ["CT-ec70ba80e2f2faf6e63c3c25"]}
+{"example_id": "SYN-EVAL-ENES-007", "ranked_song_ids": ["CT-67fddcd14e0834d19cb123d1", "CT-a2122083b4503ad5c39f4171", "CT-7721e36faf8ccc82f178fd8e"]}
+{"example_id": "SYN-EVAL-ENES-008", "ranked_song_ids": ["CT-7721e36faf8ccc82f178fd8e", "CT-67fddcd14e0834d19cb123d1", "CT-a2122083b4503ad5c39f4171"]}
+{"example_id": "SYN-EVAL-ENES-009", "ranked_song_ids": ["CT-7721e36faf8ccc82f178fd8e", "CT-67fddcd14e0834d19cb123d1", "CT-a2122083b4503ad5c39f4171"]}
+{"example_id": "SYN-EVAL-ENES-010", "ranked_song_ids": ["CT-678d7e8068fbf47283f55d19"]}
+{"example_id": "SYN-EVAL-ENES-011", "ranked_song_ids": ["CT-678d7e8068fbf47283f55d19", "CT-7436b67e9a5e3caaa7fd2244"]}
+{"example_id": "SYN-EVAL-ENES-012", "ranked_song_ids": ["CT-678d7e8068fbf47283f55d19", "CT-a2122083b4503ad5c39f4171"]}
+{"example_id": "SYN-EVAL-ENES-013", "ranked_song_ids": ["CT-6151fdd8a4b4dcca47801141", "CT-e4ad038cd062ffd5993613c0", "CT-a2122083b4503ad5c39f4171", "CT-46218fd55aa92fb9431c6a2f", "CT-8e93691d15b2ed723865b066"]}
+{"example_id": "SYN-EVAL-ENES-014", "ranked_song_ids": ["CT-6151fdd8a4b4dcca47801141", "CT-e4ad038cd062ffd5993613c0", "CT-9dd5fb4b90f23b3d11c27189"]}
+{"example_id": "SYN-EVAL-ENES-015", "ranked_song_ids": ["CT-e4ad038cd062ffd5993613c0", "CT-4f47761f6836a81155f646b2", "CT-9dd5fb4b90f23b3d11c27189", "CT-46218fd55aa92fb9431c6a2f", "CT-8e93691d15b2ed723865b066"]}
+{"example_id": "SYN-EVAL-ENES-016", "ranked_song_ids": ["CT-79092b5d4b3dac9628da0a56", "CT-fb3827ae29b94d796fa78da8", "CT-a2122083b4503ad5c39f4171"]}
+{"example_id": "SYN-EVAL-ENES-017", "ranked_song_ids": ["CT-79092b5d4b3dac9628da0a56", "CT-fb3827ae29b94d796fa78da8"]}
+{"example_id": "SYN-EVAL-ENES-018", "ranked_song_ids": ["CT-79092b5d4b3dac9628da0a56"]}
+{"example_id": "SYN-EVAL-ENES-019", "ranked_song_ids": ["CT-1f2b15ecb7fb5bd6876cdb76", "CT-a67a24b966aac99de5d972dd", "CT-12bedd5dbf9671ad81b2b4e4", "CT-43f142790abfa5c11c1fbd19"]}
+{"example_id": "SYN-EVAL-ENES-020", "ranked_song_ids": ["CT-1f2b15ecb7fb5bd6876cdb76", "CT-a2122083b4503ad5c39f4171", "CT-a67a24b966aac99de5d972dd"]}
+{"example_id": "SYN-EVAL-ENES-021", "ranked_song_ids": ["CT-1f2b15ecb7fb5bd6876cdb76", "CT-a2122083b4503ad5c39f4171", "CT-a67a24b966aac99de5d972dd"]}
+{"example_id": "SYN-EVAL-ENES-022", "ranked_song_ids": ["CT-d5d50cecd4b9724553a6d9bd"]}
+{"example_id": "SYN-EVAL-ENES-023", "ranked_song_ids": ["CT-d5d50cecd4b9724553a6d9bd", "CT-eef7ce5437a9f4a0f238d4dc", "CT-43f142790abfa5c11c1fbd19", "CT-8e93691d15b2ed723865b066"]}
+{"example_id": "SYN-EVAL-ENES-024", "ranked_song_ids": ["CT-d5d50cecd4b9724553a6d9bd", "CT-a2122083b4503ad5c39f4171", "CT-8e93691d15b2ed723865b066"]}
+{"example_id": "SYN-EVAL-ENES-025", "ranked_song_ids": ["CT-7c8a99690489c606e245f3f4", "CT-a2122083b4503ad5c39f4171"]}
+{"example_id": "SYN-EVAL-ENES-026", "ranked_song_ids": ["CT-7c8a99690489c606e245f3f4", "CT-7436b67e9a5e3caaa7fd2244"]}
+{"example_id": "SYN-EVAL-ENES-027", "ranked_song_ids": ["CT-7c8a99690489c606e245f3f4", "CT-46218fd55aa92fb9431c6a2f"]}
+{"example_id": "SYN-EVAL-ENES-028", "ranked_song_ids": ["CT-b465ef307724d0464b002e36", "CT-43ecc104f8d6997974703f7b", "CT-a2122083b4503ad5c39f4171"]}
+{"example_id": "SYN-EVAL-ENES-029", "ranked_song_ids": ["CT-b465ef307724d0464b002e36", "CT-43ecc104f8d6997974703f7b"]}
+{"example_id": "SYN-EVAL-ENES-030", "ranked_song_ids": ["CT-b465ef307724d0464b002e36", "CT-43ecc104f8d6997974703f7b"]}
+{"example_id": "SYN-EVAL-ENES-031", "ranked_song_ids": ["CT-fb3827ae29b94d796fa78da8", "CT-7436b67e9a5e3caaa7fd2244"]}
+{"example_id": "SYN-EVAL-ENES-032", "ranked_song_ids": ["CT-547cdc55425b1d42d09b3a5c", "CT-fb3827ae29b94d796fa78da8", "CT-4c3e8f661971bfed211b100e"]}
+{"example_id": "SYN-EVAL-ENES-033", "ranked_song_ids": ["CT-547cdc55425b1d42d09b3a5c", "CT-fb3827ae29b94d796fa78da8", "CT-a2122083b4503ad5c39f4171", "CT-7436b67e9a5e3caaa7fd2244"]}
+{"example_id": "SYN-EVAL-ENES-034", "ranked_song_ids": ["CT-0c75507cef1e25032c135c0f"]}
+{"example_id": "SYN-EVAL-ENES-035", "ranked_song_ids": ["CT-0c75507cef1e25032c135c0f", "CT-7436b67e9a5e3caaa7fd2244"]}
+{"example_id": "SYN-EVAL-ENES-036", "ranked_song_ids": ["CT-0c75507cef1e25032c135c0f", "CT-a2122083b4503ad5c39f4171"]}
+{"example_id": "SYN-EVAL-ENES-037", "ranked_song_ids": ["CT-b91d2d982671b17d0f77aa54", "CT-a2122083b4503ad5c39f4171"]}
+{"example_id": "SYN-EVAL-ENES-038", "ranked_song_ids": ["CT-b91d2d982671b17d0f77aa54", "CT-04ab1e37e44ac40e6035294e"]}
+{"example_id": "SYN-EVAL-ENES-039", "ranked_song_ids": ["CT-b91d2d982671b17d0f77aa54", "CT-43f142790abfa5c11c1fbd19"]}
+{"example_id": "SYN-EVAL-ENES-040", "ranked_song_ids": ["CT-89655e70b1015289eb132c54", "CT-a2122083b4503ad5c39f4171", "CT-46218fd55aa92fb9431c6a2f"]}
+{"example_id": "SYN-EVAL-ENES-041", "ranked_song_ids": ["CT-89655e70b1015289eb132c54", "CT-a2122083b4503ad5c39f4171"]}
+{"example_id": "SYN-EVAL-ENES-042", "ranked_song_ids": ["CT-89655e70b1015289eb132c54", "CT-9dd5fb4b90f23b3d11c27189"]}
+{"example_id": "SYN-EVAL-ENES-043", "ranked_song_ids": ["CT-7adc25f85b0074c368fb568d", "CT-8e93691d15b2ed723865b066"]}
+{"example_id": "SYN-EVAL-ENES-044", "ranked_song_ids": ["CT-2a35855a727ada9636a5f832", "CT-a2122083b4503ad5c39f4171", "CT-45b4d6713851e12ed0c574fc", "CT-8e93691d15b2ed723865b066"]}
+{"example_id": "SYN-EVAL-ENES-045", "ranked_song_ids": ["CT-2a35855a727ada9636a5f832", "CT-a2122083b4503ad5c39f4171", "CT-45b4d6713851e12ed0c574fc", "CT-46218fd55aa92fb9431c6a2f", "CT-8e93691d15b2ed723865b066"]}
+{"example_id": "SYN-EVAL-ENES-046", "ranked_song_ids": ["CT-881db5ec5a07cef899526eb1", "CT-7a158685c6c32be8351d6848", "CT-d2314b773cd28129ff92706a", "CT-12bedd5dbf9671ad81b2b4e4"]}
+{"example_id": "SYN-EVAL-ENES-047", "ranked_song_ids": ["CT-d2314b773cd28129ff92706a", "CT-46218fd55aa92fb9431c6a2f", "CT-7436b67e9a5e3caaa7fd2244"]}
+{"example_id": "SYN-EVAL-ENES-048", "ranked_song_ids": ["CT-881db5ec5a07cef899526eb1", "CT-a2122083b4503ad5c39f4171", "CT-7a158685c6c32be8351d6848", "CT-d2314b773cd28129ff92706a"]}
+{"example_id": "SYN-EVAL-ENES-049", "ranked_song_ids": ["CT-b671e81b94619c40e70aa52d"]}
+{"example_id": "SYN-EVAL-ENES-050", "ranked_song_ids": ["CT-b671e81b94619c40e70aa52d"]}
+{"example_id": "SYN-EVAL-ENES-051", "ranked_song_ids": ["CT-eef7ce5437a9f4a0f238d4dc"]}
+{"example_id": "SYN-EVAL-ENES-052", "ranked_song_ids": ["CT-ac02ef3e61930c7a0bd9cccd", "CT-a2122083b4503ad5c39f4171", "CT-f018b6c073ceccb507db1996"]}
+{"example_id": "SYN-EVAL-ENES-053", "ranked_song_ids": ["CT-ac02ef3e61930c7a0bd9cccd", "CT-f018b6c073ceccb507db1996"]}
+{"example_id": "SYN-EVAL-ENES-054", "ranked_song_ids": ["CT-ac02ef3e61930c7a0bd9cccd", "CT-f018b6c073ceccb507db1996", "CT-46218fd55aa92fb9431c6a2f", "CT-7436b67e9a5e3caaa7fd2244"]}
+{"example_id": "SYN-EVAL-ENES-055", "ranked_song_ids": []}
+{"example_id": "SYN-EVAL-ENES-056", "ranked_song_ids": ["CT-f2b729d64e0a34247ceafc24", "CT-a2122083b4503ad5c39f4171", "CT-423e573ff309a8cbb98a788d"]}
+{"example_id": "SYN-EVAL-ENES-057", "ranked_song_ids": ["CT-f2b729d64e0a34247ceafc24", "CT-a2122083b4503ad5c39f4171", "CT-423e573ff309a8cbb98a788d"]}
+{"example_id": "SYN-EVAL-ENES-058", "ranked_song_ids": ["CT-772cec4b8ea6551bcd428fda"]}
+{"example_id": "SYN-EVAL-ENES-059", "ranked_song_ids": ["CT-7436b67e9a5e3caaa7fd2244"]}
+{"example_id": "SYN-EVAL-ENES-060", "ranked_song_ids": ["CT-772cec4b8ea6551bcd428fda", "CT-a2122083b4503ad5c39f4171", "CT-46218fd55aa92fb9431c6a2f"]}
+{"example_id": "SYN-EVAL-ENES-061", "ranked_song_ids": ["CT-8092516ed0a0cd7a643a73e1", "CT-a2122083b4503ad5c39f4171"]}
+{"example_id": "SYN-EVAL-ENES-062", "ranked_song_ids": ["CT-8092516ed0a0cd7a643a73e1"]}
+{"example_id": "SYN-EVAL-ENES-063", "ranked_song_ids": ["CT-2be8676c5823de701018d2ba", "CT-c58413f0223161c97f0f1311", "CT-5050f1172d4cb6f4106ed2ba", "CT-43f142790abfa5c11c1fbd19"]}
+{"example_id": "SYN-EVAL-ENES-064", "ranked_song_ids": ["CT-5050f1172d4cb6f4106ed2ba", "CT-2be8676c5823de701018d2ba", "CT-c58413f0223161c97f0f1311"]}
+{"example_id": "SYN-EVAL-ENES-065", "ranked_song_ids": ["CT-4c61e77191d1aa276a5dc3fd", "CT-8e93691d15b2ed723865b066"]}
+{"example_id": "SYN-EVAL-ENES-066", "ranked_song_ids": ["CT-4c61e77191d1aa276a5dc3fd"]}
+{"example_id": "SYN-EVAL-ENES-067", "ranked_song_ids": ["CT-e0ec8b9fa16c11f7486ff028", "CT-9b367e5e436bb6c4aaed010a", "CT-4790d22d1a4acd7c92ababb0", "CT-7dd406d842e9c1e071eeed0d", "CT-6757c6fe33fa0fe5f4f3fa86", "CT-46218fd55aa92fb9431c6a2f", "CT-7436b67e9a5e3caaa7fd2244"]}
+{"example_id": "SYN-EVAL-ENES-068", "ranked_song_ids": ["CT-b86eb18aee65755cfd438d79", "CT-e0ec8b9fa16c11f7486ff028", "CT-9b367e5e436bb6c4aaed010a", "CT-6757c6fe33fa0fe5f4f3fa86", "CT-39adde0a9a906e6bff5e2f3c", "CT-7dd406d842e9c1e071eeed0d"]}
+{"example_id": "SYN-EVAL-ENES-069", "ranked_song_ids": ["CT-08aaf4e32ed4e1dbb81d878b", "CT-a2122083b4503ad5c39f4171"]}
+{"example_id": "SYN-EVAL-ENES-070", "ranked_song_ids": ["CT-08aaf4e32ed4e1dbb81d878b"]}
+{"example_id": "SYN-EVAL-ENES-071", "ranked_song_ids": []}
+{"example_id": "SYN-EVAL-ENES-072", "ranked_song_ids": ["CT-346376aabd2e3b7448912e74", "CT-a2122083b4503ad5c39f4171"]}
+{"example_id": "SYN-EVAL-ENES-073", "ranked_song_ids": ["CT-44cedab5ae6e7ab0ec84f3e8", "CT-a2122083b4503ad5c39f4171"]}
+{"example_id": "SYN-EVAL-ENES-074", "ranked_song_ids": ["CT-44cedab5ae6e7ab0ec84f3e8"]}
+{"example_id": "SYN-EVAL-ENES-075", "ranked_song_ids": ["CT-a4b0b9db82756a9399f31b0a", "CT-46218fd55aa92fb9431c6a2f"]}
+{"example_id": "SYN-EVAL-ENES-076", "ranked_song_ids": ["CT-48b6198c8bc2587cb540f6a6", "CT-a2122083b4503ad5c39f4171"]}
+{"example_id": "SYN-EVAL-ENES-077", "ranked_song_ids": ["CT-19d229648ebc0964a394e271", "CT-04ab1e37e44ac40e6035294e"]}
+{"example_id": "SYN-EVAL-ENES-078", "ranked_song_ids": ["CT-19d229648ebc0964a394e271", "CT-12bedd5dbf9671ad81b2b4e4"]}
+{"example_id": "SYN-EVAL-ENES-079", "ranked_song_ids": ["CT-a2563c73a8f1e4e64c511441", "CT-fb3827ae29b94d796fa78da8", "CT-7adc25f85b0074c368fb568d", "CT-12bedd5dbf9671ad81b2b4e4"]}
+{"example_id": "SYN-EVAL-ENES-080", "ranked_song_ids": ["CT-a2563c73a8f1e4e64c511441", "CT-fb3827ae29b94d796fa78da8", "CT-a2122083b4503ad5c39f4171", "CT-12bedd5dbf9671ad81b2b4e4"]}
+{"example_id": "SYN-EVAL-ENES-081", "ranked_song_ids": ["CT-fbb0dcdcefd054a9a276b23d", "CT-a2122083b4503ad5c39f4171", "CT-46218fd55aa92fb9431c6a2f"]}
+{"example_id": "SYN-EVAL-ENES-082", "ranked_song_ids": ["CT-fbb0dcdcefd054a9a276b23d"]}
+{"example_id": "SYN-EVAL-ENES-083", "ranked_song_ids": ["CT-51a0d8d01a897a4487ff88ef", "CT-46218fd55aa92fb9431c6a2f", "CT-7436b67e9a5e3caaa7fd2244", "CT-8e93691d15b2ed723865b066", "CT-9b54c8721e8ed1bd7f81bfaf"]}
+{"example_id": "SYN-EVAL-ENES-084", "ranked_song_ids": ["CT-51a0d8d01a897a4487ff88ef", "CT-8e93691d15b2ed723865b066", "CT-9b54c8721e8ed1bd7f81bfaf"]}
+{"example_id": "SYN-EVAL-ENES-085", "ranked_song_ids": ["CT-c1bdeed01fe233e58eaba260"]}
+{"example_id": "SYN-EVAL-ENES-086", "ranked_song_ids": ["CT-c1bdeed01fe233e58eaba260", "CT-46218fd55aa92fb9431c6a2f"]}
+{"example_id": "SYN-EVAL-ENES-087", "ranked_song_ids": ["CT-43ecc104f8d6997974703f7b", "CT-7436b67e9a5e3caaa7fd2244"]}
+{"example_id": "SYN-EVAL-ENES-088", "ranked_song_ids": ["CT-cb80772cc088e3c8bf8b2732", "CT-43ecc104f8d6997974703f7b", "CT-a2122083b4503ad5c39f4171"]}
+{"example_id": "SYN-EVAL-ENES-089", "ranked_song_ids": ["CT-94bfab10fc111026fa8c7441", "CT-fb3827ae29b94d796fa78da8", "CT-a2122083b4503ad5c39f4171"]}
+{"example_id": "SYN-EVAL-ENES-090", "ranked_song_ids": ["CT-94bfab10fc111026fa8c7441"]}
+{"example_id": "SYN-EVAL-ENES-091", "ranked_song_ids": ["CT-99a064fd25b4479fe9e36cbf", "CT-7436b67e9a5e3caaa7fd2244"]}
+{"example_id": "SYN-EVAL-ENES-092", "ranked_song_ids": ["CT-99a064fd25b4479fe9e36cbf", "CT-a2122083b4503ad5c39f4171"]}
+{"example_id": "SYN-EVAL-ENES-093", "ranked_song_ids": ["CT-3ebbc7943bdf0a6cdf884b38", "CT-45b4d6713851e12ed0c574fc", "CT-12bedd5dbf9671ad81b2b4e4"]}
+{"example_id": "SYN-EVAL-ENES-094", "ranked_song_ids": ["CT-3ebbc7943bdf0a6cdf884b38", "CT-45b4d6713851e12ed0c574fc", "CT-12bedd5dbf9671ad81b2b4e4"]}
+{"example_id": "SYN-EVAL-ENES-095", "ranked_song_ids": ["CT-0f887eb976321af598f12de7", "CT-e8f0ecf7029c07bc7377767c", "CT-7adc25f85b0074c368fb568d"]}
+{"example_id": "SYN-EVAL-ENES-096", "ranked_song_ids": ["CT-0f887eb976321af598f12de7", "CT-a2122083b4503ad5c39f4171", "CT-e8f0ecf7029c07bc7377767c"]}
+{"example_id": "SYN-EVAL-ENES-097", "ranked_song_ids": ["CT-d2d16d31fcf112839d86bed4", "CT-377dce0c03674d3cf7f1469a"]}
+{"example_id": "SYN-EVAL-ENES-098", "ranked_song_ids": ["CT-d2d16d31fcf112839d86bed4", "CT-377dce0c03674d3cf7f1469a", "CT-5ef24d53a719f1f17e4bb66b", "CT-89fc5d0462f07d6c1c6a97bf"]}
+{"example_id": "SYN-EVAL-ENES-099", "ranked_song_ids": []}
+{"example_id": "SYN-EVAL-ENES-100", "ranked_song_ids": ["CT-9d4ff918d550c0ffe4b51f96", "CT-a2122083b4503ad5c39f4171", "CT-46218fd55aa92fb9431c6a2f"]}
+{"example_id": "SYN-EVAL-ESES-001", "ranked_song_ids": ["CT-7498b71e63cf07e345ffbae3", "CT-200c1556fdf3fceb03fcf631"]}
+{"example_id": "SYN-EVAL-ESES-002", "ranked_song_ids": ["CT-7498b71e63cf07e345ffbae3", "CT-200c1556fdf3fceb03fcf631"]}
+{"example_id": "SYN-EVAL-ESES-003", "ranked_song_ids": ["CT-200c1556fdf3fceb03fcf631"]}
+{"example_id": "SYN-EVAL-ESES-004", "ranked_song_ids": ["CT-ec70ba80e2f2faf6e63c3c25", "CT-7adc25f85b0074c368fb568d", "CT-5f1c21aeb830098cfbb3a1a2"]}
+{"example_id": "SYN-EVAL-ESES-005", "ranked_song_ids": ["CT-ec70ba80e2f2faf6e63c3c25", "CT-5f1c21aeb830098cfbb3a1a2"]}
+{"example_id": "SYN-EVAL-ESES-006", "ranked_song_ids": ["CT-ec70ba80e2f2faf6e63c3c25", "CT-9fcca14992d0b2236f1aeb5d"]}
+{"example_id": "SYN-EVAL-ESES-007", "ranked_song_ids": ["CT-67fddcd14e0834d19cb123d1", "CT-7721e36faf8ccc82f178fd8e", "CT-084d0589f99207cd6cf6e030"]}
+{"example_id": "SYN-EVAL-ESES-008", "ranked_song_ids": ["CT-7721e36faf8ccc82f178fd8e", "CT-67fddcd14e0834d19cb123d1"]}
+{"example_id": "SYN-EVAL-ESES-009", "ranked_song_ids": ["CT-7721e36faf8ccc82f178fd8e", "CT-67fddcd14e0834d19cb123d1"]}
+{"example_id": "SYN-EVAL-ESES-010", "ranked_song_ids": ["CT-678d7e8068fbf47283f55d19"]}
+{"example_id": "SYN-EVAL-ESES-011", "ranked_song_ids": ["CT-e4ad038cd062ffd5993613c0", "CT-678d7e8068fbf47283f55d19", "CT-5f1c21aeb830098cfbb3a1a2"]}
+{"example_id": "SYN-EVAL-ESES-012", "ranked_song_ids": ["CT-678d7e8068fbf47283f55d19", "CT-5f1c21aeb830098cfbb3a1a2"]}
+{"example_id": "SYN-EVAL-ESES-013", "ranked_song_ids": ["CT-6151fdd8a4b4dcca47801141", "CT-e4ad038cd062ffd5993613c0", "CT-8e93691d15b2ed723865b066"]}
+{"example_id": "SYN-EVAL-ESES-014", "ranked_song_ids": ["CT-6151fdd8a4b4dcca47801141", "CT-e4ad038cd062ffd5993613c0", "CT-9fcca14992d0b2236f1aeb5d"]}
+{"example_id": "SYN-EVAL-ESES-015", "ranked_song_ids": ["CT-e4ad038cd062ffd5993613c0", "CT-6151fdd8a4b4dcca47801141", "CT-8e93691d15b2ed723865b066"]}
+{"example_id": "SYN-EVAL-ESES-016", "ranked_song_ids": ["CT-79092b5d4b3dac9628da0a56", "CT-fb3827ae29b94d796fa78da8"]}
+{"example_id": "SYN-EVAL-ESES-017", "ranked_song_ids": ["CT-79092b5d4b3dac9628da0a56", "CT-fb3827ae29b94d796fa78da8"]}
+{"example_id": "SYN-EVAL-ESES-018", "ranked_song_ids": ["CT-79092b5d4b3dac9628da0a56"]}
+{"example_id": "SYN-EVAL-ESES-019", "ranked_song_ids": ["CT-be0d410583d8839d4ffce4e5", "CT-a67a24b966aac99de5d972dd"]}
+{"example_id": "SYN-EVAL-ESES-020", "ranked_song_ids": ["CT-1f2b15ecb7fb5bd6876cdb76", "CT-ac02ef3e61930c7a0bd9cccd", "CT-a67a24b966aac99de5d972dd"]}
+{"example_id": "SYN-EVAL-ESES-021", "ranked_song_ids": ["CT-1f2b15ecb7fb5bd6876cdb76", "CT-a67a24b966aac99de5d972dd"]}
+{"example_id": "SYN-EVAL-ESES-022", "ranked_song_ids": ["CT-d5d50cecd4b9724553a6d9bd"]}
+{"example_id": "SYN-EVAL-ESES-023", "ranked_song_ids": ["CT-d5d50cecd4b9724553a6d9bd", "CT-8e93691d15b2ed723865b066"]}
+{"example_id": "SYN-EVAL-ESES-024", "ranked_song_ids": ["CT-d5d50cecd4b9724553a6d9bd", "CT-8e93691d15b2ed723865b066"]}
+{"example_id": "SYN-EVAL-ESES-025", "ranked_song_ids": ["CT-7c8a99690489c606e245f3f4"]}
+{"example_id": "SYN-EVAL-ESES-026", "ranked_song_ids": ["CT-7c8a99690489c606e245f3f4"]}
+{"example_id": "SYN-EVAL-ESES-027", "ranked_song_ids": ["CT-7c8a99690489c606e245f3f4", "CT-e4ad038cd062ffd5993613c0"]}
+{"example_id": "SYN-EVAL-ESES-028", "ranked_song_ids": ["CT-b465ef307724d0464b002e36", "CT-43ecc104f8d6997974703f7b", "CT-1f0a4179cd18da4b1e87eafe", "CT-e4ad038cd062ffd5993613c0", "CT-5f1c21aeb830098cfbb3a1a2"]}
+{"example_id": "SYN-EVAL-ESES-029", "ranked_song_ids": ["CT-b465ef307724d0464b002e36", "CT-43ecc104f8d6997974703f7b", "CT-7adc25f85b0074c368fb568d", "CT-5f1c21aeb830098cfbb3a1a2"]}
+{"example_id": "SYN-EVAL-ESES-030", "ranked_song_ids": ["CT-b465ef307724d0464b002e36", "CT-43ecc104f8d6997974703f7b", "CT-e4ad038cd062ffd5993613c0"]}
+{"example_id": "SYN-EVAL-ESES-031", "ranked_song_ids": ["CT-fb3827ae29b94d796fa78da8", "CT-547cdc55425b1d42d09b3a5c"]}
+{"example_id": "SYN-EVAL-ESES-032", "ranked_song_ids": ["CT-547cdc55425b1d42d09b3a5c", "CT-fb3827ae29b94d796fa78da8"]}
+{"example_id": "SYN-EVAL-ESES-033", "ranked_song_ids": ["CT-547cdc55425b1d42d09b3a5c", "CT-825d78369da4b4bcdea008eb", "CT-fb3827ae29b94d796fa78da8"]}
+{"example_id": "SYN-EVAL-ESES-034", "ranked_song_ids": ["CT-0c75507cef1e25032c135c0f", "CT-7adc25f85b0074c368fb568d"]}
+{"example_id": "SYN-EVAL-ESES-035", "ranked_song_ids": ["CT-71b5e20f53a1ca3dc6506b65"]}
+{"example_id": "SYN-EVAL-ESES-036", "ranked_song_ids": ["CT-0c75507cef1e25032c135c0f"]}
+{"example_id": "SYN-EVAL-ESES-037", "ranked_song_ids": ["CT-b91d2d982671b17d0f77aa54"]}
+{"example_id": "SYN-EVAL-ESES-038", "ranked_song_ids": ["CT-b91d2d982671b17d0f77aa54", "CT-9fcca14992d0b2236f1aeb5d"]}
+{"example_id": "SYN-EVAL-ESES-039", "ranked_song_ids": ["CT-e4ad038cd062ffd5993613c0", "CT-b91d2d982671b17d0f77aa54"]}
+{"example_id": "SYN-EVAL-ESES-040", "ranked_song_ids": ["CT-89655e70b1015289eb132c54"]}
+{"example_id": "SYN-EVAL-ESES-041", "ranked_song_ids": ["CT-89655e70b1015289eb132c54"]}
+{"example_id": "SYN-EVAL-ESES-042", "ranked_song_ids": ["CT-89655e70b1015289eb132c54", "CT-45b4d6713851e12ed0c574fc"]}
+{"example_id": "SYN-EVAL-ESES-043", "ranked_song_ids": ["CT-8e93691d15b2ed723865b066"]}
+{"example_id": "SYN-EVAL-ESES-044", "ranked_song_ids": ["CT-2a35855a727ada9636a5f832", "CT-45b4d6713851e12ed0c574fc", "CT-8e93691d15b2ed723865b066"]}
+{"example_id": "SYN-EVAL-ESES-045", "ranked_song_ids": ["CT-2a35855a727ada9636a5f832", "CT-45b4d6713851e12ed0c574fc", "CT-8e93691d15b2ed723865b066"]}
+{"example_id": "SYN-EVAL-ESES-046", "ranked_song_ids": ["CT-881db5ec5a07cef899526eb1", "CT-7a158685c6c32be8351d6848", "CT-ac02ef3e61930c7a0bd9cccd", "CT-d2314b773cd28129ff92706a"]}
+{"example_id": "SYN-EVAL-ESES-047", "ranked_song_ids": ["CT-084d0589f99207cd6cf6e030"]}
+{"example_id": "SYN-EVAL-ESES-048", "ranked_song_ids": ["CT-084d0589f99207cd6cf6e030", "CT-7a158685c6c32be8351d6848"]}
+{"example_id": "SYN-EVAL-ESES-049", "ranked_song_ids": ["CT-b671e81b94619c40e70aa52d"]}
+{"example_id": "SYN-EVAL-ESES-050", "ranked_song_ids": ["CT-b671e81b94619c40e70aa52d"]}
+{"example_id": "SYN-EVAL-ESES-051", "ranked_song_ids": []}
+{"example_id": "SYN-EVAL-ESES-052", "ranked_song_ids": ["CT-ac02ef3e61930c7a0bd9cccd", "CT-f018b6c073ceccb507db1996"]}
+{"example_id": "SYN-EVAL-ESES-053", "ranked_song_ids": ["CT-ac02ef3e61930c7a0bd9cccd", "CT-f018b6c073ceccb507db1996"]}
+{"example_id": "SYN-EVAL-ESES-054", "ranked_song_ids": ["CT-ac02ef3e61930c7a0bd9cccd", "CT-f018b6c073ceccb507db1996"]}
+{"example_id": "SYN-EVAL-ESES-055", "ranked_song_ids": ["CT-e4ad038cd062ffd5993613c0", "CT-f2b729d64e0a34247ceafc24"]}
+{"example_id": "SYN-EVAL-ESES-056", "ranked_song_ids": ["CT-f2b729d64e0a34247ceafc24", "CT-7adc25f85b0074c368fb568d", "CT-423e573ff309a8cbb98a788d"]}
+{"example_id": "SYN-EVAL-ESES-057", "ranked_song_ids": ["CT-f2b729d64e0a34247ceafc24", "CT-423e573ff309a8cbb98a788d"]}
+{"example_id": "SYN-EVAL-ESES-058", "ranked_song_ids": ["CT-772cec4b8ea6551bcd428fda"]}
+{"example_id": "SYN-EVAL-ESES-059", "ranked_song_ids": ["CT-5f1c21aeb830098cfbb3a1a2"]}
+{"example_id": "SYN-EVAL-ESES-060", "ranked_song_ids": ["CT-772cec4b8ea6551bcd428fda", "CT-b71e4450ddce99fabac4a4da", "CT-5f1c21aeb830098cfbb3a1a2"]}
+{"example_id": "SYN-EVAL-ESES-061", "ranked_song_ids": ["CT-8092516ed0a0cd7a643a73e1"]}
+{"example_id": "SYN-EVAL-ESES-062", "ranked_song_ids": ["CT-8092516ed0a0cd7a643a73e1"]}
+{"example_id": "SYN-EVAL-ESES-063", "ranked_song_ids": ["CT-2be8676c5823de701018d2ba", "CT-c58413f0223161c97f0f1311", "CT-5050f1172d4cb6f4106ed2ba"]}
+{"example_id": "SYN-EVAL-ESES-064", "ranked_song_ids": ["CT-5050f1172d4cb6f4106ed2ba", "CT-2be8676c5823de701018d2ba", "CT-c58413f0223161c97f0f1311"]}
+{"example_id": "SYN-EVAL-ESES-065", "ranked_song_ids": ["CT-4c61e77191d1aa276a5dc3fd", "CT-8e93691d15b2ed723865b066"]}
+{"example_id": "SYN-EVAL-ESES-066", "ranked_song_ids": ["CT-4c61e77191d1aa276a5dc3fd", "CT-9fcca14992d0b2236f1aeb5d"]}
+{"example_id": "SYN-EVAL-ESES-067", "ranked_song_ids": ["CT-b86eb18aee65755cfd438d79", "CT-9b367e5e436bb6c4aaed010a", "CT-e0ec8b9fa16c11f7486ff028", "CT-6757c6fe33fa0fe5f4f3fa86"]}
+{"example_id": "SYN-EVAL-ESES-068", "ranked_song_ids": ["CT-b86eb18aee65755cfd438d79", "CT-9b367e5e436bb6c4aaed010a", "CT-e0ec8b9fa16c11f7486ff028", "CT-6757c6fe33fa0fe5f4f3fa86", "CT-39adde0a9a906e6bff5e2f3c", "CT-7dd406d842e9c1e071eeed0d"]}
+{"example_id": "SYN-EVAL-ESES-069", "ranked_song_ids": ["CT-08aaf4e32ed4e1dbb81d878b"]}
+{"example_id": "SYN-EVAL-ESES-070", "ranked_song_ids": ["CT-08aaf4e32ed4e1dbb81d878b"]}
+{"example_id": "SYN-EVAL-ESES-071", "ranked_song_ids": ["CT-346376aabd2e3b7448912e74"]}
+{"example_id": "SYN-EVAL-ESES-072", "ranked_song_ids": ["CT-346376aabd2e3b7448912e74", "CT-4c61e77191d1aa276a5dc3fd"]}
+{"example_id": "SYN-EVAL-ESES-073", "ranked_song_ids": ["CT-44cedab5ae6e7ab0ec84f3e8"]}
+{"example_id": "SYN-EVAL-ESES-074", "ranked_song_ids": ["CT-44cedab5ae6e7ab0ec84f3e8", "CT-e4ad038cd062ffd5993613c0"]}
+{"example_id": "SYN-EVAL-ESES-075", "ranked_song_ids": []}
+{"example_id": "SYN-EVAL-ESES-076", "ranked_song_ids": ["CT-48b6198c8bc2587cb540f6a6", "CT-ac02ef3e61930c7a0bd9cccd"]}
+{"example_id": "SYN-EVAL-ESES-077", "ranked_song_ids": ["CT-19d229648ebc0964a394e271", "CT-7adc25f85b0074c368fb568d"]}
+{"example_id": "SYN-EVAL-ESES-078", "ranked_song_ids": ["CT-19d229648ebc0964a394e271"]}
+{"example_id": "SYN-EVAL-ESES-079", "ranked_song_ids": ["CT-fb3827ae29b94d796fa78da8", "CT-a2563c73a8f1e4e64c511441", "CT-12bedd5dbf9671ad81b2b4e4"]}
+{"example_id": "SYN-EVAL-ESES-080", "ranked_song_ids": ["CT-a2563c73a8f1e4e64c511441", "CT-fb3827ae29b94d796fa78da8", "CT-12bedd5dbf9671ad81b2b4e4"]}
+{"example_id": "SYN-EVAL-ESES-081", "ranked_song_ids": ["CT-fbb0dcdcefd054a9a276b23d"]}
+{"example_id": "SYN-EVAL-ESES-082", "ranked_song_ids": ["CT-fbb0dcdcefd054a9a276b23d"]}
+{"example_id": "SYN-EVAL-ESES-083", "ranked_song_ids": ["CT-8e93691d15b2ed723865b066", "CT-9b54c8721e8ed1bd7f81bfaf"]}
+{"example_id": "SYN-EVAL-ESES-084", "ranked_song_ids": ["CT-51a0d8d01a897a4487ff88ef", "CT-9fcca14992d0b2236f1aeb5d", "CT-8e93691d15b2ed723865b066", "CT-9b54c8721e8ed1bd7f81bfaf"]}
+{"example_id": "SYN-EVAL-ESES-085", "ranked_song_ids": ["CT-c1bdeed01fe233e58eaba260", "CT-685519ea09b8f815c87efcb4"]}
+{"example_id": "SYN-EVAL-ESES-086", "ranked_song_ids": ["CT-c1bdeed01fe233e58eaba260"]}
+{"example_id": "SYN-EVAL-ESES-087", "ranked_song_ids": ["CT-43ecc104f8d6997974703f7b"]}
+{"example_id": "SYN-EVAL-ESES-088", "ranked_song_ids": ["CT-cb80772cc088e3c8bf8b2732", "CT-43ecc104f8d6997974703f7b"]}
+{"example_id": "SYN-EVAL-ESES-089", "ranked_song_ids": ["CT-94bfab10fc111026fa8c7441", "CT-fb3827ae29b94d796fa78da8", "CT-7adc25f85b0074c368fb568d"]}
+{"example_id": "SYN-EVAL-ESES-090", "ranked_song_ids": ["CT-94bfab10fc111026fa8c7441", "CT-9fcca14992d0b2236f1aeb5d"]}
+{"example_id": "SYN-EVAL-ESES-091", "ranked_song_ids": ["CT-99a064fd25b4479fe9e36cbf"]}
+{"example_id": "SYN-EVAL-ESES-092", "ranked_song_ids": ["CT-99a064fd25b4479fe9e36cbf", "CT-45b4d6713851e12ed0c574fc"]}
+{"example_id": "SYN-EVAL-ESES-093", "ranked_song_ids": ["CT-3ebbc7943bdf0a6cdf884b38", "CT-45b4d6713851e12ed0c574fc", "CT-12bedd5dbf9671ad81b2b4e4"]}
+{"example_id": "SYN-EVAL-ESES-094", "ranked_song_ids": ["CT-3ebbc7943bdf0a6cdf884b38", "CT-45b4d6713851e12ed0c574fc", "CT-12bedd5dbf9671ad81b2b4e4"]}
+{"example_id": "SYN-EVAL-ESES-095", "ranked_song_ids": ["CT-0f887eb976321af598f12de7", "CT-e8f0ecf7029c07bc7377767c", "CT-987305b2aac93311811e75bc"]}
+{"example_id": "SYN-EVAL-ESES-096", "ranked_song_ids": ["CT-0f887eb976321af598f12de7", "CT-e8f0ecf7029c07bc7377767c"]}
+{"example_id": "SYN-EVAL-ESES-097", "ranked_song_ids": ["CT-d2d16d31fcf112839d86bed4", "CT-377dce0c03674d3cf7f1469a"]}
+{"example_id": "SYN-EVAL-ESES-098", "ranked_song_ids": ["CT-d2d16d31fcf112839d86bed4", "CT-377dce0c03674d3cf7f1469a", "CT-4c61e77191d1aa276a5dc3fd"]}
+{"example_id": "SYN-EVAL-ESES-099", "ranked_song_ids": ["CT-e4ad038cd062ffd5993613c0"]}
+{"example_id": "SYN-EVAL-ESES-100", "ranked_song_ids": ["CT-9d4ff918d550c0ffe4b51f96"]}

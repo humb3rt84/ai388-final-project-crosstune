@@ -1,0 +1,10 @@
+method,condition,n,top1_hits,top5_hits,top1_accuracy,hit_at_5
+exact,EN_cmd_EN_title,96,71,71,0.7395833333333334,0.7395833333333334
+exact,EN_cmd_ES_title,100,69,69,0.69,0.69
+exact,ES_cmd_ES_title,100,68,68,0.68,0.68
+fuzzy,EN_cmd_EN_title,96,80,83,0.8333333333333334,0.8645833333333334
+fuzzy,EN_cmd_ES_title,100,85,87,0.85,0.87
+fuzzy,ES_cmd_ES_title,100,80,88,0.8,0.88
+multilingual-minilm,EN_cmd_EN_title,96,88,93,0.9166666666666666,0.96875
+multilingual-minilm,EN_cmd_ES_title,100,64,83,0.64,0.83
+multilingual-minilm,ES_cmd_ES_title,100,42,62,0.42,0.62

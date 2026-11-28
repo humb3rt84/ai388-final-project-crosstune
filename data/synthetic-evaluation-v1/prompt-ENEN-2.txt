@@ -1,0 +1,432 @@
+Generate synthetic music-retrieval request candidates.
+
+Use only the supplied catalog metadata. Do not retrieve or infer song facts,
+lyrics, moods, dates or album details. Do not imitate an existing benchmark.
+
+Conditions:
+- EN_cmd_EN_title: English command, English title.
+- EN_cmd_ES_title: English command, Spanish title left untranslated.
+- ES_cmd_ES_title: Spanish command, Spanish title left untranslated.
+
+Follow each slot's style:
+- full_title_with_artist: include the full title and artist.
+- full_title_without_artist: include the full title but omit the artist.
+- partial_title_with_artist: use an identifying title phrase and the artist.
+- light_text_variation_with_artist: keep the artist and recognizable title;
+  vary capitalization, punctuation or accents. Do not simulate speech/ASR.
+
+For every style, retain any remix, live, edit or other version qualifier
+needed to identify the supplied recording. Never translate song titles.
+Use varied, natural requests to play or find music. Avoid mechanical
+templates and repeated sentence openings. Do not add unrelated instructions.
+
+Return exactly one JSON object per slot, one physical line per object.
+No Markdown fences or explanatory text.
+Each object must contain exactly:
+example_id, query_text, condition, intended_song_id.
+Copy IDs and conditions exactly. Generate only query_text.
+The intended ID is a proposed answer, not an exhaustive gold answer set.
+
+SLOTS:
+[
+  {
+    "example_id": "SYN-EVAL-ENEN-051",
+    "condition": "EN_cmd_EN_title",
+    "style": "partial_title_with_artist",
+    "intended_song_id": "CT-b6de56d469715345a5eaa1cf",
+    "artist": "Imagine Dragons",
+    "title": "I Need a Minute"
+  },
+  {
+    "example_id": "SYN-EVAL-ENEN-052",
+    "condition": "EN_cmd_EN_title",
+    "style": "light_text_variation_with_artist",
+    "intended_song_id": "CT-5128782e6f44ef76743213c9",
+    "artist": "Ed Sheeran",
+    "title": "Rapture"
+  },
+  {
+    "example_id": "SYN-EVAL-ENEN-053",
+    "condition": "EN_cmd_EN_title",
+    "style": "full_title_with_artist",
+    "intended_song_id": "CT-5128782e6f44ef76743213c9",
+    "artist": "Ed Sheeran",
+    "title": "Rapture"
+  },
+  {
+    "example_id": "SYN-EVAL-ENEN-054",
+    "condition": "EN_cmd_EN_title",
+    "style": "full_title_without_artist",
+    "intended_song_id": "CT-5128782e6f44ef76743213c9",
+    "artist": "Ed Sheeran",
+    "title": "Rapture"
+  },
+  {
+    "example_id": "SYN-EVAL-ENEN-055",
+    "condition": "EN_cmd_EN_title",
+    "style": "partial_title_with_artist",
+    "intended_song_id": "CT-90fc4e6a35e85863a5139283",
+    "artist": "The Weeknd",
+    "title": "Starry Eyes (MIKE DEAN remix)"
+  },
+  {
+    "example_id": "SYN-EVAL-ENEN-056",
+    "condition": "EN_cmd_EN_title",
+    "style": "light_text_variation_with_artist",
+    "intended_song_id": "CT-90fc4e6a35e85863a5139283",
+    "artist": "The Weeknd",
+    "title": "Starry Eyes (MIKE DEAN remix)"
+  },
+  {
+    "example_id": "SYN-EVAL-ENEN-057",
+    "condition": "EN_cmd_EN_title",
+    "style": "full_title_with_artist",
+    "intended_song_id": "CT-90fc4e6a35e85863a5139283",
+    "artist": "The Weeknd",
+    "title": "Starry Eyes (MIKE DEAN remix)"
+  },
+  {
+    "example_id": "SYN-EVAL-ENEN-058",
+    "condition": "EN_cmd_EN_title",
+    "style": "full_title_without_artist",
+    "intended_song_id": "CT-70420d0fcef1c47377863418",
+    "artist": "Imagine Dragons",
+    "title": "Shots (Astrolith remix)"
+  },
+  {
+    "example_id": "SYN-EVAL-ENEN-059",
+    "condition": "EN_cmd_EN_title",
+    "style": "partial_title_with_artist",
+    "intended_song_id": "CT-70420d0fcef1c47377863418",
+    "artist": "Imagine Dragons",
+    "title": "Shots (Astrolith remix)"
+  },
+  {
+    "example_id": "SYN-EVAL-ENEN-060",
+    "condition": "EN_cmd_EN_title",
+    "style": "light_text_variation_with_artist",
+    "intended_song_id": "CT-70420d0fcef1c47377863418",
+    "artist": "Imagine Dragons",
+    "title": "Shots (Astrolith remix)"
+  },
+  {
+    "example_id": "SYN-EVAL-ENEN-061",
+    "condition": "EN_cmd_EN_title",
+    "style": "full_title_with_artist",
+    "intended_song_id": "CT-c131db01b44ec0eeed55652e",
+    "artist": "Dua Lipa",
+    "title": "Future Nostalgia (Joe Goddard remix)"
+  },
+  {
+    "example_id": "SYN-EVAL-ENEN-062",
+    "condition": "EN_cmd_EN_title",
+    "style": "full_title_without_artist",
+    "intended_song_id": "CT-c131db01b44ec0eeed55652e",
+    "artist": "Dua Lipa",
+    "title": "Future Nostalgia (Joe Goddard remix)"
+  },
+  {
+    "example_id": "SYN-EVAL-ENEN-063",
+    "condition": "EN_cmd_EN_title",
+    "style": "partial_title_with_artist",
+    "intended_song_id": "CT-cc35719b8c6c21411c11bee3",
+    "artist": "Taylor Swift",
+    "title": "SuperStar"
+  },
+  {
+    "example_id": "SYN-EVAL-ENEN-064",
+    "condition": "EN_cmd_EN_title",
+    "style": "light_text_variation_with_artist",
+    "intended_song_id": "CT-cc35719b8c6c21411c11bee3",
+    "artist": "Taylor Swift",
+    "title": "SuperStar"
+  },
+  {
+    "example_id": "SYN-EVAL-ENEN-065",
+    "condition": "EN_cmd_EN_title",
+    "style": "full_title_with_artist",
+    "intended_song_id": "CT-7e03fb1f98591c3c7b81b4e6",
+    "artist": "Taylor Swift",
+    "title": "You Are in Love"
+  },
+  {
+    "example_id": "SYN-EVAL-ENEN-066",
+    "condition": "EN_cmd_EN_title",
+    "style": "full_title_without_artist",
+    "intended_song_id": "CT-7e03fb1f98591c3c7b81b4e6",
+    "artist": "Taylor Swift",
+    "title": "You Are in Love"
+  },
+  {
+    "example_id": "SYN-EVAL-ENEN-067",
+    "condition": "EN_cmd_EN_title",
+    "style": "partial_title_with_artist",
+    "intended_song_id": "CT-c53a96ebafb337b9fcfa291f",
+    "artist": "Luis Fonsi",
+    "title": "Let It Snow"
+  },
+  {
+    "example_id": "SYN-EVAL-ENEN-068",
+    "condition": "EN_cmd_EN_title",
+    "style": "light_text_variation_with_artist",
+    "intended_song_id": "CT-c53a96ebafb337b9fcfa291f",
+    "artist": "Luis Fonsi",
+    "title": "Let It Snow"
+  },
+  {
+    "example_id": "SYN-EVAL-ENEN-069",
+    "condition": "EN_cmd_EN_title",
+    "style": "full_title_with_artist",
+    "intended_song_id": "CT-c07febad8e7adc7f0ada7d3b",
+    "artist": "Bruno Mars",
+    "title": "Risk It All"
+  },
+  {
+    "example_id": "SYN-EVAL-ENEN-070",
+    "condition": "EN_cmd_EN_title",
+    "style": "full_title_without_artist",
+    "intended_song_id": "CT-c07febad8e7adc7f0ada7d3b",
+    "artist": "Bruno Mars",
+    "title": "Risk It All"
+  },
+  {
+    "example_id": "SYN-EVAL-ENEN-071",
+    "condition": "EN_cmd_EN_title",
+    "style": "partial_title_with_artist",
+    "intended_song_id": "CT-2d983109c1e061f2adadef6c",
+    "artist": "Ed Sheeran",
+    "title": "Dive (live)"
+  },
+  {
+    "example_id": "SYN-EVAL-ENEN-072",
+    "condition": "EN_cmd_EN_title",
+    "style": "light_text_variation_with_artist",
+    "intended_song_id": "CT-2d983109c1e061f2adadef6c",
+    "artist": "Ed Sheeran",
+    "title": "Dive (live)"
+  },
+  {
+    "example_id": "SYN-EVAL-ENEN-073",
+    "condition": "EN_cmd_EN_title",
+    "style": "full_title_with_artist",
+    "intended_song_id": "CT-5efcc17fd1573386afaf8ef6",
+    "artist": "Taylor Swift",
+    "title": "Wildest Dreams (Taylor’s version)"
+  },
+  {
+    "example_id": "SYN-EVAL-ENEN-074",
+    "condition": "EN_cmd_EN_title",
+    "style": "full_title_without_artist",
+    "intended_song_id": "CT-5efcc17fd1573386afaf8ef6",
+    "artist": "Taylor Swift",
+    "title": "Wildest Dreams (Taylor’s version)"
+  },
+  {
+    "example_id": "SYN-EVAL-ENEN-075",
+    "condition": "EN_cmd_EN_title",
+    "style": "partial_title_with_artist",
+    "intended_song_id": "CT-4d6d15235fef138103518789",
+    "artist": "Bruno Mars",
+    "title": "Just the Way You Are (Steve Smart & Westfunk club mix)"
+  },
+  {
+    "example_id": "SYN-EVAL-ENEN-076",
+    "condition": "EN_cmd_EN_title",
+    "style": "light_text_variation_with_artist",
+    "intended_song_id": "CT-4d6d15235fef138103518789",
+    "artist": "Bruno Mars",
+    "title": "Just the Way You Are (Steve Smart & Westfunk club mix)"
+  },
+  {
+    "example_id": "SYN-EVAL-ENEN-077",
+    "condition": "EN_cmd_EN_title",
+    "style": "full_title_with_artist",
+    "intended_song_id": "CT-90b542c5c6e48b2f5b214f47",
+    "artist": "Coldplay",
+    "title": "My Universe (Galantis remix)"
+  },
+  {
+    "example_id": "SYN-EVAL-ENEN-078",
+    "condition": "EN_cmd_EN_title",
+    "style": "full_title_without_artist",
+    "intended_song_id": "CT-90b542c5c6e48b2f5b214f47",
+    "artist": "Coldplay",
+    "title": "My Universe (Galantis remix)"
+  },
+  {
+    "example_id": "SYN-EVAL-ENEN-079",
+    "condition": "EN_cmd_EN_title",
+    "style": "partial_title_with_artist",
+    "intended_song_id": "CT-5c027b5fa89ab759e64b4038",
+    "artist": "Imagine Dragons",
+    "title": "Demons (acoustic live in London)"
+  },
+  {
+    "example_id": "SYN-EVAL-ENEN-080",
+    "condition": "EN_cmd_EN_title",
+    "style": "light_text_variation_with_artist",
+    "intended_song_id": "CT-5c027b5fa89ab759e64b4038",
+    "artist": "Imagine Dragons",
+    "title": "Demons (acoustic live in London)"
+  },
+  {
+    "example_id": "SYN-EVAL-ENEN-081",
+    "condition": "EN_cmd_EN_title",
+    "style": "full_title_with_artist",
+    "intended_song_id": "CT-f9f36ecdb5fa60a2b83f4847",
+    "artist": "Imagine Dragons",
+    "title": "Easy Come Easy Go"
+  },
+  {
+    "example_id": "SYN-EVAL-ENEN-082",
+    "condition": "EN_cmd_EN_title",
+    "style": "full_title_without_artist",
+    "intended_song_id": "CT-f9f36ecdb5fa60a2b83f4847",
+    "artist": "Imagine Dragons",
+    "title": "Easy Come Easy Go"
+  },
+  {
+    "example_id": "SYN-EVAL-ENEN-083",
+    "condition": "EN_cmd_EN_title",
+    "style": "partial_title_with_artist",
+    "intended_song_id": "CT-f301895060bf199640472432",
+    "artist": "Imagine Dragons",
+    "title": "Symphony (Inner City Youth Orchestra of Los Angeles version)"
+  },
+  {
+    "example_id": "SYN-EVAL-ENEN-084",
+    "condition": "EN_cmd_EN_title",
+    "style": "light_text_variation_with_artist",
+    "intended_song_id": "CT-f301895060bf199640472432",
+    "artist": "Imagine Dragons",
+    "title": "Symphony (Inner City Youth Orchestra of Los Angeles version)"
+  },
+  {
+    "example_id": "SYN-EVAL-ENEN-085",
+    "condition": "EN_cmd_EN_title",
+    "style": "full_title_with_artist",
+    "intended_song_id": "CT-ec56833a7392c5d3b20534fa",
+    "artist": "Ed Sheeran",
+    "title": "Antisocial (MK remix)"
+  },
+  {
+    "example_id": "SYN-EVAL-ENEN-086",
+    "condition": "EN_cmd_EN_title",
+    "style": "full_title_without_artist",
+    "intended_song_id": "CT-ec56833a7392c5d3b20534fa",
+    "artist": "Ed Sheeran",
+    "title": "Antisocial (MK remix)"
+  },
+  {
+    "example_id": "SYN-EVAL-ENEN-087",
+    "condition": "EN_cmd_EN_title",
+    "style": "partial_title_with_artist",
+    "intended_song_id": "CT-f5e472a35fbc6b97c97bec95",
+    "artist": "Taylor Swift",
+    "title": "Teardrops on My Guitar (radio single remix)"
+  },
+  {
+    "example_id": "SYN-EVAL-ENEN-088",
+    "condition": "EN_cmd_EN_title",
+    "style": "light_text_variation_with_artist",
+    "intended_song_id": "CT-f5e472a35fbc6b97c97bec95",
+    "artist": "Taylor Swift",
+    "title": "Teardrops on My Guitar (radio single remix)"
+  },
+  {
+    "example_id": "SYN-EVAL-ENEN-089",
+    "condition": "EN_cmd_EN_title",
+    "style": "full_title_with_artist",
+    "intended_song_id": "CT-5866a737730de429f6b64306",
+    "artist": "Adele",
+    "title": "Many Shades of Black"
+  },
+  {
+    "example_id": "SYN-EVAL-ENEN-090",
+    "condition": "EN_cmd_EN_title",
+    "style": "full_title_without_artist",
+    "intended_song_id": "CT-5866a737730de429f6b64306",
+    "artist": "Adele",
+    "title": "Many Shades of Black"
+  },
+  {
+    "example_id": "SYN-EVAL-ENEN-091",
+    "condition": "EN_cmd_EN_title",
+    "style": "partial_title_with_artist",
+    "intended_song_id": "CT-2cf6ef74829e79db9781290f",
+    "artist": "Dua Lipa",
+    "title": "These Walls"
+  },
+  {
+    "example_id": "SYN-EVAL-ENEN-092",
+    "condition": "EN_cmd_EN_title",
+    "style": "light_text_variation_with_artist",
+    "intended_song_id": "CT-2cf6ef74829e79db9781290f",
+    "artist": "Dua Lipa",
+    "title": "These Walls"
+  },
+  {
+    "example_id": "SYN-EVAL-ENEN-093",
+    "condition": "EN_cmd_EN_title",
+    "style": "full_title_with_artist",
+    "intended_song_id": "CT-4d8dfddd4417455416f2276b",
+    "artist": "KAROL G",
+    "title": "Baby"
+  },
+  {
+    "example_id": "SYN-EVAL-ENEN-094",
+    "condition": "EN_cmd_EN_title",
+    "style": "full_title_without_artist",
+    "intended_song_id": "CT-4d8dfddd4417455416f2276b",
+    "artist": "KAROL G",
+    "title": "Baby"
+  },
+  {
+    "example_id": "SYN-EVAL-ENEN-095",
+    "condition": "EN_cmd_EN_title",
+    "style": "partial_title_with_artist",
+    "intended_song_id": "CT-0c388ab8d7face590546b171",
+    "artist": "Billie Eilish",
+    "title": "Happier Than Ever (edit)"
+  },
+  {
+    "example_id": "SYN-EVAL-ENEN-096",
+    "condition": "EN_cmd_EN_title",
+    "style": "light_text_variation_with_artist",
+    "intended_song_id": "CT-0c388ab8d7face590546b171",
+    "artist": "Billie Eilish",
+    "title": "Happier Than Ever (edit)"
+  },
+  {
+    "example_id": "SYN-EVAL-ENEN-097",
+    "condition": "EN_cmd_EN_title",
+    "style": "full_title_with_artist",
+    "intended_song_id": "CT-a2122083b4503ad5c39f4171",
+    "artist": "Ariana Grande",
+    "title": "bye"
+  },
+  {
+    "example_id": "SYN-EVAL-ENEN-098",
+    "condition": "EN_cmd_EN_title",
+    "style": "full_title_without_artist",
+    "intended_song_id": "CT-a2122083b4503ad5c39f4171",
+    "artist": "Ariana Grande",
+    "title": "bye"
+  },
+  {
+    "example_id": "SYN-EVAL-ENEN-099",
+    "condition": "EN_cmd_EN_title",
+    "style": "partial_title_with_artist",
+    "intended_song_id": "CT-75e9fbb7fe99912a8a024978",
+    "artist": "ROSALÍA",
+    "title": "Thank Yu :)"
+  },
+  {
+    "example_id": "SYN-EVAL-ENEN-100",
+    "condition": "EN_cmd_EN_title",
+    "style": "light_text_variation_with_artist",
+    "intended_song_id": "CT-75e9fbb7fe99912a8a024978",
+    "artist": "ROSALÍA",
+    "title": "Thank Yu :)"
+  }
+]

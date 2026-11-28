@@ -1,0 +1,50 @@
+{"example_id":"SYN-EVAL-ENES-001","query_text":"Put on Y entonces pa' qué estoy yo by Carlos Vives.","condition":"EN_cmd_ES_title","intended_song_id":"CT-7498b71e63cf07e345ffbae3"}
+{"example_id":"SYN-EVAL-ENES-002","query_text":"I'd like to hear Y entonces pa' qué estoy yo.","condition":"EN_cmd_ES_title","intended_song_id":"CT-7498b71e63cf07e345ffbae3"}
+{"example_id":"SYN-EVAL-ENES-003","query_text":"Can you find the Carlos Vives song with “pa' qué estoy yo” in the title?","condition":"EN_cmd_ES_title","intended_song_id":"CT-7498b71e63cf07e345ffbae3"}
+{"example_id":"SYN-EVAL-ENES-004","query_text":"Play qlona by KAROL G for me.","condition":"EN_cmd_ES_title","intended_song_id":"CT-ec70ba80e2f2faf6e63c3c25"}
+{"example_id":"SYN-EVAL-ENES-005","query_text":"How about QLONA by KAROL G?","condition":"EN_cmd_ES_title","intended_song_id":"CT-ec70ba80e2f2faf6e63c3c25"}
+{"example_id":"SYN-EVAL-ENES-006","query_text":"QLONA next, please.","condition":"EN_cmd_ES_title","intended_song_id":"CT-ec70ba80e2f2faf6e63c3c25"}
+{"example_id":"SYN-EVAL-ENES-007","query_text":"I'm looking for the RMX of DESPECHÁ by ROSALÍA.","condition":"EN_cmd_ES_title","intended_song_id":"CT-7721e36faf8ccc82f178fd8e"}
+{"example_id":"SYN-EVAL-ENES-008","query_text":"Could you put on Despechá (RMX) by ROSALÍA?","condition":"EN_cmd_ES_title","intended_song_id":"CT-7721e36faf8ccc82f178fd8e"}
+{"example_id":"SYN-EVAL-ENES-009","query_text":"Let's hear DESPECHÁ RMX by ROSALÍA.","condition":"EN_cmd_ES_title","intended_song_id":"CT-7721e36faf8ccc82f178fd8e"}
+{"example_id":"SYN-EVAL-ENES-010","query_text":"Pull up MATADORA for me.","condition":"EN_cmd_ES_title","intended_song_id":"CT-678d7e8068fbf47283f55d19"}
+{"example_id":"SYN-EVAL-ENES-011","query_text":"Find the KAROL G track whose title starts with “Matador”.","condition":"EN_cmd_ES_title","intended_song_id":"CT-678d7e8068fbf47283f55d19"}
+{"example_id":"SYN-EVAL-ENES-012","query_text":"I'd go with Matadora by KAROL G next.","condition":"EN_cmd_ES_title","intended_song_id":"CT-678d7e8068fbf47283f55d19"}
+{"example_id":"SYN-EVAL-ENES-013","query_text":"Can we listen to Por una mujer by Luis Fonsi?","condition":"EN_cmd_ES_title","intended_song_id":"CT-6151fdd8a4b4dcca47801141"}
+{"example_id":"SYN-EVAL-ENES-014","query_text":"Search for a song called Por una mujer.","condition":"EN_cmd_ES_title","intended_song_id":"CT-6151fdd8a4b4dcca47801141"}
+{"example_id":"SYN-EVAL-ENES-015","query_text":"Luis Fonsi has a song with “una mujer” in the title. Can you play it?","condition":"EN_cmd_ES_title","intended_song_id":"CT-6151fdd8a4b4dcca47801141"}
+{"example_id":"SYN-EVAL-ENES-016","query_text":"Queue up que la vida vale by Natalia Lafourcade.","condition":"EN_cmd_ES_title","intended_song_id":"CT-79092b5d4b3dac9628da0a56"}
+{"example_id":"SYN-EVAL-ENES-017","query_text":"I'd love to hear Natalia Lafourcade's Que la vida vale.","condition":"EN_cmd_ES_title","intended_song_id":"CT-79092b5d4b3dac9628da0a56"}
+{"example_id":"SYN-EVAL-ENES-018","query_text":"Que la vida vale, please.","condition":"EN_cmd_ES_title","intended_song_id":"CT-79092b5d4b3dac9628da0a56"}
+{"example_id":"SYN-EVAL-ENES-019","query_text":"Look up the Carlos Vives track with “destierro de Simón” in its name.","condition":"EN_cmd_ES_title","intended_song_id":"CT-1f2b15ecb7fb5bd6876cdb76"}
+{"example_id":"SYN-EVAL-ENES-020","query_text":"Play El destierro de Simon by Carlos Vives.","condition":"EN_cmd_ES_title","intended_song_id":"CT-1f2b15ecb7fb5bd6876cdb76"}
+{"example_id":"SYN-EVAL-ENES-021","query_text":"For the next song, put on El destierro de Simón by Carlos Vives.","condition":"EN_cmd_ES_title","intended_song_id":"CT-1f2b15ecb7fb5bd6876cdb76"}
+{"example_id":"SYN-EVAL-ENES-022","query_text":"Could I hear Yo frente al amor?","condition":"EN_cmd_ES_title","intended_song_id":"CT-d5d50cecd4b9724553a6d9bd"}
+{"example_id":"SYN-EVAL-ENES-023","query_text":"What's the Luis Fonsi song with “frente al amor” in the name?","condition":"EN_cmd_ES_title","intended_song_id":"CT-d5d50cecd4b9724553a6d9bd"}
+{"example_id":"SYN-EVAL-ENES-024","query_text":"Put on Yo Frente al Amor by Luis Fonsi, please.","condition":"EN_cmd_ES_title","intended_song_id":"CT-d5d50cecd4b9724553a6d9bd"}
+{"example_id":"SYN-EVAL-ENES-025","query_text":"Let's go with Vuelve by Sebastián Yatra.","condition":"EN_cmd_ES_title","intended_song_id":"CT-7c8a99690489c606e245f3f4"}
+{"example_id":"SYN-EVAL-ENES-026","query_text":"Find me a track called Vuelve.","condition":"EN_cmd_ES_title","intended_song_id":"CT-7c8a99690489c606e245f3f4"}
+{"example_id":"SYN-EVAL-ENES-027","query_text":"Can you pull up the Sebastián Yatra song that starts with “Vuelv” in the title?","condition":"EN_cmd_ES_title","intended_song_id":"CT-7c8a99690489c606e245f3f4"}
+{"example_id":"SYN-EVAL-ENES-028","query_text":"I want to listen to Amiga mia by KAROL G.","condition":"EN_cmd_ES_title","intended_song_id":"CT-b465ef307724d0464b002e36"}
+{"example_id":"SYN-EVAL-ENES-029","query_text":"KAROL G's Amiga mía, please.","condition":"EN_cmd_ES_title","intended_song_id":"CT-b465ef307724d0464b002e36"}
+{"example_id":"SYN-EVAL-ENES-030","query_text":"How about playing Amiga mía?","condition":"EN_cmd_ES_title","intended_song_id":"CT-b465ef307724d0464b002e36"}
+{"example_id":"SYN-EVAL-ENES-031","query_text":"I'm trying to find a Natalia Lafourcade song. The title ends in “bonito Nicolás”.","condition":"EN_cmd_ES_title","intended_song_id":"CT-547cdc55425b1d42d09b3a5c"}
+{"example_id":"SYN-EVAL-ENES-032","query_text":"Put Natalia Lafourcade's Que te vaya bonito, Nicolás on next.","condition":"EN_cmd_ES_title","intended_song_id":"CT-547cdc55425b1d42d09b3a5c"}
+{"example_id":"SYN-EVAL-ENES-033","query_text":"Could you find Que te vaya bonito Nicolás for me? It's by Natalia Lafourcade.","condition":"EN_cmd_ES_title","intended_song_id":"CT-547cdc55425b1d42d09b3a5c"}
+{"example_id":"SYN-EVAL-ENES-034","query_text":"I'd like to play Lo que me pasa con vos.","condition":"EN_cmd_ES_title","intended_song_id":"CT-0c75507cef1e25032c135c0f"}
+{"example_id":"SYN-EVAL-ENES-035","query_text":"Find that Sebastián Yatra song with “me pasa con vos” in the title.","condition":"EN_cmd_ES_title","intended_song_id":"CT-0c75507cef1e25032c135c0f"}
+{"example_id":"SYN-EVAL-ENES-036","query_text":"Let's listen to lo que me pasa con vos by Sebastián Yatra.","condition":"EN_cmd_ES_title","intended_song_id":"CT-0c75507cef1e25032c135c0f"}
+{"example_id":"SYN-EVAL-ENES-037","query_text":"Got Amigos by Juanes? Put it on for me.","condition":"EN_cmd_ES_title","intended_song_id":"CT-b91d2d982671b17d0f77aa54"}
+{"example_id":"SYN-EVAL-ENES-038","query_text":"Play the song Amigos.","condition":"EN_cmd_ES_title","intended_song_id":"CT-b91d2d982671b17d0f77aa54"}
+{"example_id":"SYN-EVAL-ENES-039","query_text":"Show me the Juanes song whose name begins with “Amigo”.","condition":"EN_cmd_ES_title","intended_song_id":"CT-b91d2d982671b17d0f77aa54"}
+{"example_id":"SYN-EVAL-ENES-040","query_text":"Can I hear A donde van by Sebastián Yatra?","condition":"EN_cmd_ES_title","intended_song_id":"CT-89655e70b1015289eb132c54"}
+{"example_id":"SYN-EVAL-ENES-041","query_text":"Sebastián Yatra's A dónde van would be good next.","condition":"EN_cmd_ES_title","intended_song_id":"CT-89655e70b1015289eb132c54"}
+{"example_id":"SYN-EVAL-ENES-042","query_text":"I'm looking for a song called A dónde van.","condition":"EN_cmd_ES_title","intended_song_id":"CT-89655e70b1015289eb132c54"}
+{"example_id":"SYN-EVAL-ENES-043","query_text":"Which Luis Fonsi song has “Fuera” in the title? Play that one.","condition":"EN_cmd_ES_title","intended_song_id":"CT-2a35855a727ada9636a5f832"}
+{"example_id":"SYN-EVAL-ENES-044","query_text":"Cue up Fuera de Control by Luis Fonsi.","condition":"EN_cmd_ES_title","intended_song_id":"CT-2a35855a727ada9636a5f832"}
+{"example_id":"SYN-EVAL-ENES-045","query_text":"I'd pick Fuera de control by Luis Fonsi. Can you play it?","condition":"EN_cmd_ES_title","intended_song_id":"CT-2a35855a727ada9636a5f832"}
+{"example_id":"SYN-EVAL-ENES-046","query_text":"Look for Hermosa ingrata (Bruno Martini remix).","condition":"EN_cmd_ES_title","intended_song_id":"CT-881db5ec5a07cef899526eb1"}
+{"example_id":"SYN-EVAL-ENES-047","query_text":"Can you find the Bruno Martini remix of the Juanes song with “ingrata” in the title?","condition":"EN_cmd_ES_title","intended_song_id":"CT-881db5ec5a07cef899526eb1"}
+{"example_id":"SYN-EVAL-ENES-048","query_text":"I'd like Hermosa ingrata — Bruno Martini remix by Juanes, please.","condition":"EN_cmd_ES_title","intended_song_id":"CT-881db5ec5a07cef899526eb1"}
+{"example_id":"SYN-EVAL-ENES-049","query_text":"Put Sebastián Yatra's Chica ideal on for me.","condition":"EN_cmd_ES_title","intended_song_id":"CT-b671e81b94619c40e70aa52d"}
+{"example_id":"SYN-EVAL-ENES-050","query_text":"Let's hear Chica ideal next.","condition":"EN_cmd_ES_title","intended_song_id":"CT-b671e81b94619c40e70aa52d"}

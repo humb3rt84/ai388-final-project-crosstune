@@ -1,0 +1,17 @@
+{
+  "operation": "Role-local packaging and explicit catalog metadata rebinding",
+  "old_catalog_sha256": "55f53a6233014a59780fa348aa2f98ae0d6baa1b7b67e7e0ccce9bfd3ac41e53",
+  "new_catalog_sha256": "3a0b71fe058788ac84c9e479ea70c2087c310e3904bb58e345c8bf4412a13da3",
+  "ordered_song_id_title_artist_rows_identical": true,
+  "producer_config_identical": true,
+  "original_test_manifest_sha256": "606d926c1eff7f57dc2c0f806a751e24c87da7276a207dfe254cc00d0819b7e7",
+  "source_target_dev_manifest_sha256": "ad096321e0ae8c30d9baddf5ed6035915c9b5d3f3863e840bd09b69819baea7b",
+  "test_predictions_sha256": "08b8e9b0314aea608667c530f4b1c6d5b9ef1100ba526edb0c4eb3a119116ff7",
+  "test_rankings_recomputed": false,
+  "role_manifest_sha256": {
+    "source_train": "50f1e46f57a67a8fb25249b618547c29e166dcfe39b446809bab0a46c80d480c",
+    "target_train": "b932a3517951bfe5117c492f3f41d17c409c9011eca12c1cab9f3051d1390d64",
+    "dev": "6ac4eb30203940d3f328a3f051bd70b73bb937bed70d7147a26bbbdae23bd732",
+    "test": "d0b5dcd4c77cec12b96384acdce1dfadf5f20e1423e0276a99ffae101152b54c"
+  }
+}

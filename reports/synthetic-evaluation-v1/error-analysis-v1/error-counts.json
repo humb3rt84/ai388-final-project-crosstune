@@ -1,0 +1,23 @@
+{
+  "EN_cmd_EN_title": {
+    "same_artist_wrong_recording": 5,
+    "accepted_at_ranks_2_to_5": 5,
+    "fuzzy_correct_minilm_wrong": 6,
+    "different_artist": 3,
+    "accepted_below_top5_or_missing": 3
+  },
+  "EN_cmd_ES_title": {
+    "different_artist": 14,
+    "accepted_at_ranks_2_to_5": 19,
+    "fuzzy_correct_minilm_wrong": 25,
+    "same_artist_wrong_recording": 22,
+    "accepted_below_top5_or_missing": 17
+  },
+  "ES_cmd_ES_title": {
+    "different_artist": 18,
+    "accepted_below_top5_or_missing": 38,
+    "fuzzy_correct_minilm_wrong": 44,
+    "same_artist_wrong_recording": 40,
+    "accepted_at_ranks_2_to_5": 20
+  }
+}
