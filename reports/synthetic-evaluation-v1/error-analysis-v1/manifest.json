@@ -1,0 +1,11 @@
+{
+  "purpose": "Post-evaluation error analysis; no test edits or model tuning",
+  "input_sha256": {
+    "data/synthetic-evaluation-v1/evaluation-inputs-v1/blind-prompts.jsonl": "0a499ad735a4b51ef476746cfa1f0cc22a4504ce5ac3313ed6408e9aace98976",
+    "data/synthetic-evaluation-v1/evaluation-inputs-v1/gold.jsonl": "724e05ab8cea11ec7c121fb877c8211c519d1afd6c360ed1ec6c2f41cd5f2b77",
+    "reports/synthetic-evaluation-v1/lexical-run-v1/exact-predictions.jsonl": "0c8b2a2b2cbb09106520fa1044a9fcd9e51022263ae9eb7eccc635050c018ecc",
+    "reports/synthetic-evaluation-v1/lexical-run-v1/fuzzy-predictions.jsonl": "2069384a32c26f816daf65a21ba8ebf8163542fbfaa49e144dcb673c951902d8",
+    "reports/synthetic-evaluation-v1/minilm-run-v1/predictions.jsonl": "08b8e9b0314aea608667c530f4b1c6d5b9ef1100ba526edb0c4eb3a119116ff7"
+  },
+  "error_table_sha256": "8ac6ef69c31b62f894b8b5e159b491ff83919a65897351ae0d572309c6b9f6db"
+}
