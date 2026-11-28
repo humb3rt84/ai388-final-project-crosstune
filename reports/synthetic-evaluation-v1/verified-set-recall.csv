@@ -1,0 +1,16 @@
+method,condition,n_per_order,orders,top1_mean,hit5_mean,set_recall5_mean
+exact,EN_cmd_EN_title,96,1,0.739583,0.739583,0.729167
+exact,EN_cmd_ES_title,100,1,0.690000,0.690000,0.690000
+exact,ES_cmd_ES_title,100,1,0.680000,0.680000,0.680000
+fuzzy,EN_cmd_EN_title,96,1,0.833333,0.864583,0.859375
+fuzzy,EN_cmd_ES_title,100,1,0.850000,0.870000,0.870000
+fuzzy,ES_cmd_ES_title,100,1,0.800000,0.880000,0.880000
+multilingual-minilm,EN_cmd_EN_title,96,1,0.916667,0.968750,0.968750
+multilingual-minilm,EN_cmd_ES_title,100,1,0.640000,0.830000,0.830000
+multilingual-minilm,ES_cmd_ES_title,100,1,0.420000,0.620000,0.620000
+en,EN_cmd_EN_title,96,3,0.968750,1.000000,1.000000
+en,EN_cmd_ES_title,100,3,0.860000,0.980000,0.980000
+en,ES_cmd_ES_title,100,3,0.830000,0.960000,0.960000
+k50,EN_cmd_EN_title,96,3,0.968750,0.993056,0.993056
+k50,EN_cmd_ES_title,100,3,0.903333,0.970000,0.970000
+k50,ES_cmd_ES_title,100,3,0.886667,0.960000,0.960000

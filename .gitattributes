@@ -6,3 +6,5 @@ reports/experiment-split-proposal-2026-11-25/*.csv -text
 reports/working-catalog-2026-11-25/** -text
 config/bruno-family-reservation.json -text
 scripts/build_working_catalog.py -text
+reports/dev30-closeout-2026-11-26/** -text
+reports/synthetic-evaluation-v1/** -text

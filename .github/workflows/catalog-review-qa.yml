@@ -3,6 +3,11 @@ on:
   pull_request:
     paths:
       - '.github/workflows/catalog-review-qa.yml'
+      - 'reports/dev30-closeout-2026-11-26/**'
+      - 'reports/synthetic-evaluation-v1/**'
+      - 'data/synthetic-evaluation-v1/**'
+      - 'scripts/verify_synthetic_closeout.py'
+      - 'tests/test_closeout_evidence.py'
       - 'scripts/audit_pilot_inputs.py'
       - 'tests/test_pilot_input_audit.py'
       - 'scripts/figure_pilot_coverage.py'

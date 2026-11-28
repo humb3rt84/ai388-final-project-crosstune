@@ -153,3 +153,9 @@ result. No pilot benchmark scores accompany this implementation.
 Run `python -m unittest discover -s tests -p 'test_analyze_frozen_retrieval.py' -v`.
 The fictional writer round trip runs when the separate baseline module is
 present; the analysis CLI and the other contract tests do not import it.
+
+For measured results, distinguish the [retrospective development pilot](../reports/dev30-closeout-2026-11-26/README.md)
+from the [batch-reviewed synthetic test and +50 follow-up](../reports/synthetic-evaluation-v1/HANDOFF.md).
+The former uses each writer's recorded ID and does not change benchmark approvals.
+For the latter, `python scripts/verify_synthetic_closeout.py` checks the frozen
+rankings and reports both any-hit@5 and set Recall@5, without rerunning the GPU.

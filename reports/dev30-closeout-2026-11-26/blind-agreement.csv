@@ -1,0 +1,13 @@
+condition,method_a,method_b,requests,nonempty_a,nonempty_b,both_nonempty,same_first_id,different_first_id
+overall,exact,multilingual-minilm,30,24,30,24,18,6
+overall,fuzzy,multilingual-minilm,30,30,30,30,22,8
+overall,exact,fuzzy,30,24,30,24,24,0
+EN_cmd_EN_title,exact,multilingual-minilm,10,10,10,10,10,0
+EN_cmd_EN_title,fuzzy,multilingual-minilm,10,10,10,10,10,0
+EN_cmd_EN_title,exact,fuzzy,10,10,10,10,10,0
+EN_cmd_ES_title,exact,multilingual-minilm,10,7,10,7,4,3
+EN_cmd_ES_title,fuzzy,multilingual-minilm,10,10,10,10,5,5
+EN_cmd_ES_title,exact,fuzzy,10,7,10,7,7,0
+ES_cmd_ES_title,exact,multilingual-minilm,10,7,10,7,4,3
+ES_cmd_ES_title,fuzzy,multilingual-minilm,10,10,10,10,7,3
+ES_cmd_ES_title,exact,fuzzy,10,7,10,7,7,0

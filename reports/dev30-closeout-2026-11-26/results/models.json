@@ -1,0 +1,58 @@
+{
+  "counts": {
+    "source": 48,
+    "target": 20
+  },
+  "recipe": {
+    "algorithm": "full-catalog online linear margin head v1",
+    "epochs_per_stage": 1,
+    "features": [
+      "exact_reciprocal_rank",
+      "title_token_coverage",
+      "artist_token_coverage"
+    ],
+    "implementation_sha256": {
+      "adaptation_freeze.py": "0cb5600eb39190279adbd84a2854f23865bfb94eb6b6130ceb16fd195963f4a9",
+      "few_shot_adaptation.py": "e3a2a485cb357321189a546b7e308a1e935bc485d21992ddf6440b147c841486",
+      "retrieval_baselines.py": "510a022c5155ea1c2a04b986f66844a4d2cac8982d7b1e3e5f6b19c549b56816"
+    },
+    "margin": 1.0,
+    "optional_feature": "frozen_backbone_reciprocal_rank",
+    "source_order": "ascending example_id",
+    "source_replay": false,
+    "step": 0.5,
+    "target_sampling": "sha256(target:seed:example_id)",
+    "tie_break": "ascending song_id"
+  },
+  "training_artists": [
+    "Carlos Vives",
+    "Coldplay",
+    "Dua Lipa",
+    "Ed Sheeran",
+    "Imagine Dragons",
+    "Taylor Swift"
+  ],
+  "training_roster_hash": "c13d6b95745638bb696b70f630a389eeb320fa226ccaafe39db3f36a8bb3126c",
+  "weights": {
+    "EN+20-s13": [
+      1.0,
+      0.75,
+      0.5
+    ],
+    "EN+20-s37": [
+      1.0,
+      0.75,
+      0.5
+    ],
+    "EN+20-s73": [
+      1.0,
+      0.75,
+      0.5
+    ],
+    "EN-head": [
+      1.0,
+      0.75,
+      0.5
+    ]
+  }
+}
