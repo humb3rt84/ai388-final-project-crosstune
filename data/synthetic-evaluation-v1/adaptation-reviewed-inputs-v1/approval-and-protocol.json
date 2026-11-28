@@ -1,0 +1,65 @@
+{
+  "reviewer_id": "ashka-pandya",
+  "approval_basis": "Explicit handoff approval in conversation",
+  "recorded_at_utc": "2026-11-28T01:38:55.877378+00:00",
+  "roles": {
+    "source_train": 48,
+    "target_train": 50,
+    "dev": 30,
+    "test": 296
+  },
+  "family_map": "Adopted for this experiment; heuristic limitations retained",
+  "catalog_qualification": "149 answer recordings; historical judgments preserved",
+  "original_catalog_sha256": "55f53a6233014a59780fa348aa2f98ae0d6baa1b7b67e7e0ccce9bfd3ac41e53",
+  "source_snapshot_commit": "530fd4e28d9c5f1f1a2cb8ddbee7962e007bd50f",
+  "provenance": {
+    "source_train": "synthetic_template",
+    "target_train": "Humberto submissions; outside-chat drafting unspecified",
+    "dev": "Existing guided pilot packets; original provenance retained",
+    "test": "GPT-6.2 Astra Medium generated; human batch reviewed"
+  },
+  "rq2_protocol": {
+    "study_status": "Follow-up experiment; RQ1 test results already observed",
+    "model": "CPU linear ranking head with frozen MiniLM rank feature",
+    "encoder_training": false,
+    "target_budgets": [
+      0,
+      50
+    ],
+    "unavailable_target_budget": 200,
+    "seeds": [
+      13,
+      37,
+      73
+    ],
+    "recipe": {
+      "algorithm": "full-catalog online linear margin head v1",
+      "epochs_per_stage": 1,
+      "margin": 1.0,
+      "step": 0.5,
+      "source_replay": false,
+      "features": [
+        "exact_reciprocal_rank",
+        "title_token_coverage",
+        "artist_token_coverage"
+      ],
+      "optional_feature": "frozen_backbone_reciprocal_rank",
+      "tie_break": "ascending song_id",
+      "target_sampling": "sha256(target:seed:example_id)",
+      "source_order": "ascending example_id",
+      "implementation_sha256": {
+        "few_shot_adaptation.py": "19b96dc82b6270beaa1641a47ba16e7c97f2b3c41b4403272893e3824563789f",
+        "adaptation_freeze.py": "a9fb23b3ba0e930f54fa0a8cb32421086c42747979d398d21a9552bfb3f5a733",
+        "retrieval_baselines.py": "510a022c5155ea1c2a04b986f66844a4d2cac8982d7b1e3e5f6b19c549b56816",
+        "recording_reservations.py": "75868a1c34491a407ad2a02107d3822524053f7af3a48d8256bbfedd77683571"
+      }
+    },
+    "selection_rule": "Report every seed; no test-based tuning or selection"
+  },
+  "files_sha256": {
+    "catalog.csv": "3a0b71fe058788ac84c9e479ea70c2087c310e3904bb58e345c8bf4412a13da3",
+    "families.csv": "738d9026bae0f182b378b4151507d8af18f3944a6072ef65ce8d74038ad29ea5",
+    "assignments.csv": "98f9c638fa834f5f2aaa25794deb1d425c3cac59262ee25837c895b08ac9f751",
+    "requests.jsonl": "b537bbadce8b44c2cfb3141c2cdf5eac1fe27b612f830ecb32e05bde803841bc"
+  }
+}

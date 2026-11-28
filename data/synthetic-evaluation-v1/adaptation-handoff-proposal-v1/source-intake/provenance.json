@@ -1,0 +1,65 @@
+{
+  "date": "2026-11-24",
+  "repository": "https://github.com/humb3rt84/ai388-final-project-crosstune",
+  "input_commit": "15380800e6e242ba9922dc3f27b7e920dd6cfe4a",
+  "status": "proposal_only",
+  "source_role_approved": 0,
+  "input_sha256": {
+    "prepare_data.py": "28c060bc2a6d6fc7a80748e49eb37d6f7a5a79cd34775322ca37f3e339b4bf3e",
+    "scripts/retrieval_baselines.py": "510a022c5155ea1c2a04b986f66844a4d2cac8982d7b1e3e5f6b19c549b56816",
+    "reports/propuesta-800-listenbrainz-2026-11-22/popularidad_800_sin_vacios.csv": "d19689894b9bb9ab7b972c41c98ce476dfd7ec0010803039888867780030b29a",
+    "data/curation-v2/catalog_review_ashka_2026-11-18.csv": "9b6cf0c5792169dc7bc06498a28ad08898bd52c886d2c899cb117faa2cf582c5",
+    "data/curation-v2/all_assessed.csv": "314cff3175180b6ca24795802f89657bcab07ddc6b1307a1760e868b70f53275",
+    "data/english-title-requests-2026-11-22/catalog_selection.csv": "b460b14e8063fdb588d14f37784a84e3da28ed17522648aebc77ee8bec9245de",
+    "data/paired-spanish-requests-2026-11-17/catalog_selection.csv": "074c753c4836c5801ac1ac7d0e2ba17f5228fd7081f4628b04960f72944a82bc",
+    "data/pilot-review-v1/ashka.csv": "523d0a768ec099a2a870c49a8013282bcc1318cb892ee89630e4b10c0a6176f2",
+    "data/pilot-review-v1/humberto.csv": "d6c3f095540b0ff7ce15191d8c9a28aba044cddeedb748b046fc5d2a4e46f8e5",
+    "data/target-request-candidates-2026-11-22/pares-para-revision.csv": "3411e81819e427abb28482cedec5dc7323fb00b898e6b408fd0cb1599935d609",
+    "reports/propuesta-800-listenbrainz-2026-11-22/manual-review-queue.csv": "7f06b21dc08d78485e3bfbb600a0a13bde7c1755cc6108510a7e99b1930ca9cd"
+  },
+  "output_sha256": {
+    "english-source-review.csv": "280a6ed75f72f015b0b89fb9849378de83e74a016d11f7941dda09c98aea6505",
+    "english-source-candidates.jsonl": "ee873359db621448b4dd1555179d38a8d6f36b43552a1196b1d7caa5438ea124"
+  },
+  "build_script_sha256": "bbb356940c428d41e8bbb665b6cda099833c333a02764fb4ff49999a81c2ea2e",
+  "roster_method": "Explicit, nonrandom starter roster; up to three entries per artist. All are retained in #14.",
+  "source_type": "synthetic_template",
+  "artist_frames": [
+    "Play {title} by {artist}.",
+    "I'd like to hear {title} by {artist}.",
+    "Put on {title} by {artist}.",
+    "Find {title} by {artist}.",
+    "Could you play {title} by {artist}?"
+  ],
+  "title_only_frames": [
+    "Play \"{title}\".",
+    "Can you put on \"{title}\"?",
+    "I want to hear \"{title}\"."
+  ],
+  "partial_frame": "Find the {artist} song with \"{cue}\" in the title.",
+  "partial_cues": {
+    "Love Is a Game": "is a game",
+    "Somewhere in Brooklyn": "in Brooklyn",
+    "All of the Stars": "the stars",
+    "Lay Your Head on Me": "lay your head",
+    "Don’t Break My Heart": "break my heart"
+  },
+  "historical_metadata_status": {
+    "approved": 5,
+    "pending": 20
+  },
+  "artist_count": 13,
+  "intended_recordings": 25,
+  "english_drafts": 50,
+  "variants": {
+    "full_title_and_artist": 25,
+    "partial_title_and_artist": 5,
+    "full_title_without_artist": 20
+  },
+  "direct_protected_ids": 76,
+  "protected_with_hints": 100,
+  "source_ids_in_protected_component": 0,
+  "proposal_neighbors_flagged": 2,
+  "screening_limits": "IDs/MBIDs, normalized title stems and archived family hints are not a reviewed work-family map. Translations, covers and not-yet-reserved evaluation families need human adjudication.",
+  "pending": "Catalog adoption, title/recording and acceptable-alternative checks, complete adjudicated families, independent evaluation reservation and role-specific approval."
+}

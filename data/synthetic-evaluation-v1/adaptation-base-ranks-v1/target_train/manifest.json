@@ -1,0 +1,43 @@
+{
+  "artifact_type": "retrieval_predictions",
+  "candidate_count": 795,
+  "catalog_sha256": "3a0b71fe058788ac84c9e479ea70c2087c310e3904bb58e345c8bf4412a13da3",
+  "config_sha256": "9048bbe008aa6be33f961ee7c285f29cbe78efd6337f11d08ba856c197e54581",
+  "created_at_utc": "2026-11-28T01:41:42.941319+00:00",
+  "files_sha256": {
+    "predictions.jsonl": "783436a1346b3ac07ba9ecc7bc23ed3898144980de54c6db1db23f7bfa8a8d3c"
+  },
+  "method": "multilingual-minilm",
+  "mutable_files": [],
+  "prediction_count": 50,
+  "predictions_sha256": "783436a1346b3ac07ba9ecc7bc23ed3898144980de54c6db1db23f7bfa8a8d3c",
+  "producer_config": {
+    "backend": "torch",
+    "batch_size": 32,
+    "catalog_text_template": "{title} by {primary_artist}",
+    "embedding_precision": "float32",
+    "execution_device": "cuda",
+    "libraries": {
+      "huggingface-hub": "1.33.0",
+      "numpy": "2.4.6",
+      "sentence-transformers": "5.7.0",
+      "tokenizers": "0.23.3",
+      "torch": "2.14.1+cu130",
+      "transformers": "5.22.1"
+    },
+    "max_seq_length": 128,
+    "model_id": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+    "model_revision": "e8f8c211226b894fcb81acc59f3b34ba3efd5f42",
+    "normalize_embeddings": true,
+    "producer_sha256": "e7e9690cba04a324711d33fab0a8740615cd0ce032a602942d1c54d2d508f41a",
+    "query_text_processing": "preserve submitted text",
+    "ranking_depth": "full_catalog",
+    "similarity": "dot_product_of_normalized_embeddings",
+    "tie_break": "ascending song_id"
+  },
+  "python_version": "3.13.16 (main, Oct  1 2026, 15:40:24) [GCC 13.3.0]",
+  "query_set_sha256": "e5e51907c986632e5ec252011d0787c1e9bb1bb5f15b47d787b48536c7b3f881",
+  "schema_version": 1,
+  "tool_sha256": "a9eba776a11b3c4c03119baca907390692be555dea4ad89b5e15d901e505794a",
+  "tool_version": "0.1.0"
+}
