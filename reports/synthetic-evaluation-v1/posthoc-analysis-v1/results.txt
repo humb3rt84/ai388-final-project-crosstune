@@ -1,3 +1,5 @@
+Exploratory post hoc analyses; p-values and intervals are unadjusted for multiple comparisons.
+Style labels are planned generation slots, not independently verified actual request styles.
 # 1. Rescoring check (Top-1 hits / Hit@5 hits of n)
 exact    EN/EN 71/71 of 96  EN/ES 69/69 of 100  ES/ES 68/68 of 100
 fuzzy    EN/EN 80/83 of 96  EN/ES 85/87 of 100  ES/ES 80/88 of 100
@@ -59,7 +61,7 @@ EN/ES: Top-1 hits mean 89.59 (min 85, max 91; source 86); above source in 95.0% 
 ES/ES: Top-1 hits mean 88.75 (min 86, max 89; source 83); above source in 100.0% of orders, below in 0.0%; Hit@5 hits mean 95.89 (min 94, max 96; source 96)
 updates per order: min 4, max 5
 
-# 6. Frame effect on the 100 matched recording-by-style slots (EN/ES vs ES/ES)
+# 6. Command-language comparison on 100 matched recording-by-planned-style slots (EN/ES vs ES/ES)
 exact   Top-1: correct only with English command 2, only with Spanish command 1, McNemar p = 1.0000; recordings better in English 2, in Spanish 1, tied 37, sign test p = 1.0000
 exact   Hit@5: correct only with English command 2, only with Spanish command 1, McNemar p = 1.0000; recordings better in English 2, in Spanish 1, tied 37, sign test p = 1.0000
 fuzzy   Top-1: correct only with English command 7, only with Spanish command 2, McNemar p = 0.1797; recordings better in English 7, in Spanish 2, tied 31, sign test p = 0.1797
@@ -69,7 +71,7 @@ minilm  Hit@5: correct only with English command 27, only with Spanish command 6
 en-13   Top-1: correct only with English command 10, only with Spanish command 7, McNemar p = 0.6291; recordings better in English 9, in Spanish 7, tied 24, sign test p = 0.8036
 en-13   Hit@5: correct only with English command 3, only with Spanish command 1, McNemar p = 0.6250; recordings better in English 3, in Spanish 1, tied 36, sign test p = 0.6250
 
-# 7. Top-1 hits / Hit@5 hits by request style (+50 = mean over the three orders)
+# 7. Top-1 hits / Hit@5 hits by planned generation style (+50 = mean over the three orders)
 EN/EN full_title_with_artist            n=24  exact 24/24  fuzzy 24/24  minilm 24/24  en-13 24/24  +50 24.0/24.0  (MiniLM median rank 1)
 EN/EN full_title_without_artist         n=24  exact 24/24  fuzzy 24/24  minilm 21/22  en-13 24/24  +50 24.0/24.0  (MiniLM median rank 1)
 EN/EN light_text_variation_with_artist  n=24  exact 23/23  fuzzy 23/23  minilm 22/24  en-13 24/24  +50 24.0/24.0  (MiniLM median rank 1)
@@ -82,9 +84,9 @@ ES/ES full_title_with_artist            n=25  exact 25/25  fuzzy 25/25  minilm 1
 ES/ES full_title_without_artist         n=25  exact 25/25  fuzzy 25/25  minilm 5/7  en-13 25/25  +50 25.0/25.0  (MiniLM median rank 33)
 ES/ES light_text_variation_with_artist  n=25  exact 18/18  fuzzy 24/24  minilm 13/18  en-13 23/25  +50 24.0/25.0  (MiniLM median rank 1)
 ES/ES partial_title_with_artist         n=25  exact 0/0  fuzzy 6/14  minilm 6/14  en-13 10/21  +50 14.7/21.0  (MiniLM median rank 3)
-+50 seed 13: 21 Top-1 errors on Spanish titles, 19 of them partial-title requests
-+50 seed 37: 22 Top-1 errors on Spanish titles, 20 of them partial-title requests
-+50 seed 73: 20 Top-1 errors on Spanish titles, 18 of them partial-title requests
++50 seed 13: 21 Top-1 errors on Spanish titles, 19 of them assigned to planned partial-title slots
++50 seed 37: 22 Top-1 errors on Spanish titles, 20 of them assigned to planned partial-title slots
++50 seed 73: 20 Top-1 errors on Spanish titles, 18 of them assigned to planned partial-title slots
 
 # 8. Feature ablation at zero target labels, untrained controls, and development check
 all four features (archived)   weights [1.0, 1.358, 0.5, 1.259]  test: EN/EN 93/96 of 96  EN/ES 86/98 of 100  ES/ES 83/96 of 100  |  dev: EN/EN 10/10 of 10  EN/ES 9/10 of 10  ES/ES 10/10 of 10

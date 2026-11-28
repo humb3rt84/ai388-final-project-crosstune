@@ -8,8 +8,8 @@ data/synthetic-evaluation-v1, the figures that the report labels as post hoc:
   3. exact McNemar tests of the +50 continuation against the English-source head;
   4. recording-level tests (exact sign-flip permutation, cluster bootstrap);
   5. sensitivity of the +50 result to 200 orders of the same 50 target requests;
-  6. the frame effect on the 100 matched recording-by-style slots;
-  7. Top-1 and Hit@5 by request style;
+  6. the command-language comparison on recording-by-planned-style slots;
+  7. Top-1 and Hit@5 by planned generation style;
   8. a feature ablation of the head, an untrained equal-weight head, and an
      untrained reciprocal rank fusion of the fuzzy and MiniLM lists.
 
@@ -84,6 +84,14 @@ def signflip(diffs):
     return hits / 2 ** len(nz)
 
 
+def validate_replay(weights, archived_weights, rankings, archived_rankings):
+    """Reject any change to weights, prompt coverage or complete ranked lists."""
+    if weights != archived_weights:
+        raise ValueError("Replay weights differ from the archived checkpoint")
+    if rankings != archived_rankings:
+        raise ValueError("Replay complete rankings differ from the archive")
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--repo", type=Path, default=Path(__file__).resolve().parents[1],
@@ -133,6 +141,8 @@ def main():
             groups[slots[e]["intended_song_id"]].append(e)
         return groups
 
+    print("Exploratory post hoc analyses; p-values and intervals are unadjusted for multiple comparisons.")
+    print("Style labels are planned generation slots, not independently verified actual request styles.")
     print("# 1. Rescoring check (Top-1 hits / Hit@5 hits of n)")
     for m in P:
         print(f"{m:8s} {show(RK[m])}")
@@ -198,24 +208,34 @@ def main():
                 fired.append(e)
         return w, fired
 
-    def ranks(w, mask, pool=gold):
+    def rank_lists(w, mask, pool=gold):
         out = {}
         for eid, g in pool.items():
             order = sorted((-score(w, x, mask), sid) for sid, x in feats(eid, g["query_text"]))
-            out[eid] = first_accepted_rank([sid for _, sid in order], g["accepted_song_ids"])
+            out[eid] = [sid for _, sid in order]
         return out
+
+    def ranks(w, mask, pool=gold):
+        return {
+            eid: first_accepted_rank(ranked, pool[eid]["accepted_song_ids"])
+            for eid, ranked in rank_lists(w, mask, pool).items()
+        }
 
     FULL = (1, 1, 1, 1)
     print("\n# 2. Head weights and updates (features: " + ", ".join(FEATURES) + ")")
     w0, n0 = fit_source(FULL)
+    source_rankings = rank_lists(w0, FULL)
+    for seed in SEEDS:
+        checkpoint = R / f"adaptation-head-runs-v1/seed-{seed}/en/model.json"
+        archived_weights = json.loads(checkpoint.read_bytes())["weights"]
+        validate_replay(w0, archived_weights, source_rankings, P[f"en-{seed}"])
     archived = json.load(open(R / "adaptation-head-runs-v1/seed-13/en/model.json"))["weights"]
     print(f"source fit: weights {[round(x, 4) for x in w0]}; {n0} of {len(source)} requests trigger an update;"
           f" matches archive: {all(abs(a - b) < 1e-9 for a, b in zip(w0, archived))}")
-    assert ranks(w0, FULL) == RK["en-13"], "re-implementation does not reproduce the source rankings"
     for s in SEEDS:
         w, fired = adapt(w0, s, FULL)
         archived = json.load(open(R / f"adaptation-head-runs-v1/seed-{s}/k50/model.json"))["weights"]
-        assert ranks(w, FULL) == RK[f"k50-{s}"], "re-implementation does not reproduce the +50 rankings"
+        validate_replay(w, archived, rank_lists(w, FULL), P[f"k50-{s}"])
         print(f"+50 seed {s}: weights {[round(x, 4) for x in w]}; {len(fired)} of 50 requests trigger an update;"
               f" matches archive: {all(abs(a - b) < 1e-9 for a, b in zip(w, archived))}")
         for e in fired:
@@ -269,7 +289,7 @@ def main():
               f"(min {min(v5)}, max {max(v5)}; source {src[1]})")
     print(f"updates per order: min {min(fired_counts)}, max {max(fired_counts)}")
 
-    print("\n# 6. Frame effect on the 100 matched recording-by-style slots (EN/ES vs ES/ES)")
+    print("\n# 6. Command-language comparison on 100 matched recording-by-planned-style slots (EN/ES vs ES/ES)")
     key = lambda e: (slots[e]["intended_song_id"], slots[e]["style"])
     en = {key(e): e for e in ids(CONDS[1])}
     es = {key(e): e for e in ids(CONDS[2])}
@@ -285,7 +305,7 @@ def main():
                   f"McNemar p = {mcnemar(b, d):.4f}; recordings better in English {pos}, in Spanish {neg}, "
                   f"tied {40 - pos - neg}, sign test p = {mcnemar(pos, neg):.4f}")
 
-    print("\n# 7. Top-1 hits / Hit@5 hits by request style (+50 = mean over the three orders)")
+    print("\n# 7. Top-1 hits / Hit@5 hits by planned generation style (+50 = mean over the three orders)")
     for c in CONDS:
         for st in STYLES:
             pool = [e for e in ids(c) if slots[e]["style"] == st]
@@ -299,7 +319,7 @@ def main():
     for s in SEEDS:
         errs = [e for c in CONDS[1:] for e in ids(c) if not top1(RK[f"k50-{s}"][e])]
         print(f"+50 seed {s}: {len(errs)} Top-1 errors on Spanish titles, "
-              f"{sum(slots[e]['style'] == 'partial_title_with_artist' for e in errs)} of them partial-title requests")
+              f"{sum(slots[e]['style'] == 'partial_title_with_artist' for e in errs)} of them assigned to planned partial-title slots")
 
     print("\n# 8. Feature ablation at zero target labels, untrained controls, and development check")
     configs = [("all four features (archived)", FULL), ("without MiniLM rank", (1, 1, 1, 0)),

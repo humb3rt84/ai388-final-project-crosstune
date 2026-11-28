@@ -106,7 +106,9 @@ was performed here. Dev requests were not used for fitting in these runs.
 - The English and Spanish title rosters differ. Their accuracy difference
   alone does not isolate a causal language effect.
 - Both the source head and adapted head mix lexical and frozen embedding-rank
-  features. Without an ablation, gains cannot be attributed to MiniLM alone.
+  features. A post hoc lexical-only source-head control scores 92% on EN/ES
+  and 88% on ES/ES. These results do not establish a benefit from the MiniLM
+  feature, and the control is not selected as a replacement winning model.
 - Do not call the adaptation encoder fine-tuning.
 - Historical pending/catalog-review records remain preserved. Later scoped
   experiment approvals govern this handoff; they do not certify the entire catalog.
@@ -201,8 +203,8 @@ These analyses were added after the RQ1 and RQ2 results were known, on a test
 set that had already been inspected. They are diagnostic: they select no model
 and change no archived file. They cover a rescoring check, the head weights
 and update counts, paired and recording-level tests of the +50 continuation,
-200 further orders of the same 50 target requests, the frame effect on the
-100 matched recording-by-style slots, results by request style, and a feature
+200 further orders of the same 50 target requests, a command-language comparison on
+100 matched recording-by-planned-style slots, planned-style results, and a feature
 ablation with untrained controls.
 
 From the repository root, on CPU and with no model download (about one minute):
@@ -211,15 +213,32 @@ From the repository root, on CPU and with no model download (about one minute):
     diff /tmp/crosstune-posthoc-results.txt \
       reports/synthetic-evaluation-v1/posthoc-analysis-v1/results.txt
 
-The script re-implements the head with a feature mask and stops if it does
-not reproduce the archived weights and rankings for all three seeds. The
-bootstrap uses a fixed random seed, so the output is deterministic.
+The script re-implements the head with a feature mask and validates exact
+weights and complete test ranked lists for all six archived checkpoints
+before the inferential, sensitivity and ablation sections. A mismatch raises
+an error. The bootstrap uses a fixed random seed, so output is deterministic.
 
-The reporting boundaries above still apply. The paired tests describe this
-test set, and the recording-level tests exist because requests share
-recordings. The ablation refits the head on the same inspected test set and
-serves as an explanation of the archived result; the archived runs remain the
-reported result.
+The reporting boundaries above still apply. Ablation heads are fitted on
+the source training partition; their +50 continuations use only the target
+training partition. They are evaluated on the already-inspected test and
+development partitions. No test or development labels enter fitting.
+The original archived runs remain the main reported experiment.
+
+All new tests and intervals are exploratory and unadjusted for multiple
+comparisons. Recording-level analyses account for requests sharing an
+intended recording, subject to the adopted grouping limitations. The pooled
+p-value is not confirmatory evidence or proof of population generalization.
+
+Style breakdowns use planned generation-slot labels, not an independent
+classification of actual wording. Recorded deviations include full-title
+and qualifier-only requests assigned to partial-title slots. The English
+and Spanish requests were generated independently and can differ in title
+fragments and phrasing. Their paired comparison does not isolate a causal
+effect of command language.
+
+The 200-order sensitivity analysis repeatedly orders the same 50 target
+labels; it is not a 200-label adaptation arm. No winning order or ablation
+is selected from these test results.
 
 ## Remaining handoff steps
 
