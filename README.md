@@ -415,6 +415,19 @@ python -m unittest discover -s tests -p 'test_retrieval_baselines.py' -v
 The tests use a fictional catalog. Benchmark scores require a separate
 evaluation against reviewed queries.
 
+## Table 2: saved rankings for the development pilot
+
+The three-feature lexical head ranked all 795 recordings for each of the 30
+pilot requests. Open the saved predictions for the [English-source head](reports/dev30-closeout-2026-11-26/results/EN-head-predictions.jsonl)
+or its +20 continuation: [seed 13](reports/dev30-closeout-2026-11-26/results/EN+20-s13-predictions.jsonl),
+[seed 37](reports/dev30-closeout-2026-11-26/results/EN+20-s37-predictions.jsonl),
+and [seed 73](reports/dev30-closeout-2026-11-26/results/EN+20-s73-predictions.jsonl).
+
+The [48 source and 20 target training requests](reports/dev30-closeout-2026-11-26/results/synthetic-training.csv)
+are distinct from the later +50 experiment. The +20 continuation left the
+weights and full rankings unchanged. See the [original output hashes](reports/dev30-closeout-2026-11-26/results/run.json)
+and [code and replay instructions](reports/dev30-closeout-2026-11-26/README.txt).
+
 ## Baseline prediction writer
 
 `scripts/evaluate_retrieval.py` provides three evaluation helpers:

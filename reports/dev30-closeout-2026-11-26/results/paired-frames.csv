@@ -1,0 +1,8 @@
+method,songs,both_first,EN_only_first,ES_only_first,neither_first
+exact,10,7,0,0,3
+fuzzy,10,10,0,0,0
+MiniLM,10,3,2,4,1
+EN-head,10,10,0,0,0
+EN+20-s13,10,10,0,0,0
+EN+20-s37,10,10,0,0,0
+EN+20-s73,10,10,0,0,0

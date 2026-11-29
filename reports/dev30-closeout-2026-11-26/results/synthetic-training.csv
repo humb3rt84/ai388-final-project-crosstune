@@ -1,0 +1,69 @@
+example_id,condition,query_text,song_id
+synthetic-en-CT-62e5e9bd46a19a1b6f9a69b7-0,EN_cmd_EN_title,Play Little Bird by Ed Sheeran.,CT-62e5e9bd46a19a1b6f9a69b7
+synthetic-en-CT-62e5e9bd46a19a1b6f9a69b7-1,EN_cmd_EN_title,Find Little Bird.,CT-62e5e9bd46a19a1b6f9a69b7
+synthetic-en-CT-16b761e9a851a70c26b813ec-0,EN_cmd_EN_title,Play Shirtsleeves by Ed Sheeran.,CT-16b761e9a851a70c26b813ec
+synthetic-en-CT-16b761e9a851a70c26b813ec-1,EN_cmd_EN_title,Find Shirtsleeves.,CT-16b761e9a851a70c26b813ec
+synthetic-en-CT-fede93655f75e0a0490ef55d-0,EN_cmd_EN_title,Play Square One by Coldplay.,CT-fede93655f75e0a0490ef55d
+synthetic-en-CT-fede93655f75e0a0490ef55d-1,EN_cmd_EN_title,Find Square One.,CT-fede93655f75e0a0490ef55d
+synthetic-en-CT-f9f36ecdb5fa60a2b83f4847-0,EN_cmd_EN_title,Play Easy Come Easy Go by Imagine Dragons.,CT-f9f36ecdb5fa60a2b83f4847
+synthetic-en-CT-f9f36ecdb5fa60a2b83f4847-1,EN_cmd_EN_title,Find Easy Come Easy Go.,CT-f9f36ecdb5fa60a2b83f4847
+synthetic-en-CT-1e63f69366ce0e7f64377211-0,EN_cmd_EN_title,Play Guns by Coldplay.,CT-1e63f69366ce0e7f64377211
+synthetic-en-CT-1e63f69366ce0e7f64377211-1,EN_cmd_EN_title,Find Guns.,CT-1e63f69366ce0e7f64377211
+synthetic-en-CT-bef3c0218db3805bbec24fdc-0,EN_cmd_EN_title,Play Don't Look Down by Ed Sheeran.,CT-bef3c0218db3805bbec24fdc
+synthetic-en-CT-bef3c0218db3805bbec24fdc-1,EN_cmd_EN_title,Find Don't Look Down.,CT-bef3c0218db3805bbec24fdc
+synthetic-en-CT-cc35719b8c6c21411c11bee3-0,EN_cmd_EN_title,Play SuperStar by Taylor Swift.,CT-cc35719b8c6c21411c11bee3
+synthetic-en-CT-cc35719b8c6c21411c11bee3-1,EN_cmd_EN_title,Find SuperStar.,CT-cc35719b8c6c21411c11bee3
+synthetic-en-CT-5128782e6f44ef76743213c9-0,EN_cmd_EN_title,Play Rapture by Ed Sheeran.,CT-5128782e6f44ef76743213c9
+synthetic-en-CT-5128782e6f44ef76743213c9-1,EN_cmd_EN_title,Find Rapture.,CT-5128782e6f44ef76743213c9
+synthetic-en-CT-9927cb8faf41f47f3ccbd943-0,EN_cmd_EN_title,Play Crashing by Ed Sheeran.,CT-9927cb8faf41f47f3ccbd943
+synthetic-en-CT-9927cb8faf41f47f3ccbd943-1,EN_cmd_EN_title,Find Crashing.,CT-9927cb8faf41f47f3ccbd943
+synthetic-en-CT-02a4ec90a537d4be79f5c620-0,EN_cmd_EN_title,Play Punchline by Ed Sheeran.,CT-02a4ec90a537d4be79f5c620
+synthetic-en-CT-02a4ec90a537d4be79f5c620-1,EN_cmd_EN_title,Find Punchline.,CT-02a4ec90a537d4be79f5c620
+synthetic-en-CT-c11726e63bf4ccb69e6f6b19-0,EN_cmd_EN_title,Play It's Time by Imagine Dragons.,CT-c11726e63bf4ccb69e6f6b19
+synthetic-en-CT-c11726e63bf4ccb69e6f6b19-1,EN_cmd_EN_title,Find It's Time.,CT-c11726e63bf4ccb69e6f6b19
+synthetic-en-CT-d51ec17a9da356b89fc39a04-0,EN_cmd_EN_title,Play Murder by Coldplay.,CT-d51ec17a9da356b89fc39a04
+synthetic-en-CT-d51ec17a9da356b89fc39a04-1,EN_cmd_EN_title,Find Murder.,CT-d51ec17a9da356b89fc39a04
+synthetic-en-CT-93318982c12ac3d5ec341833-0,EN_cmd_EN_title,Play Make It Rain by Ed Sheeran.,CT-93318982c12ac3d5ec341833
+synthetic-en-CT-93318982c12ac3d5ec341833-1,EN_cmd_EN_title,Find Make It Rain.,CT-93318982c12ac3d5ec341833
+synthetic-en-CT-0ede3f00f6407cf97320f63c-0,EN_cmd_EN_title,Play Sapphire by Ed Sheeran.,CT-0ede3f00f6407cf97320f63c
+synthetic-en-CT-0ede3f00f6407cf97320f63c-1,EN_cmd_EN_title,Find Sapphire.,CT-0ede3f00f6407cf97320f63c
+synthetic-en-CT-62a89c9b4ceacbd27ddf1d62-0,EN_cmd_EN_title,Play Symphony by Imagine Dragons.,CT-62a89c9b4ceacbd27ddf1d62
+synthetic-en-CT-62a89c9b4ceacbd27ddf1d62-1,EN_cmd_EN_title,Find Symphony.,CT-62a89c9b4ceacbd27ddf1d62
+synthetic-en-CT-026ab01eabf8f6cef7626146-0,EN_cmd_EN_title,Play Cool by Dua Lipa.,CT-026ab01eabf8f6cef7626146
+synthetic-en-CT-026ab01eabf8f6cef7626146-1,EN_cmd_EN_title,Find Cool.,CT-026ab01eabf8f6cef7626146
+synthetic-en-CT-380809c0b26ddfa9778992c9-0,EN_cmd_EN_title,Play I’ll Make It Up to You by Imagine Dragons.,CT-380809c0b26ddfa9778992c9
+synthetic-en-CT-380809c0b26ddfa9778992c9-1,EN_cmd_EN_title,Find I’ll Make It Up to You.,CT-380809c0b26ddfa9778992c9
+synthetic-en-CT-7e03fb1f98591c3c7b81b4e6-0,EN_cmd_EN_title,Play You Are in Love by Taylor Swift.,CT-7e03fb1f98591c3c7b81b4e6
+synthetic-en-CT-7e03fb1f98591c3c7b81b4e6-1,EN_cmd_EN_title,Find You Are in Love.,CT-7e03fb1f98591c3c7b81b4e6
+synthetic-en-CT-ae390ac1247ce3da5f38aaa7-0,EN_cmd_EN_title,Play Boys Will Be Boys by Dua Lipa.,CT-ae390ac1247ce3da5f38aaa7
+synthetic-en-CT-ae390ac1247ce3da5f38aaa7-1,EN_cmd_EN_title,Find Boys Will Be Boys.,CT-ae390ac1247ce3da5f38aaa7
+synthetic-en-CT-e391125c585bf8eab68abf0e-0,EN_cmd_EN_title,Play Til Kingdom Come by Coldplay.,CT-e391125c585bf8eab68abf0e
+synthetic-en-CT-e391125c585bf8eab68abf0e-1,EN_cmd_EN_title,Find Til Kingdom Come.,CT-e391125c585bf8eab68abf0e
+synthetic-en-CT-1c75807e2e33d62ecf496538-0,EN_cmd_EN_title,Play Love in Slow Motion by Ed Sheeran.,CT-1c75807e2e33d62ecf496538
+synthetic-en-CT-1c75807e2e33d62ecf496538-1,EN_cmd_EN_title,Find Love in Slow Motion.,CT-1c75807e2e33d62ecf496538
+synthetic-en-CT-da5ea17cc79841c25057efed-0,EN_cmd_EN_title,Play End of an Era by Dua Lipa.,CT-da5ea17cc79841c25057efed
+synthetic-en-CT-da5ea17cc79841c25057efed-1,EN_cmd_EN_title,Find End of an Era.,CT-da5ea17cc79841c25057efed
+synthetic-en-CT-83d873ffd52e8f5502e217fe-0,EN_cmd_EN_title,Play Break My Heart by Dua Lipa.,CT-83d873ffd52e8f5502e217fe
+synthetic-en-CT-83d873ffd52e8f5502e217fe-1,EN_cmd_EN_title,Find Break My Heart.,CT-83d873ffd52e8f5502e217fe
+synthetic-en-CT-2cf6ef74829e79db9781290f-0,EN_cmd_EN_title,Play These Walls by Dua Lipa.,CT-2cf6ef74829e79db9781290f
+synthetic-en-CT-2cf6ef74829e79db9781290f-1,EN_cmd_EN_title,Find These Walls.,CT-2cf6ef74829e79db9781290f
+synthetic-es-CT-5050f1172d4cb6f4106ed2ba-0,EN_cmd_ES_title,Play Tuyo y nada más by Carlos Vives.,CT-5050f1172d4cb6f4106ed2ba
+synthetic-es-CT-5050f1172d4cb6f4106ed2ba-1,ES_cmd_ES_title,Busca Tuyo y nada más.,CT-5050f1172d4cb6f4106ed2ba
+synthetic-es-CT-fbfe71b37fe838952ca36c3f-0,EN_cmd_ES_title,Find Sol de Mediodía.,CT-fbfe71b37fe838952ca36c3f
+synthetic-es-CT-fbfe71b37fe838952ca36c3f-1,ES_cmd_ES_title,Pon Sol de Mediodía de Carlos Vives.,CT-fbfe71b37fe838952ca36c3f
+synthetic-es-CT-52a6dce7801386a0f3383d06-0,EN_cmd_ES_title,Play El latido by Carlos Vives.,CT-52a6dce7801386a0f3383d06
+synthetic-es-CT-52a6dce7801386a0f3383d06-1,ES_cmd_ES_title,Busca El latido.,CT-52a6dce7801386a0f3383d06
+synthetic-es-CT-23ed4edef73e38135fc0f2a4-0,EN_cmd_ES_title,Find La tijera.,CT-23ed4edef73e38135fc0f2a4
+synthetic-es-CT-23ed4edef73e38135fc0f2a4-1,ES_cmd_ES_title,Pon La tijera de Carlos Vives.,CT-23ed4edef73e38135fc0f2a4
+synthetic-es-CT-bbbba879ba571c3180084110-0,EN_cmd_ES_title,Play Los consejos del difunto by Carlos Vives.,CT-bbbba879ba571c3180084110
+synthetic-es-CT-bbbba879ba571c3180084110-1,ES_cmd_ES_title,Busca Los consejos del difunto.,CT-bbbba879ba571c3180084110
+synthetic-es-CT-bf0cb3f4d5640b1e5856dace-0,EN_cmd_ES_title,Find Tu amor eterno.,CT-bf0cb3f4d5640b1e5856dace
+synthetic-es-CT-bf0cb3f4d5640b1e5856dace-1,ES_cmd_ES_title,Pon Tu amor eterno de Carlos Vives.,CT-bf0cb3f4d5640b1e5856dace
+synthetic-es-CT-b3e5379f25ec03eda1c9a567-0,EN_cmd_ES_title,Play Quédate aquí by Carlos Vives.,CT-b3e5379f25ec03eda1c9a567
+synthetic-es-CT-b3e5379f25ec03eda1c9a567-1,ES_cmd_ES_title,Busca Quédate aquí.,CT-b3e5379f25ec03eda1c9a567
+synthetic-es-CT-559d9ea29d82bfb443438a5e-0,EN_cmd_ES_title,Find Lirio rojo.,CT-559d9ea29d82bfb443438a5e
+synthetic-es-CT-559d9ea29d82bfb443438a5e-1,ES_cmd_ES_title,Pon Lirio rojo de Carlos Vives.,CT-559d9ea29d82bfb443438a5e
+synthetic-es-CT-7498b71e63cf07e345ffbae3-0,EN_cmd_ES_title,Play Y entonces pa' qué estoy yo by Carlos Vives.,CT-7498b71e63cf07e345ffbae3
+synthetic-es-CT-7498b71e63cf07e345ffbae3-1,ES_cmd_ES_title,Busca Y entonces pa' qué estoy yo.,CT-7498b71e63cf07e345ffbae3
+synthetic-es-CT-202455eea5f1ac7767b311f2-0,EN_cmd_ES_title,Find La cachucha bacana.,CT-202455eea5f1ac7767b311f2
+synthetic-es-CT-202455eea5f1ac7767b311f2-1,ES_cmd_ES_title,Pon La cachucha bacana de Carlos Vives.,CT-202455eea5f1ac7767b311f2
