@@ -106,7 +106,9 @@ was performed here. Dev requests were not used for fitting in these runs.
 - The English and Spanish title rosters differ. Their accuracy difference
   alone does not isolate a causal language effect.
 - Both the source head and adapted head mix lexical and frozen embedding-rank
-  features. Without an ablation, gains cannot be attributed to MiniLM alone.
+  features. A post hoc lexical-only source-head control scores 92% on EN/ES
+  and 88% on ES/ES. These results do not establish a benefit from the MiniLM
+  feature, and the control is not selected as a replacement winning model.
 - Do not call the adaptation encoder fine-tuning.
 - Historical pending/catalog-review records remain preserved. Later scoped
   experiment approvals govern this handoff; they do not certify the entire catalog.
@@ -129,6 +131,7 @@ was performed here. Dev requests were not used for fitting in these runs.
 | RQ2 individual-seed results | [Per-seed summary](adaptation-comparison-v1/per-seed-summary.csv) |
 | RQ2 individual request ranks | [Per-request ranks](adaptation-comparison-v1/per-request-ranks.csv) |
 | RQ2 aggregate metrics | [Aggregate summary](adaptation-comparison-v1/aggregate-summary.csv) |
+| Post hoc paired tests, ablation and style breakdown | [Post hoc results](posthoc-analysis-v1/results.txt) |
 
 RQ1 used the original catalog snapshot. RQ2 uses a separately annotated
 catalog with identical ordered song-ID/title/artist inputs. The file hashes
@@ -193,6 +196,49 @@ Exact and fuzzy baselines are scripts.retrieval_baselines.rank_exact and
 rank_fuzzy, each taking query text and the catalog rows. Their saved rankings,
 summaries and implementation fingerprints are in lexical-run-v1.
 The frozen lexical and MiniLM runs can be rescored offline without inference.
+
+## Reproduce the post hoc analyses
+
+These analyses were added after the RQ1 and RQ2 results were known, on a test
+set that had already been inspected. They are diagnostic: they select no model
+and change no archived file. They cover a rescoring check, the head weights
+and update counts, paired and recording-level tests of the +50 continuation,
+200 further orders of the same 50 target requests, a command-language comparison on
+100 matched recording-by-planned-style slots, planned-style results, and a feature
+ablation with untrained controls.
+
+From the repository root, on CPU and with no model download (about one minute):
+
+    python -m scripts.posthoc_analysis > /tmp/crosstune-posthoc-results.txt
+    diff /tmp/crosstune-posthoc-results.txt \
+      reports/synthetic-evaluation-v1/posthoc-analysis-v1/results.txt
+
+The script re-implements the head with a feature mask and validates exact
+weights and complete test ranked lists for all six archived checkpoints
+before the inferential, sensitivity and ablation sections. A mismatch raises
+an error. The bootstrap uses a fixed random seed, so output is deterministic.
+
+The reporting boundaries above still apply. Ablation heads are fitted on
+the source training partition; their +50 continuations use only the target
+training partition. They are evaluated on the already-inspected test and
+development partitions. No test or development labels enter fitting.
+The original archived runs remain the main reported experiment.
+
+All new tests and intervals are exploratory and unadjusted for multiple
+comparisons. Recording-level analyses account for requests sharing an
+intended recording, subject to the adopted grouping limitations. The pooled
+p-value is not confirmatory evidence or proof of population generalization.
+
+Style breakdowns use planned generation-slot labels, not an independent
+classification of actual wording. Recorded deviations include full-title
+and qualifier-only requests assigned to partial-title slots. The English
+and Spanish requests were generated independently and can differ in title
+fragments and phrasing. Their paired comparison does not isolate a causal
+effect of command language.
+
+The 200-order sensitivity analysis repeatedly orders the same 50 target
+labels; it is not a 200-label adaptation arm. No winning order or ablation
+is selected from these test results.
 
 ## Remaining handoff steps
 

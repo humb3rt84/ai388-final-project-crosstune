@@ -1,0 +1,112 @@
+Exploratory post hoc analyses; p-values and intervals are unadjusted for multiple comparisons.
+Style labels are planned generation slots, not independently verified actual request styles.
+# 1. Rescoring check (Top-1 hits / Hit@5 hits of n)
+exact    EN/EN 71/71 of 96  EN/ES 69/69 of 100  ES/ES 68/68 of 100
+fuzzy    EN/EN 80/83 of 96  EN/ES 85/87 of 100  ES/ES 80/88 of 100
+minilm   EN/EN 88/93 of 96  EN/ES 64/83 of 100  ES/ES 42/62 of 100
+en-13    EN/EN 93/96 of 96  EN/ES 86/98 of 100  ES/ES 83/96 of 100
+k50-13   EN/EN 94/96 of 96  EN/ES 91/98 of 100  ES/ES 88/96 of 100
+en-37    EN/EN 93/96 of 96  EN/ES 86/98 of 100  ES/ES 83/96 of 100
+k50-37   EN/EN 92/94 of 96  EN/ES 89/95 of 100  ES/ES 89/96 of 100
+en-73    EN/EN 93/96 of 96  EN/ES 86/98 of 100  ES/ES 83/96 of 100
+k50-73   EN/EN 93/96 of 96  EN/ES 91/98 of 100  ES/ES 89/96 of 100
+
+# 2. Head weights and updates (features: exact_rr, title_cov, artist_cov, minilm_rr)
+source fit: weights [1.0, 1.3583, 0.5, 1.2591]; 6 of 48 requests trigger an update; matches archive: True
++50 seed 13: weights [1.75, 2.1083, 0.5, 0.9206]; 5 of 50 requests trigger an update; matches archive: True
+     harias_target_20261122_23_es: ¿Me pones "Sombra de ti" de Shakira?
+     harias_target_20261122_01_es: Reproduce 5 para las doce
+     harias_target_20261122_02_en: Let me hear the song anos luz
+     harias_target_20261122_20_en: Put on "Mi lugar favorito."
+     harias_target_20261122_23_en: Can I get "Sombra de ti" by Shakira?
++50 seed 37: weights [1.75, 2.1917, 0.25, 0.6081]; 4 of 50 requests trigger an update; matches archive: True
+     harias_target_20261122_14_en: Hit play on "¿Quién tú eres?" by Bad Bunny.
+     harias_target_20261122_23_es: ¿Me pones "Sombra de ti" de Shakira?
+     harias_target_20261122_02_en: Let me hear the song anos luz
+     harias_target_20261122_01_es: Reproduce 5 para las doce
++50 seed 73: weights [1.5, 2.1083, 0.5, 0.6706]; 4 of 50 requests trigger an update; matches archive: True
+     harias_target_20261122_23_en: Can I get "Sombra de ti" by Shakira?
+     harias_target_20261122_23_es: ¿Me pones "Sombra de ti" de Shakira?
+     harias_target_20261122_02_en: Let me hear the song anos luz
+     harias_target_20261122_01_es: Reproduce 5 para las doce
+
+# 3. Exact McNemar, +50 continuation vs English-source head
+Top-1 EN/EN seed 13: gained 1, lost 0, p = 1.000
+Top-1 EN/EN seed 37: gained 1, lost 2, p = 1.000
+Top-1 EN/EN seed 73: gained 2, lost 2, p = 1.000
+Top-1 EN/ES seed 13: gained 7, lost 2, p = 0.180
+Top-1 EN/ES seed 37: gained 6, lost 3, p = 0.508
+Top-1 EN/ES seed 73: gained 8, lost 3, p = 0.227
+Top-1 ES/ES seed 13: gained 6, lost 1, p = 0.125
+Top-1 ES/ES seed 37: gained 7, lost 1, p = 0.070
+Top-1 ES/ES seed 73: gained 7, lost 1, p = 0.070
+Hit@5 EN/EN seed 13: gained 0, lost 0, p = 1.000
+Hit@5 EN/EN seed 37: gained 0, lost 2, p = 0.500
+Hit@5 EN/EN seed 73: gained 0, lost 0, p = 1.000
+Hit@5 EN/ES seed 13: gained 0, lost 0, p = 1.000
+Hit@5 EN/ES seed 37: gained 0, lost 3, p = 0.250
+Hit@5 EN/ES seed 73: gained 0, lost 0, p = 1.000
+Hit@5 ES/ES seed 13: gained 1, lost 1, p = 1.000
+Hit@5 ES/ES seed 37: gained 1, lost 1, p = 1.000
+Hit@5 ES/ES seed 73: gained 1, lost 1, p = 1.000
+
+# 4. Recording-level tests of the Top-1 gain (mean over the three orders)
+EN/ES: 40 recordings, improved 8, worse 3; mean gain 4.3 points, 95% cluster-bootstrap interval -1.3 to 10.1; exact sign-flip p = 0.193
+ES/ES: 40 recordings, improved 6, worse 1; mean gain 5.7 points, 95% cluster-bootstrap interval 0.3 to 11.7; exact sign-flip p = 0.109
+both Spanish-title conditions: 40 recordings, improved 12, worse 4; mean gain 5.0 points, 95% cluster-bootstrap interval 0.8 to 9.4; exact sign-flip p = 0.038
+
+# 5. Sensitivity to 200 orders of the same 50 target requests (seeds 1000-1199)
+EN/EN: Top-1 hits mean 92.59 (min 92, max 94; source 93); above source in 14.0% of orders, below in 55.0%; Hit@5 hits mean 94.90 (min 94, max 96; source 96)
+EN/ES: Top-1 hits mean 89.59 (min 85, max 91; source 86); above source in 95.0% of orders, below in 5.0%; Hit@5 hits mean 96.35 (min 95, max 98; source 98)
+ES/ES: Top-1 hits mean 88.75 (min 86, max 89; source 83); above source in 100.0% of orders, below in 0.0%; Hit@5 hits mean 95.89 (min 94, max 96; source 96)
+updates per order: min 4, max 5
+
+# 6. Command-language comparison on 100 matched recording-by-planned-style slots (EN/ES vs ES/ES)
+exact   Top-1: correct only with English command 2, only with Spanish command 1, McNemar p = 1.0000; recordings better in English 2, in Spanish 1, tied 37, sign test p = 1.0000
+exact   Hit@5: correct only with English command 2, only with Spanish command 1, McNemar p = 1.0000; recordings better in English 2, in Spanish 1, tied 37, sign test p = 1.0000
+fuzzy   Top-1: correct only with English command 7, only with Spanish command 2, McNemar p = 0.1797; recordings better in English 7, in Spanish 2, tied 31, sign test p = 0.1797
+fuzzy   Hit@5: correct only with English command 4, only with Spanish command 5, McNemar p = 1.0000; recordings better in English 4, in Spanish 5, tied 31, sign test p = 1.0000
+minilm  Top-1: correct only with English command 29, only with Spanish command 7, McNemar p = 0.0003; recordings better in English 21, in Spanish 6, tied 13, sign test p = 0.0059
+minilm  Hit@5: correct only with English command 27, only with Spanish command 6, McNemar p = 0.0003; recordings better in English 21, in Spanish 3, tied 16, sign test p = 0.0003
+en-13   Top-1: correct only with English command 10, only with Spanish command 7, McNemar p = 0.6291; recordings better in English 9, in Spanish 7, tied 24, sign test p = 0.8036
+en-13   Hit@5: correct only with English command 3, only with Spanish command 1, McNemar p = 0.6250; recordings better in English 3, in Spanish 1, tied 36, sign test p = 0.6250
+
+# 7. Top-1 hits / Hit@5 hits by planned generation style (+50 = mean over the three orders)
+EN/EN full_title_with_artist            n=24  exact 24/24  fuzzy 24/24  minilm 24/24  en-13 24/24  +50 24.0/24.0  (MiniLM median rank 1)
+EN/EN full_title_without_artist         n=24  exact 24/24  fuzzy 24/24  minilm 21/22  en-13 24/24  +50 24.0/24.0  (MiniLM median rank 1)
+EN/EN light_text_variation_with_artist  n=24  exact 23/23  fuzzy 23/23  minilm 22/24  en-13 24/24  +50 24.0/24.0  (MiniLM median rank 1)
+EN/EN partial_title_with_artist         n=24  exact 0/0  fuzzy 9/12  minilm 21/23  en-13 21/24  +50 21.0/23.3  (MiniLM median rank 1)
+EN/ES full_title_with_artist            n=25  exact 25/25  fuzzy 25/25  minilm 23/25  en-13 25/25  +50 25.0/25.0  (MiniLM median rank 1)
+EN/ES full_title_without_artist         n=25  exact 25/25  fuzzy 25/25  minilm 11/19  en-13 24/25  +50 25.0/25.0  (MiniLM median rank 2)
+EN/ES light_text_variation_with_artist  n=25  exact 19/19  fuzzy 25/25  minilm 21/24  en-13 25/25  +50 24.0/25.0  (MiniLM median rank 1)
+EN/ES partial_title_with_artist         n=25  exact 0/0  fuzzy 10/12  minilm 9/15  en-13 12/23  +50 16.3/22.0  (MiniLM median rank 2)
+ES/ES full_title_with_artist            n=25  exact 25/25  fuzzy 25/25  minilm 18/23  en-13 25/25  +50 25.0/25.0  (MiniLM median rank 1)
+ES/ES full_title_without_artist         n=25  exact 25/25  fuzzy 25/25  minilm 5/7  en-13 25/25  +50 25.0/25.0  (MiniLM median rank 33)
+ES/ES light_text_variation_with_artist  n=25  exact 18/18  fuzzy 24/24  minilm 13/18  en-13 23/25  +50 24.0/25.0  (MiniLM median rank 1)
+ES/ES partial_title_with_artist         n=25  exact 0/0  fuzzy 6/14  minilm 6/14  en-13 10/21  +50 14.7/21.0  (MiniLM median rank 3)
++50 seed 13: 21 Top-1 errors on Spanish titles, 19 of them assigned to planned partial-title slots
++50 seed 37: 22 Top-1 errors on Spanish titles, 20 of them assigned to planned partial-title slots
++50 seed 73: 20 Top-1 errors on Spanish titles, 18 of them assigned to planned partial-title slots
+
+# 8. Feature ablation at zero target labels, untrained controls, and development check
+all four features (archived)   weights [1.0, 1.358, 0.5, 1.259]  test: EN/EN 93/96 of 96  EN/ES 86/98 of 100  ES/ES 83/96 of 100  |  dev: EN/EN 10/10 of 10  EN/ES 9/10 of 10  ES/ES 10/10 of 10
+                               +50 mean: EN/EN 93.0/95.3  EN/ES 90.3/97.0  ES/ES 88.7/96.0
+without MiniLM rank            weights [1.0, 1.217, 0.75, 0.0]  test: EN/EN 93/94 of 96  EN/ES 92/96 of 100  ES/ES 88/96 of 100  |  dev: EN/EN 10/10 of 10  EN/ES 10/10 of 10  ES/ES 10/10 of 10
+                               +50 mean: EN/EN 93.0/94.0  EN/ES 91.0/95.0  ES/ES 88.0/95.0
+without exact rank             weights [0.0, 2.225, 0.5, 1.008]  test: EN/EN 94/96 of 96  EN/ES 91/98 of 100  ES/ES 90/96 of 100  |  dev: EN/EN 10/10 of 10  EN/ES 10/10 of 10  ES/ES 10/10 of 10
+                               +50 mean: EN/EN 94.3/95.3  EN/ES 91.7/97.3  ES/ES 90.0/96.0
+without artist coverage        weights [1.0, 1.358, 0.0, 1.259]  test: EN/EN 93/96 of 96  EN/ES 86/96 of 100  ES/ES 82/94 of 100  |  dev: EN/EN 10/10 of 10  EN/ES 9/10 of 10  ES/ES 10/10 of 10
+                               +50 mean: EN/EN 92.0/94.0  EN/ES 88.3/95.0  ES/ES 88.0/95.0
+without title coverage         weights [2.0, 0.0, 0.0, 1.111]  test: EN/EN 93/95 of 96  EN/ES 82/90 of 100  ES/ES 77/86 of 100  |  dev: EN/EN 10/10 of 10  EN/ES 8/9 of 10  ES/ES 10/10 of 10
+                               +50 mean: EN/EN 71.0/71.0  EN/ES 69.0/69.0  ES/ES 68.0/68.0
+equal weights, all four        test: EN/EN 93/96 of 96  EN/ES 86/99 of 100  ES/ES 83/96 of 100
+equal weights, lexical three   test: EN/EN 93/95 of 96  EN/ES 92/96 of 100  ES/ES 88/96 of 100
+RRF (k=60) of fuzzy and MiniLM test: EN/EN 85/94 of 96  EN/ES 83/91 of 100  ES/ES 85/95 of 100
+paired Top-1, lexical three-feature source head vs archived runs:
+  EN/EN  vs en-13: 3 vs 3 (p = 1.000); vs k50-13: 2 vs 3 (p = 1.000); vs k50-37: 2 vs 1 (p = 1.000); vs k50-73: 1 vs 1 (p = 1.000)
+  EN/ES  vs en-13: 9 vs 3 (p = 0.146); vs k50-13: 2 vs 1 (p = 1.000); vs k50-37: 3 vs 0 (p = 0.250); vs k50-73: 1 vs 0 (p = 1.000)
+  ES/ES  vs en-13: 7 vs 2 (p = 0.180); vs k50-13: 2 vs 2 (p = 1.000); vs k50-37: 1 vs 2 (p = 1.000); vs k50-73: 1 vs 2 (p = 1.000)
+paired Hit@5, archived source head vs fuzzy:
+  EN/EN  head only 13, fuzzy only 0, p = 0.0002
+  EN/ES  head only 13, fuzzy only 2, p = 0.0074
+  ES/ES  head only 11, fuzzy only 3, p = 0.0574
