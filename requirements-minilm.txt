@@ -1,0 +1,10 @@
+# Public package versions from the archived MiniLM manifest.
+# CUDA-specific build details: docs/minilm-recorded-environment.json
+# Fresh installation is not yet validated by this cleanup.
+-r requirements.txt
+numpy==2.4.6
+torch==2.14.1
+sentence-transformers==5.7.0
+transformers==5.22.1
+tokenizers==0.23.3
+huggingface-hub==1.33.0

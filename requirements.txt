@@ -1,0 +1,2 @@
+# CPU tests and embedding-ranking utilities.
+numpy>=2.1,<3
