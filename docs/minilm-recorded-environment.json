@@ -1,0 +1,17 @@
+{
+  "execution_device": "cuda",
+  "libraries": {
+    "huggingface-hub": "1.33.0",
+    "numpy": "2.4.6",
+    "sentence-transformers": "5.7.0",
+    "tokenizers": "0.23.3",
+    "torch": "2.14.1+cu130",
+    "transformers": "5.22.1"
+  },
+  "model_id": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+  "model_revision": "e8f8c211226b894fcb81acc59f3b34ba3efd5f42",
+  "python": "3.13.16 (main, Oct  1 2026, 15:40:24) [GCC 13.3.0]",
+  "record_type": "archived_inference_environment",
+  "source_commit": "3764d8d0fb37690cad6603ba9bd965f3253ac5c0",
+  "source_manifest": "reports/synthetic-evaluation-v1/minilm-run-v1/manifest.json"
+}
