@@ -12,11 +12,13 @@ docs/minilm-recorded-environment.json
 docs/multilingual-retrieval.md
 docs/retrieval-evaluation.md
 prepare_data.py
+reports/dev30-closeout-2026-11-26/accent_check.py
 reports/dev30-closeout-2026-11-26/closeout.py
 reports/dev30-closeout-2026-11-26/engine/prepare_data.py
 reports/dev30-closeout-2026-11-26/engine/scripts/adaptation_freeze.py
 reports/dev30-closeout-2026-11-26/engine/scripts/few_shot_adaptation.py
 reports/dev30-closeout-2026-11-26/engine/scripts/retrieval_baselines.py
+reports/dev30-closeout-2026-11-26/protocol.json
 requirements-minilm.txt
 requirements.txt
 scripts/adaptation_freeze.py
